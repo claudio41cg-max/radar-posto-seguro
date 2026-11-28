@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T13:40:55.592Z",
+  "generatedAt": "2026-11-28T21:24:57.201Z",
   "source": {
     "name": "Instituto Fogo Cruzado",
     "url": "https://fogocruzado.org.br/",
@@ -10,8 +10,43 @@
     "state": "Rio de Janeiro",
     "retention": "Histórico acumulado desde a ativação"
   },
-  "count": 661,
+  "count": 663,
   "occurrences": [
+    {
+      "id": "a7c349ae-16b4-4f48-be7d-0fed7910707d",
+      "documentNumber": 80019,
+      "date": "2026-11-28T00:00:00.000Z",
+      "address": "Estrada dos Bandeirantes - Camorim, Rio de Janeiro - RJ, 22783-113, Brasil",
+      "neighborhood": "CAMORIM",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.9849351258915,
+      "longitude": -43.42673112226274,
+      "reason": "Sequestro/Cárcere Privado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
+    {
+      "id": "2b4ec96c-405c-47da-9f53-c9ce7a73e2e4",
+      "documentNumber": 80020,
+      "date": "2026-11-28T00:00:00.000Z",
+      "address": "Rua Estrela - Rio Comprido, Rio de Janeiro - RJ, 20251-021, Brasil",
+      "neighborhood": "RIO COMPRIDO",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.925094701960532,
+      "longitude": -43.20701362232106,
+      "reason": "Homicidio/Tentativa",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": [
+        {
+          "situation": "Dead",
+          "personType": "Civilian"
+        }
+      ]
+    },
     {
       "id": "af85ca81-c5a2-46d8-95d1-116ff8dfcc11",
       "documentNumber": 80015,
@@ -346,19 +381,19 @@
       "agentPresence": true,
       "victims": [
         {
-          "situation": "Wounded",
-          "personType": "Civilian"
-        },
-        {
-          "situation": "Wounded",
-          "personType": "Civilian"
-        },
-        {
-          "situation": "Wounded",
-          "personType": "Civilian"
-        },
-        {
           "situation": "Dead",
+          "personType": "Civilian"
+        },
+        {
+          "situation": "Wounded",
+          "personType": "Civilian"
+        },
+        {
+          "situation": "Wounded",
+          "personType": "Civilian"
+        },
+        {
+          "situation": "Wounded",
           "personType": "Civilian"
         }
       ]
