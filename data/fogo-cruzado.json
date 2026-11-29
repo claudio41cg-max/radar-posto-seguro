@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T10:55:30.273Z",
+  "generatedAt": "2026-11-29T19:07:07.390Z",
   "source": {
     "name": "Instituto Fogo Cruzado",
     "url": "https://fogocruzado.org.br/",
@@ -10,23 +10,58 @@
     "coverage": "Municípios atendidos pelo Instituto Fogo Cruzado no estado",
     "days": 7
   },
-  "count": 46,
-  "lastUpdate": "2026-11-28T15:06:39-03:00",
+  "count": 50,
+  "lastUpdate": "2026-11-29T13:34:35-03:00",
   "occurrences": [
     {
-      "id": "a7c349ae-16b4-4f48-be7d-0fed7910707d",
-      "documentNumber": 80019,
-      "date": "2026-11-28T00:00:00.000Z",
-      "address": "Estrada dos Bandeirantes - Camorim, Rio de Janeiro - RJ, 22783-113, Brasil",
-      "neighborhood": "CAMORIM",
+      "id": "e2e351d8-f2bd-4eab-9a25-f18a3f37f656",
+      "documentNumber": 80023,
+      "date": "2026-11-29T08:00:00.000Z",
+      "address": "Estr. da Grama - Grama, Nova Iguaçu - RJ, 26060-410, Brasil",
+      "neighborhood": "GRAMA",
       "subNeighborhood": "",
       "locality": "",
-      "latitude": -22.9849351258915,
-      "longitude": -43.42673112226274,
-      "reason": "Sequestro/Cárcere Privado",
+      "latitude": -22.70171785932905,
+      "longitude": -43.43099374788515,
+      "reason": "Não identificado",
       "policeAction": false,
       "agentPresence": false,
       "victims": []
+    },
+    {
+      "id": "1a47abf5-a458-47d9-98e2-120414731ef9",
+      "documentNumber": 80022,
+      "date": "2026-11-28T23:30:00.000Z",
+      "address": "Morro do Jordao - Tanque, Rio de Janeiro - RJ, Brasil",
+      "neighborhood": "TANQUE",
+      "subNeighborhood": "",
+      "locality": "MORRO DO JORDAO",
+      "latitude": -22.9086111,
+      "longitude": -43.375,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
+    {
+      "id": "a5493099-72db-4bdf-9b74-7dfa81f3f144",
+      "documentNumber": 80025,
+      "date": "2026-11-28T15:00:00.000Z",
+      "address": "Comunidade Rio d'Ouro - Irajá, Rio de Janeiro - RJ, 21220-310, Brasil",
+      "neighborhood": "IRAJA",
+      "subNeighborhood": "",
+      "locality": "Comunidade RIO D'OURO",
+      "latitude": -22.847807872195148,
+      "longitude": -43.3197551288357,
+      "reason": "Disputa",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": [
+        {
+          "situation": "Dead",
+          "personType": "Civilian"
+        }
+      ]
     },
     {
       "id": "2b4ec96c-405c-47da-9f53-c9ce7a73e2e4",
@@ -47,6 +82,41 @@
           "personType": "Civilian"
         }
       ]
+    },
+    {
+      "id": "b54b394f-2dbe-4acf-ab36-e5581d360563",
+      "documentNumber": 80024,
+      "date": "2026-11-28T00:00:00.000Z",
+      "address": "Jardim Catarina, São Gonçalo - RJ, Brasil",
+      "neighborhood": "JARDIM CATARINA",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.7921966,
+      "longitude": -42.9998964,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": [
+        {
+          "situation": "Dead",
+          "personType": "Civilian"
+        }
+      ]
+    },
+    {
+      "id": "a7c349ae-16b4-4f48-be7d-0fed7910707d",
+      "documentNumber": 80019,
+      "date": "2026-11-28T00:00:00.000Z",
+      "address": "Estrada dos Bandeirantes - Camorim, Rio de Janeiro - RJ, 22783-113, Brasil",
+      "neighborhood": "CAMORIM",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.9849351258915,
+      "longitude": -43.42673112226274,
+      "reason": "Sequestro/Cárcere Privado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
     },
     {
       "id": "af85ca81-c5a2-46d8-95d1-116ff8dfcc11",
@@ -158,26 +228,6 @@
       "victims": []
     },
     {
-      "id": "2c2a5029-1eb1-4471-bfaf-3bd6c9264960",
-      "documentNumber": 80001,
-      "date": "2026-11-26T20:00:00.000Z",
-      "address": "Jardim Pernambuco, Nova Iguaçu - RJ, Brasil",
-      "neighborhood": "JARDIM PERNAMBUCO",
-      "subNeighborhood": "",
-      "locality": "",
-      "latitude": -22.7536883,
-      "longitude": -43.4993795,
-      "reason": "Disputa",
-      "policeAction": false,
-      "agentPresence": false,
-      "victims": [
-        {
-          "situation": "Dead",
-          "personType": "Civilian"
-        }
-      ]
-    },
-    {
       "id": "f85c0cf7-aefb-48fe-831d-4ba5d2e38c88",
       "documentNumber": 80002,
       "date": "2026-11-26T20:00:00.000Z",
@@ -194,6 +244,26 @@
         {
           "situation": "Dead",
           "personType": "Agent"
+        }
+      ]
+    },
+    {
+      "id": "2c2a5029-1eb1-4471-bfaf-3bd6c9264960",
+      "documentNumber": 80001,
+      "date": "2026-11-26T20:00:00.000Z",
+      "address": "Jardim Pernambuco, Nova Iguaçu - RJ, Brasil",
+      "neighborhood": "JARDIM PERNAMBUCO",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.7536883,
+      "longitude": -43.4993795,
+      "reason": "Disputa",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": [
+        {
+          "situation": "Dead",
+          "personType": "Civilian"
         }
       ]
     },
@@ -313,21 +383,6 @@
       "victims": []
     },
     {
-      "id": "3f070335-59b6-4359-95b6-248a25650cb5",
-      "documentNumber": 80008,
-      "date": "2026-11-26T00:00:00.000Z",
-      "address": "Inferninho - Rosa dos Ventos, Nova Iguaçu - RJ, 26276-300, Brasil",
-      "neighborhood": "ROSA DOS VENTOS",
-      "subNeighborhood": "",
-      "locality": "INFERNINHO (BEN-10)",
-      "latitude": -22.744326,
-      "longitude": -43.506492,
-      "reason": "Ação policial",
-      "policeAction": true,
-      "agentPresence": true,
-      "victims": []
-    },
-    {
       "id": "33ce6db1-bcfa-4666-9de1-25b356db5102",
       "documentNumber": 80000,
       "date": "2026-11-26T00:00:00.000Z",
@@ -346,6 +401,21 @@
           "personType": "Civilian"
         }
       ]
+    },
+    {
+      "id": "3f070335-59b6-4359-95b6-248a25650cb5",
+      "documentNumber": 80008,
+      "date": "2026-11-26T00:00:00.000Z",
+      "address": "Inferninho - Rosa dos Ventos, Nova Iguaçu - RJ, 26276-300, Brasil",
+      "neighborhood": "ROSA DOS VENTOS",
+      "subNeighborhood": "",
+      "locality": "INFERNINHO (BEN-10)",
+      "latitude": -22.744326,
+      "longitude": -43.506492,
+      "reason": "Ação policial",
+      "policeAction": true,
+      "agentPresence": true,
+      "victims": []
     },
     {
       "id": "dae8e295-3683-4331-9541-7855c74965ab",
@@ -382,19 +452,19 @@
       "agentPresence": true,
       "victims": [
         {
+          "situation": "Wounded",
+          "personType": "Civilian"
+        },
+        {
+          "situation": "Wounded",
+          "personType": "Civilian"
+        },
+        {
+          "situation": "Wounded",
+          "personType": "Civilian"
+        },
+        {
           "situation": "Dead",
-          "personType": "Civilian"
-        },
-        {
-          "situation": "Wounded",
-          "personType": "Civilian"
-        },
-        {
-          "situation": "Wounded",
-          "personType": "Civilian"
-        },
-        {
-          "situation": "Wounded",
           "personType": "Civilian"
         }
       ]

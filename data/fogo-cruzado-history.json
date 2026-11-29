@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T10:55:30.276Z",
+  "generatedAt": "2026-11-29T19:07:07.393Z",
   "source": {
     "name": "Instituto Fogo Cruzado",
     "url": "https://fogocruzado.org.br/",
@@ -10,8 +10,58 @@
     "state": "Rio de Janeiro",
     "retention": "Histórico acumulado desde a ativação"
   },
-  "count": 663,
+  "count": 667,
   "occurrences": [
+    {
+      "id": "e2e351d8-f2bd-4eab-9a25-f18a3f37f656",
+      "documentNumber": 80023,
+      "date": "2026-11-29T08:00:00.000Z",
+      "address": "Estr. da Grama - Grama, Nova Iguaçu - RJ, 26060-410, Brasil",
+      "neighborhood": "GRAMA",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.70171785932905,
+      "longitude": -43.43099374788515,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
+    {
+      "id": "1a47abf5-a458-47d9-98e2-120414731ef9",
+      "documentNumber": 80022,
+      "date": "2026-11-28T23:30:00.000Z",
+      "address": "Morro do Jordao - Tanque, Rio de Janeiro - RJ, Brasil",
+      "neighborhood": "TANQUE",
+      "subNeighborhood": "",
+      "locality": "MORRO DO JORDAO",
+      "latitude": -22.9086111,
+      "longitude": -43.375,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
+    {
+      "id": "a5493099-72db-4bdf-9b74-7dfa81f3f144",
+      "documentNumber": 80025,
+      "date": "2026-11-28T15:00:00.000Z",
+      "address": "Comunidade Rio d'Ouro - Irajá, Rio de Janeiro - RJ, 21220-310, Brasil",
+      "neighborhood": "IRAJA",
+      "subNeighborhood": "",
+      "locality": "Comunidade RIO D'OURO",
+      "latitude": -22.847807872195148,
+      "longitude": -43.3197551288357,
+      "reason": "Disputa",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": [
+        {
+          "situation": "Dead",
+          "personType": "Civilian"
+        }
+      ]
+    },
     {
       "id": "a7c349ae-16b4-4f48-be7d-0fed7910707d",
       "documentNumber": 80019,
@@ -38,6 +88,26 @@
       "latitude": -22.925094701960532,
       "longitude": -43.20701362232106,
       "reason": "Homicidio/Tentativa",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": [
+        {
+          "situation": "Dead",
+          "personType": "Civilian"
+        }
+      ]
+    },
+    {
+      "id": "b54b394f-2dbe-4acf-ab36-e5581d360563",
+      "documentNumber": 80024,
+      "date": "2026-11-28T00:00:00.000Z",
+      "address": "Jardim Catarina, São Gonçalo - RJ, Brasil",
+      "neighborhood": "JARDIM CATARINA",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.7921966,
+      "longitude": -42.9998964,
+      "reason": "Não identificado",
       "policeAction": false,
       "agentPresence": false,
       "victims": [
@@ -381,19 +451,19 @@
       "agentPresence": true,
       "victims": [
         {
+          "situation": "Wounded",
+          "personType": "Civilian"
+        },
+        {
+          "situation": "Wounded",
+          "personType": "Civilian"
+        },
+        {
+          "situation": "Wounded",
+          "personType": "Civilian"
+        },
+        {
           "situation": "Dead",
-          "personType": "Civilian"
-        },
-        {
-          "situation": "Wounded",
-          "personType": "Civilian"
-        },
-        {
-          "situation": "Wounded",
-          "personType": "Civilian"
-        },
-        {
-          "situation": "Wounded",
           "personType": "Civilian"
         }
       ]
