@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T21:24:57.199Z",
+  "generatedAt": "2026-11-29T02:34:26.979Z",
   "source": {
     "name": "Instituto Fogo Cruzado",
     "url": "https://fogocruzado.org.br/",
@@ -10,7 +10,7 @@
     "coverage": "Municípios atendidos pelo Instituto Fogo Cruzado no estado",
     "days": 7
   },
-  "count": 48,
+  "count": 46,
   "lastUpdate": "2026-11-28T15:06:39-03:00",
   "occurrences": [
     {
@@ -489,21 +489,6 @@
       ]
     },
     {
-      "id": "00840fe0-e6c5-4e3c-bdf2-90f7e57cc972",
-      "documentNumber": 79980,
-      "date": "2026-11-24T20:05:00.000Z",
-      "address": "Comunidade Dourados - Cordovil, Rio de Janeiro - RJ, 21250-150, Brasil",
-      "neighborhood": "CORDOVIL",
-      "subNeighborhood": "",
-      "locality": "Comunidade DOURADOS",
-      "latitude": -22.82650326,
-      "longitude": -43.29951507,
-      "reason": "Não identificado",
-      "policeAction": false,
-      "agentPresence": false,
-      "victims": []
-    },
-    {
       "id": "cf5cdb6a-a17a-4c74-b669-cac0e0677f82",
       "documentNumber": 79969,
       "date": "2026-11-24T20:05:00.000Z",
@@ -513,6 +498,21 @@
       "locality": "QUITUNGO-GUAPORE",
       "latitude": -22.835,
       "longitude": -43.300278,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
+    {
+      "id": "00840fe0-e6c5-4e3c-bdf2-90f7e57cc972",
+      "documentNumber": 79980,
+      "date": "2026-11-24T20:05:00.000Z",
+      "address": "Comunidade Dourados - Cordovil, Rio de Janeiro - RJ, 21250-150, Brasil",
+      "neighborhood": "CORDOVIL",
+      "subNeighborhood": "",
+      "locality": "Comunidade DOURADOS",
+      "latitude": -22.82650326,
+      "longitude": -43.29951507,
       "reason": "Não identificado",
       "policeAction": false,
       "agentPresence": false,
@@ -822,36 +822,6 @@
           "personType": "Civilian"
         }
       ]
-    },
-    {
-      "id": "2f22526f-0999-4fd1-bf01-4032c06bc280",
-      "documentNumber": 79942,
-      "date": "2026-11-21T20:53:00.000Z",
-      "address": "Figueiras - Miguel Couto, Nova Iguaçu - RJ, 26070-784, Brasil",
-      "neighborhood": "MIGUEL COUTO",
-      "subNeighborhood": "",
-      "locality": "",
-      "latitude": -22.6997,
-      "longitude": -43.4343,
-      "reason": "Não identificado",
-      "policeAction": false,
-      "agentPresence": false,
-      "victims": []
-    },
-    {
-      "id": "8a1ed027-3f2d-4ebc-a4c6-d4f3b07dcd54",
-      "documentNumber": 79939,
-      "date": "2026-11-21T06:00:00.000Z",
-      "address": "Morro do Dendê - Tauá, Rio de Janeiro - RJ, 21922-490, Brasil",
-      "neighborhood": "TAUA",
-      "subNeighborhood": "",
-      "locality": "MORRO DO DENDE",
-      "latitude": -22.802039,
-      "longitude": -43.184899,
-      "reason": "Não identificado",
-      "policeAction": false,
-      "agentPresence": false,
-      "victims": []
     }
   ]
 }
