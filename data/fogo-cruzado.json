@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T19:07:07.390Z",
+  "generatedAt": "2026-11-30T01:16:09.365Z",
   "source": {
     "name": "Instituto Fogo Cruzado",
     "url": "https://fogocruzado.org.br/",
@@ -11,8 +11,83 @@
     "days": 7
   },
   "count": 50,
-  "lastUpdate": "2026-11-29T13:34:35-03:00",
+  "lastUpdate": "2026-11-29T22:02:35-03:00",
   "occurrences": [
+    {
+      "id": "1560ac37-02a3-4ac2-a73d-7668f099c7e4",
+      "documentNumber": 80028,
+      "date": "2026-11-29T18:27:00.000Z",
+      "address": "Congo 1 - Vila Kennedy, Rio de Janeiro - RJ, 21852-590, Brasil",
+      "neighborhood": "VILA KENNEDY",
+      "subNeighborhood": "",
+      "locality": "CONGO 1 (VILA KENNEDY)",
+      "latitude": -22.86177708,
+      "longitude": -43.49086725,
+      "reason": "Disputa",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
+    {
+      "id": "2efdfd3c-e17c-47aa-9739-ae4951c45180",
+      "documentNumber": 80026,
+      "date": "2026-11-29T16:00:00.000Z",
+      "address": "Santa Luzia, São Gonçalo - RJ, 24722-770, Brasil",
+      "neighborhood": "SANTA LUZIA",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.796835,
+      "longitude": -42.9809189,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": [
+        {
+          "situation": "Wounded",
+          "personType": "Civilian"
+        }
+      ]
+    },
+    {
+      "id": "d6643616-b36c-4f44-b2c8-402f931c5c36",
+      "documentNumber": 80027,
+      "date": "2026-11-29T14:30:00.000Z",
+      "address": "Morro do 48 - Senador Camará, Rio de Janeiro - RJ, 21825-080, Brasil",
+      "neighborhood": "SENADOR CAMARA",
+      "subNeighborhood": "",
+      "locality": "MORRO DO 48",
+      "latitude": -22.894855591283346,
+      "longitude": -43.478052649417776,
+      "reason": "Disputa",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": [
+        {
+          "situation": "Wounded",
+          "personType": "Civilian"
+        }
+      ]
+    },
+    {
+      "id": "7e643646-7b89-4fac-8a96-cbf9a5c1e16e",
+      "documentNumber": 80029,
+      "date": "2026-11-29T12:00:00.000Z",
+      "address": "Praça do Ó, Jardim Oceânico - Barra da Tijuca, Rio de Janeiro - RJ, 22620-280, Brasil",
+      "neighborhood": "BARRA DA TIJUCA",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -23.013275132117762,
+      "longitude": -43.31738951344483,
+      "reason": "Tentativa/Roubo",
+      "policeAction": true,
+      "agentPresence": true,
+      "victims": [
+        {
+          "situation": "Wounded",
+          "personType": "Civilian"
+        }
+      ]
+    },
     {
       "id": "e2e351d8-f2bd-4eab-9a25-f18a3f37f656",
       "documentNumber": 80023,
@@ -44,6 +119,26 @@
       "victims": []
     },
     {
+      "id": "b476b7a7-3d05-40af-b31a-c72a9051d7a9",
+      "documentNumber": 80032,
+      "date": "2026-11-28T20:00:00.000Z",
+      "address": "Praça Nossa Senhora de Nazaré - Anchieta, Rio de Janeiro - RJ, 21645-480, Brasil",
+      "neighborhood": "ANCHIETA",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.821628970976114,
+      "longitude": -43.39874357034194,
+      "reason": "Homicidio/Tentativa",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": [
+        {
+          "situation": "Dead",
+          "personType": "Civilian"
+        }
+      ]
+    },
+    {
       "id": "a5493099-72db-4bdf-9b74-7dfa81f3f144",
       "documentNumber": 80025,
       "date": "2026-11-28T15:00:00.000Z",
@@ -62,6 +157,36 @@
           "personType": "Civilian"
         }
       ]
+    },
+    {
+      "id": "7e06a4aa-7eff-4b94-8028-eca9c91653f3",
+      "documentNumber": 80033,
+      "date": "2026-11-28T00:00:00.000Z",
+      "address": "R. Joaquim Palhares - Estácio, Rio de Janeiro - RJ, 20260-080, Brasil",
+      "neighborhood": "ESTACIO",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.914332478635675,
+      "longitude": -43.207492195516544,
+      "reason": "Tentativa/Roubo de cargas",
+      "policeAction": true,
+      "agentPresence": true,
+      "victims": []
+    },
+    {
+      "id": "a7c349ae-16b4-4f48-be7d-0fed7910707d",
+      "documentNumber": 80019,
+      "date": "2026-11-28T00:00:00.000Z",
+      "address": "Estrada dos Bandeirantes - Camorim, Rio de Janeiro - RJ, 22783-113, Brasil",
+      "neighborhood": "CAMORIM",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.9849351258915,
+      "longitude": -43.42673112226274,
+      "reason": "Sequestro/Cárcere Privado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
     },
     {
       "id": "2b4ec96c-405c-47da-9f53-c9ce7a73e2e4",
@@ -102,21 +227,6 @@
           "personType": "Civilian"
         }
       ]
-    },
-    {
-      "id": "a7c349ae-16b4-4f48-be7d-0fed7910707d",
-      "documentNumber": 80019,
-      "date": "2026-11-28T00:00:00.000Z",
-      "address": "Estrada dos Bandeirantes - Camorim, Rio de Janeiro - RJ, 22783-113, Brasil",
-      "neighborhood": "CAMORIM",
-      "subNeighborhood": "",
-      "locality": "",
-      "latitude": -22.9849351258915,
-      "longitude": -43.42673112226274,
-      "reason": "Sequestro/Cárcere Privado",
-      "policeAction": false,
-      "agentPresence": false,
-      "victims": []
     },
     {
       "id": "af85ca81-c5a2-46d8-95d1-116ff8dfcc11",
@@ -228,26 +338,6 @@
       "victims": []
     },
     {
-      "id": "f85c0cf7-aefb-48fe-831d-4ba5d2e38c88",
-      "documentNumber": 80002,
-      "date": "2026-11-26T20:00:00.000Z",
-      "address": "Rua Francisco Cardoso de Almeida - Campo Lindo, Areal, Itaboraí - RJ, 24800-622, Brasil",
-      "neighborhood": "AREAL",
-      "subNeighborhood": "",
-      "locality": "",
-      "latitude": -22.725045965887293,
-      "longitude": -42.858433568122855,
-      "reason": "Homicidio/Tentativa",
-      "policeAction": false,
-      "agentPresence": true,
-      "victims": [
-        {
-          "situation": "Dead",
-          "personType": "Agent"
-        }
-      ]
-    },
-    {
       "id": "2c2a5029-1eb1-4471-bfaf-3bd6c9264960",
       "documentNumber": 80001,
       "date": "2026-11-26T20:00:00.000Z",
@@ -264,6 +354,26 @@
         {
           "situation": "Dead",
           "personType": "Civilian"
+        }
+      ]
+    },
+    {
+      "id": "f85c0cf7-aefb-48fe-831d-4ba5d2e38c88",
+      "documentNumber": 80002,
+      "date": "2026-11-26T20:00:00.000Z",
+      "address": "Rua Francisco Cardoso de Almeida - Campo Lindo, Areal, Itaboraí - RJ, 24800-622, Brasil",
+      "neighborhood": "AREAL",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.725045965887293,
+      "longitude": -42.858433568122855,
+      "reason": "Homicidio/Tentativa",
+      "policeAction": false,
+      "agentPresence": true,
+      "victims": [
+        {
+          "situation": "Dead",
+          "personType": "Agent"
         }
       ]
     },
@@ -383,6 +493,21 @@
       "victims": []
     },
     {
+      "id": "3f070335-59b6-4359-95b6-248a25650cb5",
+      "documentNumber": 80008,
+      "date": "2026-11-26T00:00:00.000Z",
+      "address": "Inferninho - Rosa dos Ventos, Nova Iguaçu - RJ, 26276-300, Brasil",
+      "neighborhood": "ROSA DOS VENTOS",
+      "subNeighborhood": "",
+      "locality": "INFERNINHO (BEN-10)",
+      "latitude": -22.744326,
+      "longitude": -43.506492,
+      "reason": "Ação policial",
+      "policeAction": true,
+      "agentPresence": true,
+      "victims": []
+    },
+    {
       "id": "33ce6db1-bcfa-4666-9de1-25b356db5102",
       "documentNumber": 80000,
       "date": "2026-11-26T00:00:00.000Z",
@@ -401,21 +526,6 @@
           "personType": "Civilian"
         }
       ]
-    },
-    {
-      "id": "3f070335-59b6-4359-95b6-248a25650cb5",
-      "documentNumber": 80008,
-      "date": "2026-11-26T00:00:00.000Z",
-      "address": "Inferninho - Rosa dos Ventos, Nova Iguaçu - RJ, 26276-300, Brasil",
-      "neighborhood": "ROSA DOS VENTOS",
-      "subNeighborhood": "",
-      "locality": "INFERNINHO (BEN-10)",
-      "latitude": -22.744326,
-      "longitude": -43.506492,
-      "reason": "Ação policial",
-      "policeAction": true,
-      "agentPresence": true,
-      "victims": []
     },
     {
       "id": "dae8e295-3683-4331-9541-7855c74965ab",
@@ -782,116 +892,6 @@
       "policeAction": true,
       "agentPresence": true,
       "victims": []
-    },
-    {
-      "id": "6360aae4-b202-44fb-aa43-295ef76b9a91",
-      "documentNumber": 79947,
-      "date": "2026-11-22T21:53:00.000Z",
-      "address": "Morro do Turano - Rio Comprido, Rio de Janeiro - RJ, 20261-160, Brasil",
-      "neighborhood": "RIO COMPRIDO",
-      "subNeighborhood": "",
-      "locality": "MORRO DO TURANO",
-      "latitude": -22.928808373693123,
-      "longitude": -43.21546255841897,
-      "reason": "Não identificado",
-      "policeAction": false,
-      "agentPresence": false,
-      "victims": []
-    },
-    {
-      "id": "a5210834-81b7-4577-9ee3-d3d745a7b9ae",
-      "documentNumber": 79954,
-      "date": "2026-11-22T19:00:00.000Z",
-      "address": "Rua Gago Coutinho, Parque Guinle - Laranjeiras, Rio de Janeiro - RJ, Brasil",
-      "neighborhood": "LARANJEIRAS",
-      "subNeighborhood": "",
-      "locality": "",
-      "latitude": -22.9313835,
-      "longitude": -43.181911,
-      "reason": "Não identificado",
-      "policeAction": false,
-      "agentPresence": false,
-      "victims": [
-        {
-          "situation": "Wounded",
-          "personType": "Civilian"
-        }
-      ]
-    },
-    {
-      "id": "c6b78185-d2cb-436e-a103-7a9fd57698c7",
-      "documentNumber": 79949,
-      "date": "2026-11-22T14:30:00.000Z",
-      "address": "Rua João Dias de Souza, 410 - Cabuçu, Itaboraí - RJ, Brasil",
-      "neighborhood": "CABUCU",
-      "subNeighborhood": "",
-      "locality": "",
-      "latitude": -22.820683,
-      "longitude": -42.891187,
-      "reason": "Suicídio",
-      "policeAction": false,
-      "agentPresence": true,
-      "victims": [
-        {
-          "situation": "Dead",
-          "personType": "Agent"
-        }
-      ]
-    },
-    {
-      "id": "fed46792-4367-4ee8-8616-b9c4ee784a9b",
-      "documentNumber": 79945,
-      "date": "2026-11-22T10:17:00.000Z",
-      "address": "Vila Rosali, São João de Meriti - RJ, Brasil",
-      "neighborhood": "VILA ROSALI",
-      "subNeighborhood": "",
-      "locality": "",
-      "latitude": -22.791262,
-      "longitude": -43.37410939999999,
-      "reason": "Ação policial",
-      "policeAction": true,
-      "agentPresence": true,
-      "victims": []
-    },
-    {
-      "id": "66f15cf9-aafa-400a-90d0-116bd5bbf8af",
-      "documentNumber": 79946,
-      "date": "2026-11-22T05:40:00.000Z",
-      "address": "Estrada dos Bandeirantes - Jacarepaguá, Rio de Janeiro - RJ, Brasil",
-      "neighborhood": "JACAREPAGUA",
-      "subNeighborhood": "",
-      "locality": "",
-      "latitude": -22.9611951,
-      "longitude": -43.3943582,
-      "reason": "Tentativa/Roubo",
-      "policeAction": true,
-      "agentPresence": true,
-      "victims": [
-        {
-          "situation": "Wounded",
-          "personType": "Civilian"
-        }
-      ]
-    },
-    {
-      "id": "a1e61643-e643-47fa-a068-21aaeb703ea3",
-      "documentNumber": 80018,
-      "date": "2026-11-22T00:00:00.000Z",
-      "address": "Shangri-La, Belford Roxo - RJ, 26150-060, Brasil",
-      "neighborhood": "SHANGRI LA",
-      "subNeighborhood": "",
-      "locality": "",
-      "latitude": -22.7177652,
-      "longitude": -43.4134841,
-      "reason": "Disputa",
-      "policeAction": false,
-      "agentPresence": false,
-      "victims": [
-        {
-          "situation": "Dead",
-          "personType": "Civilian"
-        }
-      ]
     }
   ]
 }
