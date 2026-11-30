@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T09:55:39.604Z",
+  "generatedAt": "2026-11-30T23:17:33.454Z",
   "source": {
     "name": "Instituto Fogo Cruzado",
     "url": "https://fogocruzado.org.br/",
@@ -10,8 +10,82 @@
     "state": "Rio de Janeiro",
     "retention": "Histórico acumulado desde a ativação"
   },
-  "count": 673,
+  "count": 677,
   "occurrences": [
+    {
+      "id": "0c4cc952-33c7-4ba4-8039-c1cad8b0928b",
+      "documentNumber": 80037,
+      "date": "2026-11-30T10:00:00.000Z",
+      "address": "Jardim Novo - Realengo, Rio de Janeiro - RJ, Brasil",
+      "neighborhood": "REALENGO",
+      "subNeighborhood": "JARDIM NOVO",
+      "locality": "",
+      "latitude": -22.8786524,
+      "longitude": -43.42851719999999,
+      "reason": "Operação policial",
+      "policeAction": true,
+      "agentPresence": true,
+      "victims": []
+    },
+    {
+      "id": "b0d0b42e-d004-440c-8841-80498cd83fed",
+      "documentNumber": 80041,
+      "date": "2026-11-30T00:00:00.000Z",
+      "address": "Ibirapitanga, Itaguaí - RJ, 23812-010, Brasil",
+      "neighborhood": "IBIRAPITANGA",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.8512154,
+      "longitude": -43.7552379,
+      "reason": "Disputa",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": [
+        {
+          "situation": "Dead",
+          "personType": "Civilian"
+        },
+        {
+          "situation": "Dead",
+          "personType": "Civilian"
+        }
+      ]
+    },
+    {
+      "id": "344fb187-0a53-4251-9754-76f7a5aecf96",
+      "documentNumber": 80035,
+      "date": "2026-11-29T20:00:00.000Z",
+      "address": "Posto 8 - Avenida Lúcio Costa - Barra da Tijuca, Rio de Janeiro - RJ, Brasil",
+      "neighborhood": "BARRA DA TIJUCA",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -23.0108239,
+      "longitude": -43.3619391,
+      "reason": "Tentativa/Roubo",
+      "policeAction": false,
+      "agentPresence": true,
+      "victims": [
+        {
+          "situation": "Wounded",
+          "personType": "Civilian"
+        }
+      ]
+    },
+    {
+      "id": "a638cb8e-1fe1-4d5c-af2b-7f4016d68397",
+      "documentNumber": 80040,
+      "date": "2026-11-29T20:00:00.000Z",
+      "address": "Jardim Império - Vila Nova, Nova Iguaçu - RJ, 26225-560, Brasil",
+      "neighborhood": "VILA NOVA",
+      "subNeighborhood": "JARDIM IMPERIO",
+      "locality": "",
+      "latitude": -22.7636884,
+      "longitude": -43.4252396,
+      "reason": "Ação policial",
+      "policeAction": true,
+      "agentPresence": true,
+      "victims": []
+    },
     {
       "id": "1560ac37-02a3-4ac2-a73d-7668f099c7e4",
       "documentNumber": 80028,
@@ -565,15 +639,15 @@
           "personType": "Civilian"
         },
         {
-          "situation": "Wounded",
-          "personType": "Civilian"
-        },
-        {
-          "situation": "Wounded",
-          "personType": "Civilian"
-        },
-        {
           "situation": "Dead",
+          "personType": "Civilian"
+        },
+        {
+          "situation": "Wounded",
+          "personType": "Civilian"
+        },
+        {
+          "situation": "Wounded",
           "personType": "Civilian"
         }
       ]

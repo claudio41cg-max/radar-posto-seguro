@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T09:55:39.602Z",
+  "generatedAt": "2026-11-30T23:17:33.451Z",
   "source": {
     "name": "Instituto Fogo Cruzado",
     "url": "https://fogocruzado.org.br/",
@@ -10,9 +10,83 @@
     "coverage": "Municípios atendidos pelo Instituto Fogo Cruzado no estado",
     "days": 7
   },
-  "count": 50,
-  "lastUpdate": "2026-11-29T22:02:35-03:00",
+  "count": 54,
+  "lastUpdate": "2026-11-30T17:08:52-03:00",
   "occurrences": [
+    {
+      "id": "0c4cc952-33c7-4ba4-8039-c1cad8b0928b",
+      "documentNumber": 80037,
+      "date": "2026-11-30T10:00:00.000Z",
+      "address": "Jardim Novo - Realengo, Rio de Janeiro - RJ, Brasil",
+      "neighborhood": "REALENGO",
+      "subNeighborhood": "JARDIM NOVO",
+      "locality": "",
+      "latitude": -22.8786524,
+      "longitude": -43.42851719999999,
+      "reason": "Operação policial",
+      "policeAction": true,
+      "agentPresence": true,
+      "victims": []
+    },
+    {
+      "id": "b0d0b42e-d004-440c-8841-80498cd83fed",
+      "documentNumber": 80041,
+      "date": "2026-11-30T00:00:00.000Z",
+      "address": "Ibirapitanga, Itaguaí - RJ, 23812-010, Brasil",
+      "neighborhood": "IBIRAPITANGA",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.8512154,
+      "longitude": -43.7552379,
+      "reason": "Disputa",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": [
+        {
+          "situation": "Dead",
+          "personType": "Civilian"
+        },
+        {
+          "situation": "Dead",
+          "personType": "Civilian"
+        }
+      ]
+    },
+    {
+      "id": "344fb187-0a53-4251-9754-76f7a5aecf96",
+      "documentNumber": 80035,
+      "date": "2026-11-29T20:00:00.000Z",
+      "address": "Posto 8 - Avenida Lúcio Costa - Barra da Tijuca, Rio de Janeiro - RJ, Brasil",
+      "neighborhood": "BARRA DA TIJUCA",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -23.0108239,
+      "longitude": -43.3619391,
+      "reason": "Tentativa/Roubo",
+      "policeAction": false,
+      "agentPresence": true,
+      "victims": [
+        {
+          "situation": "Wounded",
+          "personType": "Civilian"
+        }
+      ]
+    },
+    {
+      "id": "a638cb8e-1fe1-4d5c-af2b-7f4016d68397",
+      "documentNumber": 80040,
+      "date": "2026-11-29T20:00:00.000Z",
+      "address": "Jardim Império - Vila Nova, Nova Iguaçu - RJ, 26225-560, Brasil",
+      "neighborhood": "VILA NOVA",
+      "subNeighborhood": "JARDIM IMPERIO",
+      "locality": "",
+      "latitude": -22.7636884,
+      "longitude": -43.4252396,
+      "reason": "Ação policial",
+      "policeAction": true,
+      "agentPresence": true,
+      "victims": []
+    },
     {
       "id": "1560ac37-02a3-4ac2-a73d-7668f099c7e4",
       "documentNumber": 80028,
@@ -159,21 +233,6 @@
       ]
     },
     {
-      "id": "7e06a4aa-7eff-4b94-8028-eca9c91653f3",
-      "documentNumber": 80033,
-      "date": "2026-11-28T00:00:00.000Z",
-      "address": "R. Joaquim Palhares - Estácio, Rio de Janeiro - RJ, 20260-080, Brasil",
-      "neighborhood": "ESTACIO",
-      "subNeighborhood": "",
-      "locality": "",
-      "latitude": -22.914332478635675,
-      "longitude": -43.207492195516544,
-      "reason": "Tentativa/Roubo de cargas",
-      "policeAction": true,
-      "agentPresence": true,
-      "victims": []
-    },
-    {
       "id": "a7c349ae-16b4-4f48-be7d-0fed7910707d",
       "documentNumber": 80019,
       "date": "2026-11-28T00:00:00.000Z",
@@ -207,6 +266,21 @@
           "personType": "Civilian"
         }
       ]
+    },
+    {
+      "id": "7e06a4aa-7eff-4b94-8028-eca9c91653f3",
+      "documentNumber": 80033,
+      "date": "2026-11-28T00:00:00.000Z",
+      "address": "R. Joaquim Palhares - Estácio, Rio de Janeiro - RJ, 20260-080, Brasil",
+      "neighborhood": "ESTACIO",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.914332478635675,
+      "longitude": -43.207492195516544,
+      "reason": "Tentativa/Roubo de cargas",
+      "policeAction": true,
+      "agentPresence": true,
+      "victims": []
     },
     {
       "id": "b54b394f-2dbe-4acf-ab36-e5581d360563",
@@ -338,26 +412,6 @@
       "victims": []
     },
     {
-      "id": "2c2a5029-1eb1-4471-bfaf-3bd6c9264960",
-      "documentNumber": 80001,
-      "date": "2026-11-26T20:00:00.000Z",
-      "address": "Jardim Pernambuco, Nova Iguaçu - RJ, Brasil",
-      "neighborhood": "JARDIM PERNAMBUCO",
-      "subNeighborhood": "",
-      "locality": "",
-      "latitude": -22.7536883,
-      "longitude": -43.4993795,
-      "reason": "Disputa",
-      "policeAction": false,
-      "agentPresence": false,
-      "victims": [
-        {
-          "situation": "Dead",
-          "personType": "Civilian"
-        }
-      ]
-    },
-    {
       "id": "f85c0cf7-aefb-48fe-831d-4ba5d2e38c88",
       "documentNumber": 80002,
       "date": "2026-11-26T20:00:00.000Z",
@@ -374,6 +428,26 @@
         {
           "situation": "Dead",
           "personType": "Agent"
+        }
+      ]
+    },
+    {
+      "id": "2c2a5029-1eb1-4471-bfaf-3bd6c9264960",
+      "documentNumber": 80001,
+      "date": "2026-11-26T20:00:00.000Z",
+      "address": "Jardim Pernambuco, Nova Iguaçu - RJ, Brasil",
+      "neighborhood": "JARDIM PERNAMBUCO",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.7536883,
+      "longitude": -43.4993795,
+      "reason": "Disputa",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": [
+        {
+          "situation": "Dead",
+          "personType": "Civilian"
         }
       ]
     },
@@ -493,21 +567,6 @@
       "victims": []
     },
     {
-      "id": "3f070335-59b6-4359-95b6-248a25650cb5",
-      "documentNumber": 80008,
-      "date": "2026-11-26T00:00:00.000Z",
-      "address": "Inferninho - Rosa dos Ventos, Nova Iguaçu - RJ, 26276-300, Brasil",
-      "neighborhood": "ROSA DOS VENTOS",
-      "subNeighborhood": "",
-      "locality": "INFERNINHO (BEN-10)",
-      "latitude": -22.744326,
-      "longitude": -43.506492,
-      "reason": "Ação policial",
-      "policeAction": true,
-      "agentPresence": true,
-      "victims": []
-    },
-    {
       "id": "33ce6db1-bcfa-4666-9de1-25b356db5102",
       "documentNumber": 80000,
       "date": "2026-11-26T00:00:00.000Z",
@@ -526,6 +585,21 @@
           "personType": "Civilian"
         }
       ]
+    },
+    {
+      "id": "3f070335-59b6-4359-95b6-248a25650cb5",
+      "documentNumber": 80008,
+      "date": "2026-11-26T00:00:00.000Z",
+      "address": "Inferninho - Rosa dos Ventos, Nova Iguaçu - RJ, 26276-300, Brasil",
+      "neighborhood": "ROSA DOS VENTOS",
+      "subNeighborhood": "",
+      "locality": "INFERNINHO (BEN-10)",
+      "latitude": -22.744326,
+      "longitude": -43.506492,
+      "reason": "Ação policial",
+      "policeAction": true,
+      "agentPresence": true,
+      "victims": []
     },
     {
       "id": "dae8e295-3683-4331-9541-7855c74965ab",
@@ -566,15 +640,15 @@
           "personType": "Civilian"
         },
         {
-          "situation": "Wounded",
-          "personType": "Civilian"
-        },
-        {
-          "situation": "Wounded",
-          "personType": "Civilian"
-        },
-        {
           "situation": "Dead",
+          "personType": "Civilian"
+        },
+        {
+          "situation": "Wounded",
+          "personType": "Civilian"
+        },
+        {
+          "situation": "Wounded",
           "personType": "Civilian"
         }
       ]
