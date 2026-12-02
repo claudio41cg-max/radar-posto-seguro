@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T11:54:33.677Z",
+  "generatedAt": "2026-12-02T10:40:33.752Z",
   "source": {
     "name": "Instituto Fogo Cruzado",
     "url": "https://fogocruzado.org.br/",
@@ -10,8 +10,120 @@
     "state": "Rio de Janeiro",
     "retention": "Histórico acumulado desde a ativação"
   },
-  "count": 683,
+  "count": 689,
   "occurrences": [
+    {
+      "id": "f6c6d272-d40a-4fc4-b727-ae0965ab35c2",
+      "documentNumber": 80057,
+      "date": "2026-12-01T22:00:00.000Z",
+      "address": "Comunidade Beira-Rio -  Centro de Engenheiro Pedreira, Japeri - RJ, 26445-000, Brasil",
+      "neighborhood": "CENTRO DE ENGENHEIRO PEDREIRA",
+      "subNeighborhood": "",
+      "locality": "COMUNIDADE BEIRA-RIO",
+      "latitude": -22.67584806,
+      "longitude": -43.60729266,
+      "reason": "Ação policial",
+      "policeAction": true,
+      "agentPresence": true,
+      "victims": [
+        {
+          "situation": "Wounded",
+          "personType": "Civilian"
+        },
+        {
+          "situation": "Wounded",
+          "personType": "Civilian"
+        },
+        {
+          "situation": "Wounded",
+          "personType": "Civilian"
+        },
+        {
+          "situation": "Wounded",
+          "personType": "Civilian"
+        }
+      ]
+    },
+    {
+      "id": "fc7962d4-9d85-4a40-a766-130a37ce74ba",
+      "documentNumber": 80058,
+      "date": "2026-12-01T22:00:00.000Z",
+      "address": "Buraco do Boi - Parque Flora, Nova Iguaçu - RJ, 26040-200, Brasil",
+      "neighborhood": "PARQUE FLORA",
+      "subNeighborhood": "",
+      "locality": "BURACO DO BOI",
+      "latitude": -22.707769,
+      "longitude": -43.451663,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
+    {
+      "id": "be784e17-3c9b-473d-9cdb-0b864feb8765",
+      "documentNumber": 80056,
+      "date": "2026-12-01T22:00:00.000Z",
+      "address": "Morro do Fubá (Complexo do Fubá) - Cascadura, Rio de Janeiro - RJ, 21311-130, Brasil",
+      "neighborhood": "CASCADURA",
+      "subNeighborhood": "",
+      "locality": "MORRO DO FUBA (COMPLEXO DO FUBA)",
+      "latitude": -22.892324971301786,
+      "longitude": -43.33377861518315,
+      "reason": "Ação policial",
+      "policeAction": true,
+      "agentPresence": true,
+      "victims": []
+    },
+    {
+      "id": "1e924be9-1911-47f8-8492-1ed636f771d1",
+      "documentNumber": 80054,
+      "date": "2026-12-01T20:30:00.000Z",
+      "address": "Colônia Juliano Moreira - Jacarepaguá, Rio de Janeiro - RJ, 22713-550, Brasil",
+      "neighborhood": "JACAREPAGUA",
+      "subNeighborhood": "",
+      "locality": "COLONIA JULIANO MOREIRA",
+      "latitude": -22.934696168550737,
+      "longitude": -43.39342490862055,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": true,
+      "victims": []
+    },
+    {
+      "id": "030b4b33-fda1-4d7e-bcad-51b4e10f7932",
+      "documentNumber": 80055,
+      "date": "2026-12-01T17:00:00.000Z",
+      "address": "Comunidade do Cação - Brisa Mar, Itaguaí - RJ, 23826-234, Brasil",
+      "neighborhood": "BRISA MAR",
+      "subNeighborhood": "",
+      "locality": "COMUNIDADE DO CACAO",
+      "latitude": -22.872963970070618,
+      "longitude": -43.80472567626134,
+      "reason": "Disputa",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
+    {
+      "id": "c12dfbb9-a8b5-4a7a-bcbc-0f50ee6c3f07",
+      "documentNumber": 80053,
+      "date": "2026-12-01T11:00:00.000Z",
+      "address": "Rua Lima Drumond - Vaz Lobo, Rio de Janeiro - RJ, Brasil",
+      "neighborhood": "VAZ LOBO",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.8605117,
+      "longitude": -43.3266489,
+      "reason": "Homicidio/Tentativa",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": [
+        {
+          "situation": "Dead",
+          "personType": "Civilian"
+        }
+      ]
+    },
     {
       "id": "238bb527-e107-4758-8e7c-61df681135b4",
       "documentNumber": 80050,
@@ -46,13 +158,13 @@
       "id": "16148521-da67-495d-8bf9-5c1d0a8658d2",
       "documentNumber": 80045,
       "date": "2026-11-30T19:30:00.000Z",
-      "address": "Centro de Engenheiro Pedreira, Japeri - RJ, 26455-010, Brasil",
+      "address": "Centro de Engenheiro Pedreira, Japeri - RJ, Brasil",
       "neighborhood": "CENTRO DE ENGENHEIRO PEDREIRA",
       "subNeighborhood": "",
       "locality": "",
-      "latitude": -22.668927074353363,
-      "longitude": -43.60544522388231,
-      "reason": "Homicidio/Tentativa",
+      "latitude": -22.6782533,
+      "longitude": -43.6063309,
+      "reason": "Não identificado",
       "policeAction": false,
       "agentPresence": false,
       "victims": [
@@ -279,13 +391,13 @@
     {
       "id": "b476b7a7-3d05-40af-b31a-c72a9051d7a9",
       "documentNumber": 80032,
-      "date": "2026-11-28T20:00:00.000Z",
-      "address": "Praça Nossa Senhora de Nazaré - Anchieta, Rio de Janeiro - RJ, 21645-480, Brasil",
+      "date": "2026-11-28T22:00:00.000Z",
+      "address": "Rua Padre Mário Versé - Anchieta, Rio de Janeiro - RJ, 21645-480, Brasil",
       "neighborhood": "ANCHIETA",
       "subNeighborhood": "",
       "locality": "",
-      "latitude": -22.821628970976114,
-      "longitude": -43.39874357034194,
+      "latitude": -22.82146580322906,
+      "longitude": -43.398991674675834,
       "reason": "Homicidio/Tentativa",
       "policeAction": false,
       "agentPresence": false,
@@ -740,11 +852,11 @@
       "agentPresence": true,
       "victims": [
         {
-          "situation": "Wounded",
+          "situation": "Dead",
           "personType": "Civilian"
         },
         {
-          "situation": "Dead",
+          "situation": "Wounded",
           "personType": "Civilian"
         },
         {
