@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T10:40:33.752Z",
+  "generatedAt": "2026-12-03T12:56:29.408Z",
   "source": {
     "name": "Instituto Fogo Cruzado",
     "url": "https://fogocruzado.org.br/",
@@ -10,12 +10,121 @@
     "state": "Rio de Janeiro",
     "retention": "Histórico acumulado desde a ativação"
   },
-  "count": 689,
+  "count": 699,
   "occurrences": [
+    {
+      "id": "73153827-4e70-4e24-9788-9218c6a9db83",
+      "documentNumber": 80071,
+      "date": "2026-12-03T03:00:00.000Z",
+      "address": " Morro da Caixa d'Água - Vila das Mangueiras, Centro, Queimados - RJ, 26383-971, Brasil",
+      "neighborhood": "CENTRO",
+      "subNeighborhood": "VILA DAS MANGUEIRAS",
+      "locality": "MORRO DA CAIXA D'AGUA",
+      "latitude": -22.715112022230915,
+      "longitude": -43.55277748346711,
+      "reason": "Ação policial",
+      "policeAction": true,
+      "agentPresence": true,
+      "victims": []
+    },
+    {
+      "id": "696a824e-7575-49d3-973e-25a6d890895f",
+      "documentNumber": 80069,
+      "date": "2026-12-02T23:37:00.000Z",
+      "address": "Gramacho, Duque de Caxias - RJ, Brasil",
+      "neighborhood": "GRAMACHO",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.7523096,
+      "longitude": -43.2739077,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
+    {
+      "id": "786992bf-6a02-490d-bdb7-df6d39e97489",
+      "documentNumber": 80068,
+      "date": "2026-12-02T20:30:00.000Z",
+      "address": "Comunidade do Terreirão - Recreio dos Bandeirantes, Rio de Janeiro - RJ, 22795-150, Brasil",
+      "neighborhood": "RECREIO DOS BANDEIRANTES",
+      "subNeighborhood": "",
+      "locality": "Comunidade DO TERREIRAO",
+      "latitude": -23.02478446,
+      "longitude": -43.47595282,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
+    {
+      "id": "0d284c4d-2f65-473f-9d0d-27ac1cf68f40",
+      "documentNumber": 80060,
+      "date": "2026-12-02T10:00:00.000Z",
+      "address": "Vila Aliança - Bangu, Rio de Janeiro - RJ, Brasil",
+      "neighborhood": "BANGU",
+      "subNeighborhood": "",
+      "locality": "VILA ALIANCA",
+      "latitude": -22.8694071,
+      "longitude": -43.4790849,
+      "reason": "Operação policial",
+      "policeAction": true,
+      "agentPresence": true,
+      "victims": [
+        {
+          "situation": "Dead",
+          "personType": "Civilian"
+        },
+        {
+          "situation": "Dead",
+          "personType": "Civilian"
+        }
+      ]
+    },
+    {
+      "id": "eeb3a453-634b-4464-a664-e5dde59f77f5",
+      "documentNumber": 80064,
+      "date": "2026-12-02T09:00:00.000Z",
+      "address": "Comunidade do Cebolô - Arsenal , São Gonçalo - RJ, 24755-120, Brasil",
+      "neighborhood": "ARSENAL",
+      "subNeighborhood": "",
+      "locality": "COMUNIDADE DO CEBOLO",
+      "latitude": -22.861469,
+      "longitude": -43.012267,
+      "reason": "Ação policial",
+      "policeAction": true,
+      "agentPresence": true,
+      "victims": [
+        {
+          "situation": "Wounded",
+          "personType": "Civilian"
+        }
+      ]
+    },
+    {
+      "id": "84679059-7ed2-4760-b73c-548bc42ae0fc",
+      "documentNumber": 80059,
+      "date": "2026-12-02T09:00:00.000Z",
+      "address": " Acari, Rio de Janeiro - RJ, 21531-010, Brasil",
+      "neighborhood": "ACARI",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.8252233,
+      "longitude": -43.3488392,
+      "reason": "Ação policial",
+      "policeAction": true,
+      "agentPresence": true,
+      "victims": [
+        {
+          "situation": "Wounded",
+          "personType": "Civilian"
+        }
+      ]
+    },
     {
       "id": "f6c6d272-d40a-4fc4-b727-ae0965ab35c2",
       "documentNumber": 80057,
-      "date": "2026-12-01T22:00:00.000Z",
+      "date": "2026-12-02T03:00:00.000Z",
       "address": "Comunidade Beira-Rio -  Centro de Engenheiro Pedreira, Japeri - RJ, 26445-000, Brasil",
       "neighborhood": "CENTRO DE ENGENHEIRO PEDREIRA",
       "subNeighborhood": "",
@@ -43,6 +152,56 @@
           "personType": "Civilian"
         }
       ]
+    },
+    {
+      "id": "a183eaea-5baa-4df2-9e9e-69ae34795aee",
+      "documentNumber": 80061,
+      "date": "2026-12-02T00:00:00.000Z",
+      "address": "Inferninho (Ben-10) - Rosa dos Ventos, Nova Iguaçu - RJ, 26276-300, Brasil",
+      "neighborhood": "ROSA DOS VENTOS",
+      "subNeighborhood": "",
+      "locality": "INFERNINHO (BEN-10)",
+      "latitude": -22.744169,
+      "longitude": -43.506532,
+      "reason": "Operação policial",
+      "policeAction": true,
+      "agentPresence": true,
+      "victims": []
+    },
+    {
+      "id": "56b0855b-c9b2-4ad1-a892-b5a0fa575705",
+      "documentNumber": 80063,
+      "date": "2026-12-02T00:00:00.000Z",
+      "address": "Madureira, Rio de Janeiro - RJ, 21360-200, Brasil",
+      "neighborhood": "MADUREIRA",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.86786142706172,
+      "longitude": -43.33487749577649,
+      "reason": "Homicidio/Tentativa",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": [
+        {
+          "situation": "Dead",
+          "personType": "Civilian"
+        }
+      ]
+    },
+    {
+      "id": "326d7f3a-9956-4b90-aba6-a1ca68450eb1",
+      "documentNumber": 80070,
+      "date": "2026-12-02T00:00:00.000Z",
+      "address": "Shangri La, Belford Roxo - RJ, 26150-060, Brasil",
+      "neighborhood": "SHANGRI LA",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.7177652,
+      "longitude": -43.4134841,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
     },
     {
       "id": "fc7962d4-9d85-4a40-a766-130a37ce74ba",
@@ -86,7 +245,7 @@
       "longitude": -43.39342490862055,
       "reason": "Não identificado",
       "policeAction": false,
-      "agentPresence": true,
+      "agentPresence": false,
       "victims": []
     },
     {
@@ -152,6 +311,21 @@
       "reason": "Não identificado",
       "policeAction": false,
       "agentPresence": false,
+      "victims": []
+    },
+    {
+      "id": "599066ba-7ea4-499c-bcfd-12eacb840145",
+      "documentNumber": 80065,
+      "date": "2026-12-01T00:00:00.000Z",
+      "address": "Comunidade do Ferroviário - Centro de Japeri, Japeri - RJ, 26425-000, Brasil",
+      "neighborhood": "CENTRO DE JAPERI",
+      "subNeighborhood": "",
+      "locality": "COMUNIDADE DO FERROVIÁRIO",
+      "latitude": -22.677342,
+      "longitude": -43.6168385,
+      "reason": "Ação policial",
+      "policeAction": true,
+      "agentPresence": true,
       "victims": []
     },
     {
