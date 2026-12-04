@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T17:04:32.774Z",
+  "generatedAt": "2026-12-04T23:49:12.706Z",
   "source": {
     "name": "Instituto Fogo Cruzado",
     "url": "https://fogocruzado.org.br/",
@@ -10,42 +10,72 @@
     "state": "Rio de Janeiro",
     "retention": "Histórico acumulado desde a ativação"
   },
-  "count": 710,
+  "count": 716,
   "occurrences": [
     {
-      "id": "ae6ffb7e-6b4f-4fbb-88ab-8a3c2297a549",
-      "documentNumber": 80085,
-      "date": "2026-12-04T10:00:00.000Z",
-      "address": "Fonseca, Niterói - RJ, 24120-191, Brasil",
-      "neighborhood": "FONSECA",
+      "id": "8f2052b2-d14a-4253-a5dd-99dc6bbd1fb9",
+      "documentNumber": 80093,
+      "date": "2026-12-04T19:20:00.000Z",
+      "address": "Rua Orica - Brás de Pina, Rio de Janeiro - RJ, Brasil",
+      "neighborhood": "BRAS DE PINA",
       "subNeighborhood": "",
       "locality": "",
-      "latitude": -22.88120655518839,
-      "longitude": -43.090460221951304,
+      "latitude": -22.8304039,
+      "longitude": -43.2960944,
       "reason": "Não identificado",
       "policeAction": false,
       "agentPresence": false,
       "victims": []
     },
     {
+      "id": "7e5bf4e7-3749-4e96-af5b-a73cc2aac491",
+      "documentNumber": 80092,
+      "date": "2026-12-04T16:30:00.000Z",
+      "address": "Gardênia Azul, Rio de Janeiro - RJ, Brasil",
+      "neighborhood": "GARDENIA AZUL",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.9582037,
+      "longitude": -43.3529536,
+      "reason": "Ação policial",
+      "policeAction": true,
+      "agentPresence": true,
+      "victims": []
+    },
+    {
+      "id": "ae6ffb7e-6b4f-4fbb-88ab-8a3c2297a549",
+      "documentNumber": 80085,
+      "date": "2026-12-04T10:30:00.000Z",
+      "address": "Alameda São Boaventura, 343 - Fonseca, Niterói - RJ, 24120-196, Brasil",
+      "neighborhood": "FONSECA",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.8804926,
+      "longitude": -43.1011177,
+      "reason": "Ação policial",
+      "policeAction": true,
+      "agentPresence": true,
+      "victims": []
+    },
+    {
       "id": "fb2f773f-85d7-4b5b-ba6d-ff0a703d4676",
       "documentNumber": 80084,
       "date": "2026-12-04T08:44:00.000Z",
-      "address": "Complexo do Chapadão, R. Cel. Moreira César, Pavuna, Rio de Janeiro - RJ, 21655-180, Brasil",
+      "address": "Complexo do Chapadão - Pavuna, Rio de Janeiro - RJ, 21655-180, Brasil",
       "neighborhood": "PAVUNA",
       "subNeighborhood": "",
       "locality": "COMPLEXO DO CHAPADAO",
-      "latitude": -22.8172251,
-      "longitude": -43.3798729,
+      "latitude": -22.822990086235126,
+      "longitude": -43.37883125219549,
       "reason": "Não identificado",
       "policeAction": false,
-      "agentPresence": true,
+      "agentPresence": false,
       "victims": []
     },
     {
       "id": "4a7fbaf3-349a-44bc-8be0-5df61348c3f0",
       "documentNumber": 80082,
-      "date": "2026-12-03T23:00:00.000Z",
+      "date": "2026-12-04T03:00:00.000Z",
       "address": "R. Dr. Furquim Mendes, Corte 8 (Complexo da Mangueirinha), Vila Centenário, Centenário, Duque de Caxias - RJ, 25030-170, Brasil",
       "neighborhood": "CENTENARIO",
       "subNeighborhood": "VILA CENTENARIO",
@@ -63,6 +93,21 @@
       ]
     },
     {
+      "id": "e7aa549f-10a5-4604-acdf-aedc1231e2b2",
+      "documentNumber": 80091,
+      "date": "2026-12-03T23:30:00.000Z",
+      "address": "Corte 8 (Complexo da Mangueirinha)  - Vila Centenario, Duque de Caxias - RJ, 25030-050, Brasil",
+      "neighborhood": "CENTENARIO",
+      "subNeighborhood": "",
+      "locality": "CORTE 8 (COMPLEXO DA MANGUEIRINHA)",
+      "latitude": -22.77095968425896,
+      "longitude": -43.30980255,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
+    {
       "id": "9a9b554e-45e5-4c6d-8554-d64aded337df",
       "documentNumber": 80083,
       "date": "2026-12-03T22:00:00.000Z",
@@ -76,6 +121,26 @@
       "policeAction": true,
       "agentPresence": true,
       "victims": []
+    },
+    {
+      "id": "7d184b30-3fb9-4bf5-9b34-0ef01e92f307",
+      "documentNumber": 80089,
+      "date": "2026-12-03T17:00:00.000Z",
+      "address": "Rua Tiaia, 14 - Rocha Miranda, Rio de Janeiro - RJ, 21545-020, Brasil",
+      "neighborhood": "ROCHA MIRANDA",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.84999757392461,
+      "longitude": -43.34614416008863,
+      "reason": "Homicidio/Tentativa",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": [
+        {
+          "situation": "Dead",
+          "personType": "Civilian"
+        }
+      ]
     },
     {
       "id": "2887f56e-c1db-40e8-b773-c672f7e7f8cb",
@@ -104,6 +169,21 @@
           "personType": "Civilian"
         }
       ]
+    },
+    {
+      "id": "12a1e205-b461-4449-a62b-5e188cdf5d06",
+      "documentNumber": 80090,
+      "date": "2026-12-03T12:30:00.000Z",
+      "address": "R. Dr. Mario Vianna - Santa Rosa, Niterói - RJ, 24241-001, Brasil",
+      "neighborhood": "SANTA ROSA",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.905312688335734,
+      "longitude": -43.09034419749579,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
     },
     {
       "id": "ab740207-358c-4914-9d0b-a7f2640066db",
@@ -209,12 +289,12 @@
       "id": "200c9ab0-4ca2-492b-bcd8-04b9a5c08f00",
       "documentNumber": 80076,
       "date": "2026-12-02T22:30:00.000Z",
-      "address": "Comunidade Fábrica - Centro, Distrito Sede, Paracambi - RJ, 26600-000, Brasil",
+      "address": "R. Afonso Franco - Raia,  Distrito Sede, Paracambi - RJ, 26600-000, Brasil",
       "neighborhood": "DISTRITO SEDE",
-      "subNeighborhood": "CENTRO",
+      "subNeighborhood": "RAIA",
       "locality": "",
-      "latitude": -22.605122956457784,
-      "longitude": -43.708541447105446,
+      "latitude": -22.604672965571154,
+      "longitude": -43.703449456087526,
       "reason": "Homicidio/Tentativa",
       "policeAction": false,
       "agentPresence": false,
@@ -248,6 +328,21 @@
           "personType": "Civilian"
         }
       ]
+    },
+    {
+      "id": "cfcbd1bd-4f5f-42fa-b799-e841396b6b3c",
+      "documentNumber": 80088,
+      "date": "2026-12-02T21:00:00.000Z",
+      "address": "Chacrinha, Japeri - RJ, 26440-570, Brasil",
+      "neighborhood": "CHACRINHA",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.643323597715714,
+      "longitude": -43.645776973880864,
+      "reason": "Homicidio/Tentativa",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
     },
     {
       "id": "786992bf-6a02-490d-bdb7-df6d39e97489",
