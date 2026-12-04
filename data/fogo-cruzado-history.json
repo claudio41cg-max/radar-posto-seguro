@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T08:16:03.916Z",
+  "generatedAt": "2026-12-04T17:04:32.774Z",
   "source": {
     "name": "Instituto Fogo Cruzado",
     "url": "https://fogocruzado.org.br/",
@@ -10,14 +10,79 @@
     "state": "Rio de Janeiro",
     "retention": "Histórico acumulado desde a ativação"
   },
-  "count": 706,
+  "count": 710,
   "occurrences": [
+    {
+      "id": "ae6ffb7e-6b4f-4fbb-88ab-8a3c2297a549",
+      "documentNumber": 80085,
+      "date": "2026-12-04T10:00:00.000Z",
+      "address": "Fonseca, Niterói - RJ, 24120-191, Brasil",
+      "neighborhood": "FONSECA",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.88120655518839,
+      "longitude": -43.090460221951304,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
+    {
+      "id": "fb2f773f-85d7-4b5b-ba6d-ff0a703d4676",
+      "documentNumber": 80084,
+      "date": "2026-12-04T08:44:00.000Z",
+      "address": "Complexo do Chapadão, R. Cel. Moreira César, Pavuna, Rio de Janeiro - RJ, 21655-180, Brasil",
+      "neighborhood": "PAVUNA",
+      "subNeighborhood": "",
+      "locality": "COMPLEXO DO CHAPADAO",
+      "latitude": -22.8172251,
+      "longitude": -43.3798729,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": true,
+      "victims": []
+    },
+    {
+      "id": "4a7fbaf3-349a-44bc-8be0-5df61348c3f0",
+      "documentNumber": 80082,
+      "date": "2026-12-03T23:00:00.000Z",
+      "address": "R. Dr. Furquim Mendes, Corte 8 (Complexo da Mangueirinha), Vila Centenário, Centenário, Duque de Caxias - RJ, 25030-170, Brasil",
+      "neighborhood": "CENTENARIO",
+      "subNeighborhood": "VILA CENTENARIO",
+      "locality": "CORTE 8 (COMPLEXO DA MANGUEIRINHA)",
+      "latitude": -22.7693941,
+      "longitude": -43.3130514,
+      "reason": "Ação policial",
+      "policeAction": true,
+      "agentPresence": true,
+      "victims": [
+        {
+          "situation": "Dead",
+          "personType": "Civilian"
+        }
+      ]
+    },
+    {
+      "id": "9a9b554e-45e5-4c6d-8554-d64aded337df",
+      "documentNumber": 80083,
+      "date": "2026-12-03T22:00:00.000Z",
+      "address": "Morro do Urubu (Complexo do Urubu) - Piedade, Rio de Janeiro - RJ, Brasil",
+      "neighborhood": "PIEDADE",
+      "subNeighborhood": "",
+      "locality": "MORRO DO URUBU (COMPLEXO DO URUBU)",
+      "latitude": -22.87657404,
+      "longitude": -43.30422326,
+      "reason": "Ação policial",
+      "policeAction": true,
+      "agentPresence": true,
+      "victims": []
+    },
     {
       "id": "2887f56e-c1db-40e8-b773-c672f7e7f8cb",
       "documentNumber": 80080,
       "date": "2026-12-03T14:00:00.000Z",
-      "address": "Pantanal - Vila Santo Antônio, Duque de Caxias - RJ, 25040-015, Brasil",
-      "neighborhood": "SANTO ANTONIO",
+      "address": "Pantanal - Vila São José, Duque de Caxias - RJ, 25040-015, Brasil",
+      "neighborhood": "VILA SAO JOSE",
       "subNeighborhood": "PANTANAL",
       "locality": "",
       "latitude": -22.7449197,
