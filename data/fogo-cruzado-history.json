@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T12:56:29.408Z",
+  "generatedAt": "2026-12-04T08:16:03.916Z",
   "source": {
     "name": "Instituto Fogo Cruzado",
     "url": "https://fogocruzado.org.br/",
@@ -10,21 +10,119 @@
     "state": "Rio de Janeiro",
     "retention": "Histórico acumulado desde a ativação"
   },
-  "count": 699,
+  "count": 706,
   "occurrences": [
+    {
+      "id": "2887f56e-c1db-40e8-b773-c672f7e7f8cb",
+      "documentNumber": 80080,
+      "date": "2026-12-03T14:00:00.000Z",
+      "address": "Pantanal - Vila Santo Antônio, Duque de Caxias - RJ, 25040-015, Brasil",
+      "neighborhood": "SANTO ANTONIO",
+      "subNeighborhood": "PANTANAL",
+      "locality": "",
+      "latitude": -22.7449197,
+      "longitude": -43.3163737,
+      "reason": "Disputa",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": [
+        {
+          "situation": "Dead",
+          "personType": "Civilian"
+        },
+        {
+          "situation": "Dead",
+          "personType": "Civilian"
+        },
+        {
+          "situation": "Dead",
+          "personType": "Civilian"
+        }
+      ]
+    },
+    {
+      "id": "ab740207-358c-4914-9d0b-a7f2640066db",
+      "documentNumber": 80074,
+      "date": "2026-12-03T10:00:00.000Z",
+      "address": "Praça Seca, Rio de Janeiro - RJ, 21321-801, Brasil",
+      "neighborhood": "PRACA SECA",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.900123019269202,
+      "longitude": -43.3539520116394,
+      "reason": "Operação policial",
+      "policeAction": true,
+      "agentPresence": true,
+      "victims": []
+    },
     {
       "id": "73153827-4e70-4e24-9788-9218c6a9db83",
       "documentNumber": 80071,
       "date": "2026-12-03T03:00:00.000Z",
-      "address": " Morro da Caixa d'Água - Vila das Mangueiras, Centro, Queimados - RJ, 26383-971, Brasil",
+      "address": " Morro da Caixa d'Água - São Simão, Centro, Queimados - RJ, 26383-971, Brasil",
       "neighborhood": "CENTRO",
-      "subNeighborhood": "VILA DAS MANGUEIRAS",
+      "subNeighborhood": "SAO SIMAO",
       "locality": "MORRO DA CAIXA D'AGUA",
       "latitude": -22.715112022230915,
       "longitude": -43.55277748346711,
       "reason": "Ação policial",
       "policeAction": true,
       "agentPresence": true,
+      "victims": []
+    },
+    {
+      "id": "f2fc4b1e-6963-4b98-bb7a-c1f8dbaca495",
+      "documentNumber": 80079,
+      "date": "2026-12-03T00:00:00.000Z",
+      "address": "Jardim Guandu, Nova Iguaçu - RJ, 26298-000, Brasil",
+      "neighborhood": "JARDIM GUANDU",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.81421220077037,
+      "longitude": -43.6249061115283,
+      "reason": "Homicidio/Tentativa",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": [
+        {
+          "situation": "Dead",
+          "personType": "Civilian"
+        }
+      ]
+    },
+    {
+      "id": "0a1f1b73-52d5-4983-bb4e-5d033a305ab2",
+      "documentNumber": 80075,
+      "date": "2026-12-03T00:00:00.000Z",
+      "address": "Rio das Pedras - Jacarepaguá, Rio de Janeiro - RJ, 22753-737, Brasil",
+      "neighborhood": "JACAREPAGUA",
+      "subNeighborhood": "",
+      "locality": "RIO DAS PEDRAS",
+      "latitude": -22.975582144895455,
+      "longitude": -43.33325272765687,
+      "reason": "Disputa",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": [
+        {
+          "situation": "Wounded",
+          "personType": "Civilian"
+        }
+      ]
+    },
+    {
+      "id": "0546d988-fe95-469d-9966-34885f7d3472",
+      "documentNumber": 80078,
+      "date": "2026-12-03T00:00:00.000Z",
+      "address": "Vendas de Varandas - Santa Cruz, Rio de Janeiro - RJ, 23520-400, Brasil",
+      "neighborhood": "SANTA CRUZ",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.9422699,
+      "longitude": -43.6455917,
+      "reason": "Disputa",
+      "policeAction": false,
+      "agentPresence": false,
       "victims": []
     },
     {
@@ -43,6 +141,50 @@
       "victims": []
     },
     {
+      "id": "200c9ab0-4ca2-492b-bcd8-04b9a5c08f00",
+      "documentNumber": 80076,
+      "date": "2026-12-02T22:30:00.000Z",
+      "address": "Comunidade Fábrica - Centro, Distrito Sede, Paracambi - RJ, 26600-000, Brasil",
+      "neighborhood": "DISTRITO SEDE",
+      "subNeighborhood": "CENTRO",
+      "locality": "",
+      "latitude": -22.605122956457784,
+      "longitude": -43.708541447105446,
+      "reason": "Homicidio/Tentativa",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": [
+        {
+          "situation": "Wounded",
+          "personType": "Civilian"
+        },
+        {
+          "situation": "Dead",
+          "personType": "Civilian"
+        }
+      ]
+    },
+    {
+      "id": "5c85b7c3-ec1f-490b-98af-543c40e0ee92",
+      "documentNumber": 80077,
+      "date": "2026-12-02T21:00:00.000Z",
+      "address": "Nova Belém, Japeri - RJ, 26433-230, Brasil",
+      "neighborhood": "NOVA BELEM",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.650743057976094,
+      "longitude": -43.655034859064315,
+      "reason": "Homicidio/Tentativa",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": [
+        {
+          "situation": "Dead",
+          "personType": "Civilian"
+        }
+      ]
+    },
+    {
       "id": "786992bf-6a02-490d-bdb7-df6d39e97489",
       "documentNumber": 80068,
       "date": "2026-12-02T20:30:00.000Z",
@@ -52,6 +194,21 @@
       "locality": "Comunidade DO TERREIRAO",
       "latitude": -23.02478446,
       "longitude": -43.47595282,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
+    {
+      "id": "326d7f3a-9956-4b90-aba6-a1ca68450eb1",
+      "documentNumber": 80070,
+      "date": "2026-12-02T11:00:00.000Z",
+      "address": "Shangri La, Belford Roxo - RJ, 26150-060, Brasil",
+      "neighborhood": "SHANGRI LA",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.7177652,
+      "longitude": -43.4134841,
       "reason": "Não identificado",
       "policeAction": false,
       "agentPresence": false,
@@ -189,21 +346,6 @@
       ]
     },
     {
-      "id": "326d7f3a-9956-4b90-aba6-a1ca68450eb1",
-      "documentNumber": 80070,
-      "date": "2026-12-02T00:00:00.000Z",
-      "address": "Shangri La, Belford Roxo - RJ, 26150-060, Brasil",
-      "neighborhood": "SHANGRI LA",
-      "subNeighborhood": "",
-      "locality": "",
-      "latitude": -22.7177652,
-      "longitude": -43.4134841,
-      "reason": "Não identificado",
-      "policeAction": false,
-      "agentPresence": false,
-      "victims": []
-    },
-    {
       "id": "fc7962d4-9d85-4a40-a766-130a37ce74ba",
       "documentNumber": 80058,
       "date": "2026-12-01T22:00:00.000Z",
@@ -317,8 +459,8 @@
       "id": "599066ba-7ea4-499c-bcfd-12eacb840145",
       "documentNumber": 80065,
       "date": "2026-12-01T00:00:00.000Z",
-      "address": "Comunidade do Ferroviário - Centro de Japeri, Japeri - RJ, 26425-000, Brasil",
-      "neighborhood": "CENTRO DE JAPERI",
+      "address": "Comunidade do Ferroviário - Centro de Engenheiro Pedreira, Japeri - RJ, 26425-000, Brasil",
+      "neighborhood": "CENTRO DE ENGENHEIRO PEDREIRA",
       "subNeighborhood": "",
       "locality": "COMUNIDADE DO FERROVIÁRIO",
       "latitude": -22.677342,
@@ -519,7 +661,7 @@
       "address": "Praça do Ó, Jardim Oceânico - Barra da Tijuca, Rio de Janeiro - RJ, 22620-280, Brasil",
       "neighborhood": "BARRA DA TIJUCA",
       "subNeighborhood": "",
-      "locality": "",
+      "locality": "JARDIM OCEANICO",
       "latitude": -23.013275132117762,
       "longitude": -43.31738951344483,
       "reason": "Tentativa/Roubo",
