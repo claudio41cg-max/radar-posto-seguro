@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T13:50:40.288Z",
+  "generatedAt": "2026-12-05T21:35:22.233Z",
   "source": {
     "name": "Instituto Fogo Cruzado",
     "url": "https://fogocruzado.org.br/",
@@ -10,8 +10,62 @@
     "state": "Rio de Janeiro",
     "retention": "Histórico acumulado desde a ativação"
   },
-  "count": 718,
+  "count": 721,
   "occurrences": [
+    {
+      "id": "d5cb551d-165a-4476-bed2-12a962cf379e",
+      "documentNumber": 80101,
+      "date": "2026-12-05T17:00:00.000Z",
+      "address": "Morro Santo André - Senador Camará, Rio de Janeiro - RJ, 21831-440, Brasil",
+      "neighborhood": "SENADOR CAMARA",
+      "subNeighborhood": "",
+      "locality": "MORRO SANTO ANDRE",
+      "latitude": -22.895833,
+      "longitude": -43.4825,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
+    {
+      "id": "43efe6f6-9c2f-4c81-be4d-fd07a4d07f44",
+      "documentNumber": 80099,
+      "date": "2026-12-05T14:00:00.000Z",
+      "address": "Grama-Miguel Couto Nova Iguaçu Rj - Grama, Nova Iguaçu - RJ, Brasil",
+      "neighborhood": "GRAMA",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.694963,
+      "longitude": -43.411878,
+      "reason": "Disputa",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": [
+        {
+          "situation": "Dead",
+          "personType": "Civilian"
+        },
+        {
+          "situation": "Dead",
+          "personType": "Civilian"
+        }
+      ]
+    },
+    {
+      "id": "b389c417-6bed-4e46-88eb-ebe7ff41d49b",
+      "documentNumber": 80100,
+      "date": "2026-12-04T23:00:00.000Z",
+      "address": "Fonseca, Niterói - RJ, Brasil",
+      "neighborhood": "FONSECA",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.8813858,
+      "longitude": -43.0871384,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
     {
       "id": "8f2052b2-d14a-4253-a5dd-99dc6bbd1fb9",
       "documentNumber": 80093,
@@ -340,11 +394,11 @@
       "agentPresence": false,
       "victims": [
         {
-          "situation": "Dead",
+          "situation": "Wounded",
           "personType": "Civilian"
         },
         {
-          "situation": "Wounded",
+          "situation": "Dead",
           "personType": "Civilian"
         }
       ]
