@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T23:49:12.706Z",
+  "generatedAt": "2026-12-05T04:45:27.084Z",
   "source": {
     "name": "Instituto Fogo Cruzado",
     "url": "https://fogocruzado.org.br/",
@@ -10,7 +10,7 @@
     "state": "Rio de Janeiro",
     "retention": "Histórico acumulado desde a ativação"
   },
-  "count": 716,
+  "count": 718,
   "occurrences": [
     {
       "id": "8f2052b2-d14a-4253-a5dd-99dc6bbd1fb9",
@@ -26,6 +26,46 @@
       "policeAction": false,
       "agentPresence": false,
       "victims": []
+    },
+    {
+      "id": "72e85ed7-dadb-45a0-8c13-f419612ee2f9",
+      "documentNumber": 80094,
+      "date": "2026-12-04T18:00:00.000Z",
+      "address": "Praça Adão Pereira Nunes (Praça da Lincoln) - Curicica, Rio de Janeiro - RJ, Brasil",
+      "neighborhood": "CURICICA",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.9441609,
+      "longitude": -43.3852397,
+      "reason": "Ação policial",
+      "policeAction": true,
+      "agentPresence": true,
+      "victims": [
+        {
+          "situation": "Dead",
+          "personType": "Civilian"
+        }
+      ]
+    },
+    {
+      "id": "a182bbe5-c512-4923-896a-0659a220eb19",
+      "documentNumber": 80095,
+      "date": "2026-12-04T17:00:00.000Z",
+      "address": "Comunidade Mato Dentro - Praia de Itaipuaçu, Maricá - RJ, 24937-010, Brasil",
+      "neighborhood": "PRAIA DE ITAIPUACU",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.956871571781893,
+      "longitude": -42.99884187431336,
+      "reason": "Ação policial",
+      "policeAction": true,
+      "agentPresence": true,
+      "victims": [
+        {
+          "situation": "Wounded",
+          "personType": "Civilian"
+        }
+      ]
     },
     {
       "id": "7e5bf4e7-3749-4e96-af5b-a73cc2aac491",
@@ -300,11 +340,11 @@
       "agentPresence": false,
       "victims": [
         {
-          "situation": "Wounded",
+          "situation": "Dead",
           "personType": "Civilian"
         },
         {
-          "situation": "Dead",
+          "situation": "Wounded",
           "personType": "Civilian"
         }
       ]
