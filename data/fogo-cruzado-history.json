@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T10:56:21.017Z",
+  "generatedAt": "2026-12-06T19:10:02.439Z",
   "source": {
     "name": "Instituto Fogo Cruzado",
     "url": "https://fogocruzado.org.br/",
@@ -10,19 +10,64 @@
     "state": "Rio de Janeiro",
     "retention": "Histórico acumulado desde a ativação"
   },
-  "count": 723,
+  "count": 727,
   "occurrences": [
     {
-      "id": "d5cb551d-165a-4476-bed2-12a962cf379e",
-      "documentNumber": 80101,
-      "date": "2026-12-05T17:00:00.000Z",
+      "id": "ee9f26f3-9a6a-426f-a98f-f5f611b748ff",
+      "documentNumber": 80106,
+      "date": "2026-12-06T10:32:00.000Z",
+      "address": "Santa Teresa, Belford Roxo - RJ, 26193-575, Brasil",
+      "neighborhood": "SANTA TEREZA",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.748250833865356,
+      "longitude": -43.3381902677051,
+      "reason": "Ação policial",
+      "policeAction": true,
+      "agentPresence": true,
+      "victims": []
+    },
+    {
+      "id": "91aeb99b-88d5-4cda-a046-a608702bac8f",
+      "documentNumber": 80107,
+      "date": "2026-12-06T06:00:00.000Z",
+      "address": "Turiaçú, Rio de Janeiro - RJ, Brasil",
+      "neighborhood": "TURIACU",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.8613813,
+      "longitude": -43.3438018,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
+    {
+      "id": "7610e739-6394-4f49-905b-09a42026ea78",
+      "documentNumber": 80105,
+      "date": "2026-12-05T22:00:00.000Z",
       "address": "Morro Santo André - Senador Camará, Rio de Janeiro - RJ, 21831-440, Brasil",
       "neighborhood": "SENADOR CAMARA",
       "subNeighborhood": "",
       "locality": "MORRO SANTO ANDRE",
       "latitude": -22.895833,
       "longitude": -43.4825,
-      "reason": "Não identificado",
+      "reason": "Disputa",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
+    {
+      "id": "d5cb551d-165a-4476-bed2-12a962cf379e",
+      "documentNumber": 80101,
+      "date": "2026-12-05T16:50:00.000Z",
+      "address": "Morro Santo André - Senador Camará, Rio de Janeiro - RJ, 21831-440, Brasil",
+      "neighborhood": "SENADOR CAMARA",
+      "subNeighborhood": "",
+      "locality": "MORRO SANTO ANDRE",
+      "latitude": -22.895833,
+      "longitude": -43.4825,
+      "reason": "Disputa",
       "policeAction": false,
       "agentPresence": false,
       "victims": []
@@ -31,8 +76,8 @@
       "id": "43efe6f6-9c2f-4c81-be4d-fd07a4d07f44",
       "documentNumber": 80099,
       "date": "2026-12-05T14:00:00.000Z",
-      "address": "Rua Zaida - Miguel Couto, Nova Iguaçu - RJ, Brasil",
-      "neighborhood": "MIGUEL COUTO",
+      "address": "Rua Zaida - Grama, Nova Iguaçu - RJ, Brasil",
+      "neighborhood": "GRAMA",
       "subNeighborhood": "",
       "locality": "",
       "latitude": -22.6986025,
@@ -55,6 +100,26 @@
         },
         {
           "situation": "Wounded",
+          "personType": "Civilian"
+        }
+      ]
+    },
+    {
+      "id": "7973994b-0ba4-48be-9213-5ad977a8be02",
+      "documentNumber": 80108,
+      "date": "2026-12-05T10:00:00.000Z",
+      "address": "Av. do Canal - Engenho do Mato, Niterói - RJ, Brasil",
+      "neighborhood": "ENGENHO DO MATO",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.9257999,
+      "longitude": -43.006228,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": [
+        {
+          "situation": "Dead",
           "personType": "Civilian"
         }
       ]

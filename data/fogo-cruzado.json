@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T10:56:21.014Z",
+  "generatedAt": "2026-12-06T19:10:02.436Z",
   "source": {
     "name": "Instituto Fogo Cruzado",
     "url": "https://fogocruzado.org.br/",
@@ -10,20 +10,65 @@
     "coverage": "Municípios atendidos pelo Instituto Fogo Cruzado no estado",
     "days": 7
   },
-  "count": 54,
-  "lastUpdate": "2026-12-05T20:53:32-03:00",
+  "count": 58,
+  "lastUpdate": "2026-12-06T13:29:29-03:00",
   "occurrences": [
     {
-      "id": "d5cb551d-165a-4476-bed2-12a962cf379e",
-      "documentNumber": 80101,
-      "date": "2026-12-05T17:00:00.000Z",
+      "id": "ee9f26f3-9a6a-426f-a98f-f5f611b748ff",
+      "documentNumber": 80106,
+      "date": "2026-12-06T10:32:00.000Z",
+      "address": "Santa Teresa, Belford Roxo - RJ, 26193-575, Brasil",
+      "neighborhood": "SANTA TEREZA",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.748250833865356,
+      "longitude": -43.3381902677051,
+      "reason": "Ação policial",
+      "policeAction": true,
+      "agentPresence": true,
+      "victims": []
+    },
+    {
+      "id": "91aeb99b-88d5-4cda-a046-a608702bac8f",
+      "documentNumber": 80107,
+      "date": "2026-12-06T06:00:00.000Z",
+      "address": "Turiaçú, Rio de Janeiro - RJ, Brasil",
+      "neighborhood": "TURIACU",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.8613813,
+      "longitude": -43.3438018,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
+    {
+      "id": "7610e739-6394-4f49-905b-09a42026ea78",
+      "documentNumber": 80105,
+      "date": "2026-12-05T22:00:00.000Z",
       "address": "Morro Santo André - Senador Camará, Rio de Janeiro - RJ, 21831-440, Brasil",
       "neighborhood": "SENADOR CAMARA",
       "subNeighborhood": "",
       "locality": "MORRO SANTO ANDRE",
       "latitude": -22.895833,
       "longitude": -43.4825,
-      "reason": "Não identificado",
+      "reason": "Disputa",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
+    {
+      "id": "d5cb551d-165a-4476-bed2-12a962cf379e",
+      "documentNumber": 80101,
+      "date": "2026-12-05T16:50:00.000Z",
+      "address": "Morro Santo André - Senador Camará, Rio de Janeiro - RJ, 21831-440, Brasil",
+      "neighborhood": "SENADOR CAMARA",
+      "subNeighborhood": "",
+      "locality": "MORRO SANTO ANDRE",
+      "latitude": -22.895833,
+      "longitude": -43.4825,
+      "reason": "Disputa",
       "policeAction": false,
       "agentPresence": false,
       "victims": []
@@ -32,8 +77,8 @@
       "id": "43efe6f6-9c2f-4c81-be4d-fd07a4d07f44",
       "documentNumber": 80099,
       "date": "2026-12-05T14:00:00.000Z",
-      "address": "Rua Zaida - Miguel Couto, Nova Iguaçu - RJ, Brasil",
-      "neighborhood": "MIGUEL COUTO",
+      "address": "Rua Zaida - Grama, Nova Iguaçu - RJ, Brasil",
+      "neighborhood": "GRAMA",
       "subNeighborhood": "",
       "locality": "",
       "latitude": -22.6986025,
@@ -56,6 +101,26 @@
         },
         {
           "situation": "Wounded",
+          "personType": "Civilian"
+        }
+      ]
+    },
+    {
+      "id": "7973994b-0ba4-48be-9213-5ad977a8be02",
+      "documentNumber": 80108,
+      "date": "2026-12-05T10:00:00.000Z",
+      "address": "Av. do Canal - Engenho do Mato, Niterói - RJ, Brasil",
+      "neighborhood": "ENGENHO DO MATO",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.9257999,
+      "longitude": -43.006228,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": [
+        {
+          "situation": "Dead",
           "personType": "Civilian"
         }
       ]
@@ -354,21 +419,6 @@
       "victims": []
     },
     {
-      "id": "0546d988-fe95-469d-9966-34885f7d3472",
-      "documentNumber": 80078,
-      "date": "2026-12-03T00:00:00.000Z",
-      "address": "Vendas de Varandas - Santa Cruz, Rio de Janeiro - RJ, 23520-400, Brasil",
-      "neighborhood": "SANTA CRUZ",
-      "subNeighborhood": "",
-      "locality": "",
-      "latitude": -22.9422699,
-      "longitude": -43.6455917,
-      "reason": "Disputa",
-      "policeAction": false,
-      "agentPresence": false,
-      "victims": []
-    },
-    {
       "id": "0a1f1b73-52d5-4983-bb4e-5d033a305ab2",
       "documentNumber": 80075,
       "date": "2026-12-03T00:00:00.000Z",
@@ -407,6 +457,21 @@
           "personType": "Civilian"
         }
       ]
+    },
+    {
+      "id": "0546d988-fe95-469d-9966-34885f7d3472",
+      "documentNumber": 80078,
+      "date": "2026-12-03T00:00:00.000Z",
+      "address": "Vendas de Varandas - Santa Cruz, Rio de Janeiro - RJ, 23520-400, Brasil",
+      "neighborhood": "SANTA CRUZ",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.9422699,
+      "longitude": -43.6455917,
+      "reason": "Disputa",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
     },
     {
       "id": "696a824e-7575-49d3-973e-25a6d890895f",
@@ -537,15 +602,15 @@
       ]
     },
     {
-      "id": "eeb3a453-634b-4464-a664-e5dde59f77f5",
-      "documentNumber": 80064,
+      "id": "84679059-7ed2-4760-b73c-548bc42ae0fc",
+      "documentNumber": 80059,
       "date": "2026-12-02T09:00:00.000Z",
-      "address": "Comunidade do Cebolô - Arsenal , São Gonçalo - RJ, 24755-120, Brasil",
-      "neighborhood": "ARSENAL",
+      "address": " Acari, Rio de Janeiro - RJ, 21531-010, Brasil",
+      "neighborhood": "ACARI",
       "subNeighborhood": "",
-      "locality": "COMUNIDADE DO CEBOLO",
-      "latitude": -22.861469,
-      "longitude": -43.012267,
+      "locality": "",
+      "latitude": -22.8252233,
+      "longitude": -43.3488392,
       "reason": "Ação policial",
       "policeAction": true,
       "agentPresence": true,
@@ -557,15 +622,15 @@
       ]
     },
     {
-      "id": "84679059-7ed2-4760-b73c-548bc42ae0fc",
-      "documentNumber": 80059,
+      "id": "eeb3a453-634b-4464-a664-e5dde59f77f5",
+      "documentNumber": 80064,
       "date": "2026-12-02T09:00:00.000Z",
-      "address": " Acari, Rio de Janeiro - RJ, 21531-010, Brasil",
-      "neighborhood": "ACARI",
+      "address": "Comunidade do Cebolô - Arsenal , São Gonçalo - RJ, 24755-120, Brasil",
+      "neighborhood": "ARSENAL",
       "subNeighborhood": "",
-      "locality": "",
-      "latitude": -22.8252233,
-      "longitude": -43.3488392,
+      "locality": "COMUNIDADE DO CEBOLO",
+      "latitude": -22.861469,
+      "longitude": -43.012267,
       "reason": "Ação policial",
       "policeAction": true,
       "agentPresence": true,
@@ -644,21 +709,6 @@
       "victims": []
     },
     {
-      "id": "be784e17-3c9b-473d-9cdb-0b864feb8765",
-      "documentNumber": 80056,
-      "date": "2026-12-01T22:00:00.000Z",
-      "address": "Morro do Fubá (Complexo do Fubá) - Cascadura, Rio de Janeiro - RJ, 21311-130, Brasil",
-      "neighborhood": "CASCADURA",
-      "subNeighborhood": "",
-      "locality": "MORRO DO FUBA (COMPLEXO DO FUBA)",
-      "latitude": -22.892324971301786,
-      "longitude": -43.33377861518315,
-      "reason": "Ação policial",
-      "policeAction": true,
-      "agentPresence": true,
-      "victims": []
-    },
-    {
       "id": "fc7962d4-9d85-4a40-a766-130a37ce74ba",
       "documentNumber": 80058,
       "date": "2026-12-01T22:00:00.000Z",
@@ -671,6 +721,21 @@
       "reason": "Não identificado",
       "policeAction": false,
       "agentPresence": false,
+      "victims": []
+    },
+    {
+      "id": "be784e17-3c9b-473d-9cdb-0b864feb8765",
+      "documentNumber": 80056,
+      "date": "2026-12-01T22:00:00.000Z",
+      "address": "Morro do Fubá (Complexo do Fubá) - Cascadura, Rio de Janeiro - RJ, 21311-130, Brasil",
+      "neighborhood": "CASCADURA",
+      "subNeighborhood": "",
+      "locality": "MORRO DO FUBA (COMPLEXO DO FUBA)",
+      "latitude": -22.892324971301786,
+      "longitude": -43.33377861518315,
+      "reason": "Ação policial",
+      "policeAction": true,
+      "agentPresence": true,
       "victims": []
     },
     {
