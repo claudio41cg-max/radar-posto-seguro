@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T21:35:22.233Z",
+  "generatedAt": "2026-12-06T02:41:30.647Z",
   "source": {
     "name": "Instituto Fogo Cruzado",
     "url": "https://fogocruzado.org.br/",
@@ -10,7 +10,7 @@
     "state": "Rio de Janeiro",
     "retention": "Histórico acumulado desde a ativação"
   },
-  "count": 721,
+  "count": 723,
   "occurrences": [
     {
       "id": "d5cb551d-165a-4476-bed2-12a962cf379e",
@@ -31,12 +31,12 @@
       "id": "43efe6f6-9c2f-4c81-be4d-fd07a4d07f44",
       "documentNumber": 80099,
       "date": "2026-12-05T14:00:00.000Z",
-      "address": "Grama-Miguel Couto Nova Iguaçu Rj - Grama, Nova Iguaçu - RJ, Brasil",
-      "neighborhood": "GRAMA",
+      "address": "Rua Zaida - Miguel Couto, Nova Iguaçu - RJ, Brasil",
+      "neighborhood": "MIGUEL COUTO",
       "subNeighborhood": "",
       "locality": "",
-      "latitude": -22.694963,
-      "longitude": -43.411878,
+      "latitude": -22.6986025,
+      "longitude": -43.4235461,
       "reason": "Disputa",
       "policeAction": false,
       "agentPresence": false,
@@ -48,8 +48,31 @@
         {
           "situation": "Dead",
           "personType": "Civilian"
+        },
+        {
+          "situation": "Dead",
+          "personType": "Civilian"
+        },
+        {
+          "situation": "Wounded",
+          "personType": "Civilian"
         }
       ]
+    },
+    {
+      "id": "cc139eb6-5c39-4279-b438-940a2994370f",
+      "documentNumber": 80103,
+      "date": "2026-12-05T03:00:00.000Z",
+      "address": "R. do Amor, Jardim do Amanhã II - Cidade de Deus, Rio de Janeiro - RJ, 23085-575, Brasil",
+      "neighborhood": "CIDADE DE DEUS",
+      "subNeighborhood": "",
+      "locality": "CIDADE DE DEUS",
+      "latitude": -22.953874749108955,
+      "longitude": -43.36550376345363,
+      "reason": "Operação policial",
+      "policeAction": true,
+      "agentPresence": true,
+      "victims": []
     },
     {
       "id": "b389c417-6bed-4e46-88eb-ebe7ff41d49b",
@@ -135,6 +158,26 @@
       "policeAction": true,
       "agentPresence": true,
       "victims": []
+    },
+    {
+      "id": "0f8d5e47-c953-4459-ac9c-b96a5974d476",
+      "documentNumber": 80102,
+      "date": "2026-12-04T15:00:00.000Z",
+      "address": "Rua Jorge Martins - Olaria, Rio de Janeiro - RJ, Brasil",
+      "neighborhood": "OLARIA",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.8518544,
+      "longitude": -43.2744071,
+      "reason": "Ação policial",
+      "policeAction": true,
+      "agentPresence": true,
+      "victims": [
+        {
+          "situation": "Wounded",
+          "personType": "Civilian"
+        }
+      ]
     },
     {
       "id": "ae6ffb7e-6b4f-4fbb-88ab-8a3c2297a549",
