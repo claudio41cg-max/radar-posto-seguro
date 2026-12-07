@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T01:15:18.650Z",
+  "generatedAt": "2026-12-07T09:53:51.396Z",
   "source": {
     "name": "Instituto Fogo Cruzado",
     "url": "https://fogocruzado.org.br/",
@@ -10,8 +10,23 @@
     "state": "Rio de Janeiro",
     "retention": "Histórico acumulado desde a ativação"
   },
-  "count": 732,
+  "count": 733,
   "occurrences": [
+    {
+      "id": "55370446-12e5-4ea6-b439-78b16a9b3cfd",
+      "documentNumber": 80118,
+      "date": "2026-12-06T23:00:00.000Z",
+      "address": "Brisa Mar, Itaguaí - RJ, 23825-205, Brasil",
+      "neighborhood": "BRISA MAR",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.8786860015408,
+      "longitude": -43.816856178573616,
+      "reason": "Disputa",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
     {
       "id": "4b8d1e73-e13f-41c2-bfaa-ffcbc2566ac9",
       "documentNumber": 80114,
@@ -22,7 +37,7 @@
       "locality": "Comunidade NOVA AURORA (CABECA DE PORCO)",
       "latitude": -22.91695341486991,
       "longitude": -43.3757493531613,
-      "reason": "Não identificado",
+      "reason": "Disputa",
       "policeAction": false,
       "agentPresence": false,
       "victims": []
@@ -175,11 +190,11 @@
           "personType": "Civilian"
         },
         {
-          "situation": "Wounded",
+          "situation": "Dead",
           "personType": "Civilian"
         },
         {
-          "situation": "Dead",
+          "situation": "Wounded",
           "personType": "Civilian"
         }
       ]
