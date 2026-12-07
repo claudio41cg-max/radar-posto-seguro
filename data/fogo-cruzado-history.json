@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T19:10:02.439Z",
+  "generatedAt": "2026-12-07T01:15:18.650Z",
   "source": {
     "name": "Instituto Fogo Cruzado",
     "url": "https://fogocruzado.org.br/",
@@ -10,8 +10,73 @@
     "state": "Rio de Janeiro",
     "retention": "Histórico acumulado desde a ativação"
   },
-  "count": 727,
+  "count": 732,
   "occurrences": [
+    {
+      "id": "4b8d1e73-e13f-41c2-bfaa-ffcbc2566ac9",
+      "documentNumber": 80114,
+      "date": "2026-12-06T22:00:00.000Z",
+      "address": "Comunidade Nova Aurora (Cabeça de Porco), Taquara - RJ, 22725-800, Brasil",
+      "neighborhood": "TAQUARA",
+      "subNeighborhood": "",
+      "locality": "Comunidade NOVA AURORA (CABECA DE PORCO)",
+      "latitude": -22.91695341486991,
+      "longitude": -43.3757493531613,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
+    {
+      "id": "e58b44a6-81a3-4554-b43a-b0fda3946161",
+      "documentNumber": 80116,
+      "date": "2026-12-06T22:00:00.000Z",
+      "address": "Comunidade Parque Dois Irmãos  - Curicica, Rio de Janeiro - RJ, 22780-190, Brasil",
+      "neighborhood": "CURICICA",
+      "subNeighborhood": "",
+      "locality": "Comunidade PARQUE DOIS IRMAOS (CURICICA)",
+      "latitude": -22.95105015,
+      "longitude": -43.39378358,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
+    {
+      "id": "d9354535-cc5b-4b4c-b9aa-2167e965aef1",
+      "documentNumber": 80112,
+      "date": "2026-12-06T21:00:00.000Z",
+      "address": "Comunidade Parque Dois Irmãos - Curicica, Rio de Janeiro - RJ, 22780-190, Brasil",
+      "neighborhood": "CURICICA",
+      "subNeighborhood": "",
+      "locality": "Comunidade PARQUE DOIS IRMAOS (CURICICA)",
+      "latitude": -22.95105015,
+      "longitude": -43.39378358,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
+    {
+      "id": "5e2d3f42-7c5d-4ad1-894f-6f96f655b84c",
+      "documentNumber": 80109,
+      "date": "2026-12-06T11:00:00.000Z",
+      "address": "Estrada do Mato Alto - Campo Grande, Rio de Janeiro - RJ, Brasil",
+      "neighborhood": "CAMPO GRANDE",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.9399999,
+      "longitude": -43.5760206,
+      "reason": "Ação policial",
+      "policeAction": true,
+      "agentPresence": true,
+      "victims": [
+        {
+          "situation": "Dead",
+          "personType": "Civilian"
+        }
+      ]
+    },
     {
       "id": "ee9f26f3-9a6a-426f-a98f-f5f611b748ff",
       "documentNumber": 80106,
@@ -25,6 +90,21 @@
       "reason": "Ação policial",
       "policeAction": true,
       "agentPresence": true,
+      "victims": []
+    },
+    {
+      "id": "e8f386a3-b8cd-41a2-b414-35ff7d936784",
+      "documentNumber": 80111,
+      "date": "2026-12-06T10:30:00.000Z",
+      "address": "Morro do 48 - Senador Camará, Rio de Janeiro - RJ, 21825-080, Brasil",
+      "neighborhood": "SENADOR CAMARA",
+      "subNeighborhood": "",
+      "locality": "MORRO DO 48",
+      "latitude": -22.894855591283346,
+      "longitude": -43.478052649417776,
+      "reason": "Disputa",
+      "policeAction": false,
+      "agentPresence": false,
       "victims": []
     },
     {
@@ -95,11 +175,11 @@
           "personType": "Civilian"
         },
         {
-          "situation": "Dead",
+          "situation": "Wounded",
           "personType": "Civilian"
         },
         {
-          "situation": "Wounded",
+          "situation": "Dead",
           "personType": "Civilian"
         }
       ]
@@ -179,9 +259,9 @@
       "locality": "",
       "latitude": -22.9441609,
       "longitude": -43.3852397,
-      "reason": "Ação policial",
-      "policeAction": true,
-      "agentPresence": true,
+      "reason": "Disputa",
+      "policeAction": false,
+      "agentPresence": false,
       "victims": [
         {
           "situation": "Dead",
@@ -227,7 +307,7 @@
     {
       "id": "0f8d5e47-c953-4459-ac9c-b96a5974d476",
       "documentNumber": 80102,
-      "date": "2026-12-04T15:00:00.000Z",
+      "date": "2026-12-04T15:30:00.000Z",
       "address": "Rua Jorge Martins - Olaria, Rio de Janeiro - RJ, Brasil",
       "neighborhood": "OLARIA",
       "subNeighborhood": "",

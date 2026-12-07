@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T19:10:02.436Z",
+  "generatedAt": "2026-12-07T01:15:18.648Z",
   "source": {
     "name": "Instituto Fogo Cruzado",
     "url": "https://fogocruzado.org.br/",
@@ -10,9 +10,74 @@
     "coverage": "Municípios atendidos pelo Instituto Fogo Cruzado no estado",
     "days": 7
   },
-  "count": 58,
-  "lastUpdate": "2026-12-06T13:29:29-03:00",
+  "count": 55,
+  "lastUpdate": "2026-12-06T22:03:32-03:00",
   "occurrences": [
+    {
+      "id": "4b8d1e73-e13f-41c2-bfaa-ffcbc2566ac9",
+      "documentNumber": 80114,
+      "date": "2026-12-06T22:00:00.000Z",
+      "address": "Comunidade Nova Aurora (Cabeça de Porco), Taquara - RJ, 22725-800, Brasil",
+      "neighborhood": "TAQUARA",
+      "subNeighborhood": "",
+      "locality": "Comunidade NOVA AURORA (CABECA DE PORCO)",
+      "latitude": -22.91695341486991,
+      "longitude": -43.3757493531613,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
+    {
+      "id": "e58b44a6-81a3-4554-b43a-b0fda3946161",
+      "documentNumber": 80116,
+      "date": "2026-12-06T22:00:00.000Z",
+      "address": "Comunidade Parque Dois Irmãos  - Curicica, Rio de Janeiro - RJ, 22780-190, Brasil",
+      "neighborhood": "CURICICA",
+      "subNeighborhood": "",
+      "locality": "Comunidade PARQUE DOIS IRMAOS (CURICICA)",
+      "latitude": -22.95105015,
+      "longitude": -43.39378358,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
+    {
+      "id": "d9354535-cc5b-4b4c-b9aa-2167e965aef1",
+      "documentNumber": 80112,
+      "date": "2026-12-06T21:00:00.000Z",
+      "address": "Comunidade Parque Dois Irmãos - Curicica, Rio de Janeiro - RJ, 22780-190, Brasil",
+      "neighborhood": "CURICICA",
+      "subNeighborhood": "",
+      "locality": "Comunidade PARQUE DOIS IRMAOS (CURICICA)",
+      "latitude": -22.95105015,
+      "longitude": -43.39378358,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
+    {
+      "id": "5e2d3f42-7c5d-4ad1-894f-6f96f655b84c",
+      "documentNumber": 80109,
+      "date": "2026-12-06T11:00:00.000Z",
+      "address": "Estrada do Mato Alto - Campo Grande, Rio de Janeiro - RJ, Brasil",
+      "neighborhood": "CAMPO GRANDE",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.9399999,
+      "longitude": -43.5760206,
+      "reason": "Ação policial",
+      "policeAction": true,
+      "agentPresence": true,
+      "victims": [
+        {
+          "situation": "Dead",
+          "personType": "Civilian"
+        }
+      ]
+    },
     {
       "id": "ee9f26f3-9a6a-426f-a98f-f5f611b748ff",
       "documentNumber": 80106,
@@ -26,6 +91,21 @@
       "reason": "Ação policial",
       "policeAction": true,
       "agentPresence": true,
+      "victims": []
+    },
+    {
+      "id": "e8f386a3-b8cd-41a2-b414-35ff7d936784",
+      "documentNumber": 80111,
+      "date": "2026-12-06T10:30:00.000Z",
+      "address": "Morro do 48 - Senador Camará, Rio de Janeiro - RJ, 21825-080, Brasil",
+      "neighborhood": "SENADOR CAMARA",
+      "subNeighborhood": "",
+      "locality": "MORRO DO 48",
+      "latitude": -22.894855591283346,
+      "longitude": -43.478052649417776,
+      "reason": "Disputa",
+      "policeAction": false,
+      "agentPresence": false,
       "victims": []
     },
     {
@@ -96,11 +176,11 @@
           "personType": "Civilian"
         },
         {
-          "situation": "Dead",
+          "situation": "Wounded",
           "personType": "Civilian"
         },
         {
-          "situation": "Wounded",
+          "situation": "Dead",
           "personType": "Civilian"
         }
       ]
@@ -180,9 +260,9 @@
       "locality": "",
       "latitude": -22.9441609,
       "longitude": -43.3852397,
-      "reason": "Ação policial",
-      "policeAction": true,
-      "agentPresence": true,
+      "reason": "Disputa",
+      "policeAction": false,
+      "agentPresence": false,
       "victims": [
         {
           "situation": "Dead",
@@ -228,7 +308,7 @@
     {
       "id": "0f8d5e47-c953-4459-ac9c-b96a5974d476",
       "documentNumber": 80102,
-      "date": "2026-12-04T15:00:00.000Z",
+      "date": "2026-12-04T15:30:00.000Z",
       "address": "Rua Jorge Martins - Olaria, Rio de Janeiro - RJ, Brasil",
       "neighborhood": "OLARIA",
       "subNeighborhood": "",
@@ -602,15 +682,15 @@
       ]
     },
     {
-      "id": "84679059-7ed2-4760-b73c-548bc42ae0fc",
-      "documentNumber": 80059,
+      "id": "eeb3a453-634b-4464-a664-e5dde59f77f5",
+      "documentNumber": 80064,
       "date": "2026-12-02T09:00:00.000Z",
-      "address": " Acari, Rio de Janeiro - RJ, 21531-010, Brasil",
-      "neighborhood": "ACARI",
+      "address": "Comunidade do Cebolô - Arsenal , São Gonçalo - RJ, 24755-120, Brasil",
+      "neighborhood": "ARSENAL",
       "subNeighborhood": "",
-      "locality": "",
-      "latitude": -22.8252233,
-      "longitude": -43.3488392,
+      "locality": "COMUNIDADE DO CEBOLO",
+      "latitude": -22.861469,
+      "longitude": -43.012267,
       "reason": "Ação policial",
       "policeAction": true,
       "agentPresence": true,
@@ -622,15 +702,15 @@
       ]
     },
     {
-      "id": "eeb3a453-634b-4464-a664-e5dde59f77f5",
-      "documentNumber": 80064,
+      "id": "84679059-7ed2-4760-b73c-548bc42ae0fc",
+      "documentNumber": 80059,
       "date": "2026-12-02T09:00:00.000Z",
-      "address": "Comunidade do Cebolô - Arsenal , São Gonçalo - RJ, 24755-120, Brasil",
-      "neighborhood": "ARSENAL",
+      "address": " Acari, Rio de Janeiro - RJ, 21531-010, Brasil",
+      "neighborhood": "ACARI",
       "subNeighborhood": "",
-      "locality": "COMUNIDADE DO CEBOLO",
-      "latitude": -22.861469,
-      "longitude": -43.012267,
+      "locality": "",
+      "latitude": -22.8252233,
+      "longitude": -43.3488392,
       "reason": "Ação policial",
       "policeAction": true,
       "agentPresence": true,
@@ -674,6 +754,21 @@
       ]
     },
     {
+      "id": "a183eaea-5baa-4df2-9e9e-69ae34795aee",
+      "documentNumber": 80061,
+      "date": "2026-12-02T00:00:00.000Z",
+      "address": "Inferninho (Ben-10) - Rosa dos Ventos, Nova Iguaçu - RJ, 26276-300, Brasil",
+      "neighborhood": "ROSA DOS VENTOS",
+      "subNeighborhood": "",
+      "locality": "INFERNINHO (BEN-10)",
+      "latitude": -22.744169,
+      "longitude": -43.506532,
+      "reason": "Operação policial",
+      "policeAction": true,
+      "agentPresence": true,
+      "victims": []
+    },
+    {
       "id": "56b0855b-c9b2-4ad1-a892-b5a0fa575705",
       "documentNumber": 80063,
       "date": "2026-12-02T00:00:00.000Z",
@@ -694,16 +789,16 @@
       ]
     },
     {
-      "id": "a183eaea-5baa-4df2-9e9e-69ae34795aee",
-      "documentNumber": 80061,
-      "date": "2026-12-02T00:00:00.000Z",
-      "address": "Inferninho (Ben-10) - Rosa dos Ventos, Nova Iguaçu - RJ, 26276-300, Brasil",
-      "neighborhood": "ROSA DOS VENTOS",
+      "id": "be784e17-3c9b-473d-9cdb-0b864feb8765",
+      "documentNumber": 80056,
+      "date": "2026-12-01T22:00:00.000Z",
+      "address": "Morro do Fubá (Complexo do Fubá) - Cascadura, Rio de Janeiro - RJ, 21311-130, Brasil",
+      "neighborhood": "CASCADURA",
       "subNeighborhood": "",
-      "locality": "INFERNINHO (BEN-10)",
-      "latitude": -22.744169,
-      "longitude": -43.506532,
-      "reason": "Operação policial",
+      "locality": "MORRO DO FUBA (COMPLEXO DO FUBA)",
+      "latitude": -22.892324971301786,
+      "longitude": -43.33377861518315,
+      "reason": "Ação policial",
       "policeAction": true,
       "agentPresence": true,
       "victims": []
@@ -721,21 +816,6 @@
       "reason": "Não identificado",
       "policeAction": false,
       "agentPresence": false,
-      "victims": []
-    },
-    {
-      "id": "be784e17-3c9b-473d-9cdb-0b864feb8765",
-      "documentNumber": 80056,
-      "date": "2026-12-01T22:00:00.000Z",
-      "address": "Morro do Fubá (Complexo do Fubá) - Cascadura, Rio de Janeiro - RJ, 21311-130, Brasil",
-      "neighborhood": "CASCADURA",
-      "subNeighborhood": "",
-      "locality": "MORRO DO FUBA (COMPLEXO DO FUBA)",
-      "latitude": -22.892324971301786,
-      "longitude": -43.33377861518315,
-      "reason": "Ação policial",
-      "policeAction": true,
-      "agentPresence": true,
       "victims": []
     },
     {
@@ -906,151 +986,6 @@
           "personType": "Civilian"
         }
       ]
-    },
-    {
-      "id": "8462d313-01a6-4568-b5ed-436c407c3123",
-      "documentNumber": 80046,
-      "date": "2026-11-29T22:00:00.000Z",
-      "address": "Favelinha (Vila São José), Lages - Distrito Sede, Paracambi - RJ, 26600-000, Brasil",
-      "neighborhood": "DISTRITO SEDE",
-      "subNeighborhood": "LAGES",
-      "locality": "FAVELINHA (VILA SAO JOSE)",
-      "latitude": -22.624828919747117,
-      "longitude": -43.70882529640359,
-      "reason": "Homicidio/Tentativa",
-      "policeAction": false,
-      "agentPresence": false,
-      "victims": [
-        {
-          "situation": "Dead",
-          "personType": "Civilian"
-        }
-      ]
-    },
-    {
-      "id": "344fb187-0a53-4251-9754-76f7a5aecf96",
-      "documentNumber": 80035,
-      "date": "2026-11-29T20:00:00.000Z",
-      "address": "Posto 8 - Avenida Lúcio Costa - Barra da Tijuca, Rio de Janeiro - RJ, Brasil",
-      "neighborhood": "BARRA DA TIJUCA",
-      "subNeighborhood": "",
-      "locality": "",
-      "latitude": -23.0108239,
-      "longitude": -43.3619391,
-      "reason": "Tentativa/Roubo",
-      "policeAction": false,
-      "agentPresence": true,
-      "victims": [
-        {
-          "situation": "Wounded",
-          "personType": "Civilian"
-        }
-      ]
-    },
-    {
-      "id": "a638cb8e-1fe1-4d5c-af2b-7f4016d68397",
-      "documentNumber": 80040,
-      "date": "2026-11-29T20:00:00.000Z",
-      "address": "Jardim Império - Vila Nova, Nova Iguaçu - RJ, 26225-560, Brasil",
-      "neighborhood": "VILA NOVA",
-      "subNeighborhood": "JARDIM IMPERIO",
-      "locality": "",
-      "latitude": -22.7636884,
-      "longitude": -43.4252396,
-      "reason": "Ação policial",
-      "policeAction": true,
-      "agentPresence": true,
-      "victims": []
-    },
-    {
-      "id": "1560ac37-02a3-4ac2-a73d-7668f099c7e4",
-      "documentNumber": 80028,
-      "date": "2026-11-29T18:27:00.000Z",
-      "address": "Congo 1 - Vila Kennedy, Rio de Janeiro - RJ, 21852-590, Brasil",
-      "neighborhood": "VILA KENNEDY",
-      "subNeighborhood": "",
-      "locality": "CONGO 1 (VILA KENNEDY)",
-      "latitude": -22.86177708,
-      "longitude": -43.49086725,
-      "reason": "Disputa",
-      "policeAction": false,
-      "agentPresence": false,
-      "victims": []
-    },
-    {
-      "id": "2efdfd3c-e17c-47aa-9739-ae4951c45180",
-      "documentNumber": 80026,
-      "date": "2026-11-29T16:00:00.000Z",
-      "address": "Santa Luzia, São Gonçalo - RJ, 24722-770, Brasil",
-      "neighborhood": "SANTA LUZIA",
-      "subNeighborhood": "",
-      "locality": "",
-      "latitude": -22.796835,
-      "longitude": -42.9809189,
-      "reason": "Não identificado",
-      "policeAction": false,
-      "agentPresence": false,
-      "victims": [
-        {
-          "situation": "Wounded",
-          "personType": "Civilian"
-        }
-      ]
-    },
-    {
-      "id": "d6643616-b36c-4f44-b2c8-402f931c5c36",
-      "documentNumber": 80027,
-      "date": "2026-11-29T14:30:00.000Z",
-      "address": "Morro do 48 - Senador Camará, Rio de Janeiro - RJ, 21825-080, Brasil",
-      "neighborhood": "SENADOR CAMARA",
-      "subNeighborhood": "",
-      "locality": "MORRO DO 48",
-      "latitude": -22.894855591283346,
-      "longitude": -43.478052649417776,
-      "reason": "Disputa",
-      "policeAction": false,
-      "agentPresence": false,
-      "victims": [
-        {
-          "situation": "Wounded",
-          "personType": "Civilian"
-        }
-      ]
-    },
-    {
-      "id": "7e643646-7b89-4fac-8a96-cbf9a5c1e16e",
-      "documentNumber": 80029,
-      "date": "2026-11-29T12:00:00.000Z",
-      "address": "Praça do Ó, Jardim Oceânico - Barra da Tijuca, Rio de Janeiro - RJ, 22620-280, Brasil",
-      "neighborhood": "BARRA DA TIJUCA",
-      "subNeighborhood": "",
-      "locality": "JARDIM OCEANICO",
-      "latitude": -23.013275132117762,
-      "longitude": -43.31738951344483,
-      "reason": "Tentativa/Roubo",
-      "policeAction": true,
-      "agentPresence": true,
-      "victims": [
-        {
-          "situation": "Wounded",
-          "personType": "Civilian"
-        }
-      ]
-    },
-    {
-      "id": "e2e351d8-f2bd-4eab-9a25-f18a3f37f656",
-      "documentNumber": 80023,
-      "date": "2026-11-29T08:00:00.000Z",
-      "address": "Estr. da Grama - Grama, Nova Iguaçu - RJ, 26060-410, Brasil",
-      "neighborhood": "GRAMA",
-      "subNeighborhood": "",
-      "locality": "",
-      "latitude": -22.70171785932905,
-      "longitude": -43.43099374788515,
-      "reason": "Não identificado",
-      "policeAction": false,
-      "agentPresence": false,
-      "victims": []
     }
   ]
 }
