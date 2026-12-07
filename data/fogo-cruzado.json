@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T09:53:51.393Z",
+  "generatedAt": "2026-12-07T23:44:04.994Z",
   "source": {
     "name": "Instituto Fogo Cruzado",
     "url": "https://fogocruzado.org.br/",
@@ -10,9 +10,54 @@
     "coverage": "Municípios atendidos pelo Instituto Fogo Cruzado no estado",
     "days": 7
   },
-  "count": 56,
-  "lastUpdate": "2026-12-07T06:17:47-03:00",
+  "count": 60,
+  "lastUpdate": "2026-12-07T20:43:07-03:00",
   "occurrences": [
+    {
+      "id": "fb3bbf14-5b3f-4a1f-a53c-54fc6cb4441a",
+      "documentNumber": 80125,
+      "date": "2026-12-07T20:15:00.000Z",
+      "address": "Comunidade da Tinta  - Cordovil, Rio de Janeiro - RJ, Brasil",
+      "neighborhood": "CORDOVIL",
+      "subNeighborhood": "",
+      "locality": "Comunidade DA TINTA",
+      "latitude": -22.8274953,
+      "longitude": -43.3026576,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
+    {
+      "id": "2ecdce01-15be-4989-a67d-0fbbd6d4b99f",
+      "documentNumber": 80124,
+      "date": "2026-12-07T13:30:00.000Z",
+      "address": "Rua Uranos - Ramos, Rio de Janeiro - RJ, Brasil",
+      "neighborhood": "RAMOS",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.8556733,
+      "longitude": -43.259801,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
+    {
+      "id": "3d434417-8a05-44b7-9ad9-93ac3611967a",
+      "documentNumber": 80119,
+      "date": "2026-12-07T03:00:00.000Z",
+      "address": "Cidade de Deus - Cidade de Deus, Rio de Janeiro - RJ, 22763-275, Brasil",
+      "neighborhood": "CIDADE DE DEUS",
+      "subNeighborhood": "",
+      "locality": "CIDADE DE DEUS",
+      "latitude": -22.94812261476065,
+      "longitude": -43.35994801554041,
+      "reason": "Ação policial",
+      "policeAction": true,
+      "agentPresence": true,
+      "victims": []
+    },
     {
       "id": "55370446-12e5-4ea6-b439-78b16a9b3cfd",
       "documentNumber": 80118,
@@ -57,6 +102,41 @@
       "policeAction": false,
       "agentPresence": false,
       "victims": []
+    },
+    {
+      "id": "66c442e8-a313-4897-a872-ecbaf1700076",
+      "documentNumber": 80122,
+      "date": "2026-12-06T22:00:00.000Z",
+      "address": "Av. Vinte e Dois de Maio, Centro, Itaboraí - RJ, 24800-065, Brasil",
+      "neighborhood": "CENTRO",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.7467121,
+      "longitude": -42.8571748,
+      "reason": "Tiros a esmo",
+      "policeAction": true,
+      "agentPresence": true,
+      "victims": []
+    },
+    {
+      "id": "69f8066d-2ec2-44e8-9077-30ddc02862d2",
+      "documentNumber": 80120,
+      "date": "2026-12-06T22:00:00.000Z",
+      "address": "Estrada do Cafundá, Morro do Jordão - Tanque, Rio de Janeiro - RJ, 22725-549, Brasil",
+      "neighborhood": "TANQUE",
+      "subNeighborhood": "",
+      "locality": "MORRO DO JORDAO",
+      "latitude": -22.912514840382688,
+      "longitude": -43.376688772506704,
+      "reason": "Ação policial",
+      "policeAction": true,
+      "agentPresence": true,
+      "victims": [
+        {
+          "situation": "Dead",
+          "personType": "Agent"
+        }
+      ]
     },
     {
       "id": "d9354535-cc5b-4b4c-b9aa-2167e965aef1",
@@ -157,9 +237,9 @@
       "id": "d5cb551d-165a-4476-bed2-12a962cf379e",
       "documentNumber": 80101,
       "date": "2026-12-05T16:50:00.000Z",
-      "address": "Morro Santo André - Senador Camará, Rio de Janeiro - RJ, 21831-440, Brasil",
+      "address": "Morro Santo André - Sarapuí, Senador Camará, Rio de Janeiro - RJ, 21831-440, Brasil",
       "neighborhood": "SENADOR CAMARA",
-      "subNeighborhood": "",
+      "subNeighborhood": "SARAPUI",
       "locality": "MORRO SANTO ANDRE",
       "latitude": -22.895833,
       "longitude": -43.4825,
@@ -210,7 +290,7 @@
       "locality": "",
       "latitude": -22.9257999,
       "longitude": -43.006228,
-      "reason": "Não identificado",
+      "reason": "Briga",
       "policeAction": false,
       "agentPresence": false,
       "victims": [
@@ -227,7 +307,7 @@
       "address": "R. do Amor, Jardim do Amanhã II - Cidade de Deus, Rio de Janeiro - RJ, 23085-575, Brasil",
       "neighborhood": "CIDADE DE DEUS",
       "subNeighborhood": "",
-      "locality": "CIDADE DE DEUS",
+      "locality": "",
       "latitude": -22.953874749108955,
       "longitude": -43.36550376345363,
       "reason": "Operação policial",
@@ -324,12 +404,12 @@
       "id": "0f8d5e47-c953-4459-ac9c-b96a5974d476",
       "documentNumber": 80102,
       "date": "2026-12-04T15:30:00.000Z",
-      "address": "Rua Jorge Martins - Olaria, Rio de Janeiro - RJ, Brasil",
-      "neighborhood": "OLARIA",
+      "address": "Estr. de Itararé, Complexo do Alemão, Rio de Janeiro - RJ, 21061-240, Brasil",
+      "neighborhood": "COMPLEXO DO ALEMAO",
       "subNeighborhood": "",
       "locality": "",
-      "latitude": -22.8518544,
-      "longitude": -43.2744071,
+      "latitude": -22.861810322755105,
+      "longitude": -43.267794158960776,
       "reason": "Ação policial",
       "policeAction": true,
       "agentPresence": true,
@@ -389,21 +469,6 @@
           "personType": "Civilian"
         }
       ]
-    },
-    {
-      "id": "e7aa549f-10a5-4604-acdf-aedc1231e2b2",
-      "documentNumber": 80091,
-      "date": "2026-12-03T23:30:00.000Z",
-      "address": "Corte 8 (Complexo da Mangueirinha)  - Vila Centenario, Duque de Caxias - RJ, 25030-050, Brasil",
-      "neighborhood": "CENTENARIO",
-      "subNeighborhood": "",
-      "locality": "CORTE 8 (COMPLEXO DA MANGUEIRINHA)",
-      "latitude": -22.77095968425896,
-      "longitude": -43.30980255,
-      "reason": "Não identificado",
-      "policeAction": false,
-      "agentPresence": false,
-      "victims": []
     },
     {
       "id": "9a9b554e-45e5-4c6d-8554-d64aded337df",
@@ -598,29 +663,14 @@
       "agentPresence": false,
       "victims": [
         {
-          "situation": "Wounded",
+          "situation": "Dead",
           "personType": "Civilian"
         },
         {
-          "situation": "Dead",
+          "situation": "Wounded",
           "personType": "Civilian"
         }
       ]
-    },
-    {
-      "id": "cfcbd1bd-4f5f-42fa-b799-e841396b6b3c",
-      "documentNumber": 80088,
-      "date": "2026-12-02T21:00:00.000Z",
-      "address": "Chacrinha, Japeri - RJ, 26440-570, Brasil",
-      "neighborhood": "CHACRINHA",
-      "subNeighborhood": "",
-      "locality": "",
-      "latitude": -22.643323597715714,
-      "longitude": -43.645776973880864,
-      "reason": "Homicidio/Tentativa",
-      "policeAction": false,
-      "agentPresence": false,
-      "victims": []
     },
     {
       "id": "5c85b7c3-ec1f-490b-98af-543c40e0ee92",
@@ -641,6 +691,21 @@
           "personType": "Civilian"
         }
       ]
+    },
+    {
+      "id": "cfcbd1bd-4f5f-42fa-b799-e841396b6b3c",
+      "documentNumber": 80088,
+      "date": "2026-12-02T21:00:00.000Z",
+      "address": "Chacrinha, Japeri - RJ, 26440-570, Brasil",
+      "neighborhood": "CHACRINHA",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.643323597715714,
+      "longitude": -43.645776973880864,
+      "reason": "Homicidio/Tentativa",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
     },
     {
       "id": "786992bf-6a02-490d-bdb7-df6d39e97489",
@@ -697,15 +762,15 @@
       ]
     },
     {
-      "id": "eeb3a453-634b-4464-a664-e5dde59f77f5",
-      "documentNumber": 80064,
+      "id": "84679059-7ed2-4760-b73c-548bc42ae0fc",
+      "documentNumber": 80059,
       "date": "2026-12-02T09:00:00.000Z",
-      "address": "Comunidade do Cebolô - Arsenal , São Gonçalo - RJ, 24755-120, Brasil",
-      "neighborhood": "ARSENAL",
+      "address": " Acari, Rio de Janeiro - RJ, 21531-010, Brasil",
+      "neighborhood": "ACARI",
       "subNeighborhood": "",
-      "locality": "COMUNIDADE DO CEBOLO",
-      "latitude": -22.861469,
-      "longitude": -43.012267,
+      "locality": "",
+      "latitude": -22.8252233,
+      "longitude": -43.3488392,
       "reason": "Ação policial",
       "policeAction": true,
       "agentPresence": true,
@@ -717,15 +782,15 @@
       ]
     },
     {
-      "id": "84679059-7ed2-4760-b73c-548bc42ae0fc",
-      "documentNumber": 80059,
+      "id": "eeb3a453-634b-4464-a664-e5dde59f77f5",
+      "documentNumber": 80064,
       "date": "2026-12-02T09:00:00.000Z",
-      "address": " Acari, Rio de Janeiro - RJ, 21531-010, Brasil",
-      "neighborhood": "ACARI",
+      "address": "Comunidade do Cebolô - Arsenal , São Gonçalo - RJ, 24755-120, Brasil",
+      "neighborhood": "ARSENAL",
       "subNeighborhood": "",
-      "locality": "",
-      "latitude": -22.8252233,
-      "longitude": -43.3488392,
+      "locality": "COMUNIDADE DO CEBOLO",
+      "latitude": -22.861469,
+      "longitude": -43.012267,
       "reason": "Ação policial",
       "policeAction": true,
       "agentPresence": true,
