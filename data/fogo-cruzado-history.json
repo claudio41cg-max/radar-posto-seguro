@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T08:38:18.228Z",
+  "generatedAt": "2026-12-08T20:55:33.321Z",
   "source": {
     "name": "Instituto Fogo Cruzado",
     "url": "https://fogocruzado.org.br/",
@@ -10,8 +10,87 @@
     "state": "Rio de Janeiro",
     "retention": "Histórico acumulado desde a ativação"
   },
-  "count": 738,
+  "count": 742,
   "occurrences": [
+    {
+      "id": "5dbe7960-9bb0-4cca-bf03-0a3f2d0c70a5",
+      "documentNumber": 80131,
+      "date": "2026-12-08T12:00:00.000Z",
+      "address": "Av. das Américas, 8585 - Barra da Tijuca, Rio de Janeiro - RJ, 22793-081, Brasil",
+      "neighborhood": "BARRA DA TIJUCA",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -23.00081706447428,
+      "longitude": -43.396199775097486,
+      "reason": "Homicidio/Tentativa",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": [
+        {
+          "situation": "Dead",
+          "personType": "Civilian"
+        }
+      ]
+    },
+    {
+      "id": "d5d96968-c6d3-4d0f-a0df-8bbe7f155bfe",
+      "documentNumber": 80129,
+      "date": "2026-12-08T10:00:00.000Z",
+      "address": "Beira-Rio, Japeri - RJ, 26443-200, Brasil",
+      "neighborhood": "BEIRA RIO",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.635461551392165,
+      "longitude": -43.6660702459761,
+      "reason": "Ação policial",
+      "policeAction": true,
+      "agentPresence": true,
+      "victims": [
+        {
+          "situation": "Dead",
+          "personType": "Civilian"
+        }
+      ]
+    },
+    {
+      "id": "f473e8cc-9329-4364-9db2-224d5608a390",
+      "documentNumber": 80132,
+      "date": "2026-12-08T08:00:00.000Z",
+      "address": "Estrada de Sepetiba, Largo do Aarão - Santa Cruz, Rio de Janeiro - RJ, 23525-002, Brasil",
+      "neighborhood": "SANTA CRUZ",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.94843189309252,
+      "longitude": -43.68033005263976,
+      "reason": "Tentativa/Roubo de cargas",
+      "policeAction": true,
+      "agentPresence": true,
+      "victims": []
+    },
+    {
+      "id": "da9db74c-f7d7-4c59-bcba-cb89d3f69b05",
+      "documentNumber": 80128,
+      "date": "2026-12-07T22:00:00.000Z",
+      "address": "Parque Santana, Magé - RJ, 25937-180, Brasil",
+      "neighborhood": "PARQUE SANTANA",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.62884618264872,
+      "longitude": -43.18056110793458,
+      "reason": "Tentativa/Roubo",
+      "policeAction": false,
+      "agentPresence": true,
+      "victims": [
+        {
+          "situation": "Dead",
+          "personType": "Civilian"
+        },
+        {
+          "situation": "Dead",
+          "personType": "Civilian"
+        }
+      ]
+    },
     {
       "id": "fb3bbf14-5b3f-4a1f-a53c-54fc6cb4441a",
       "documentNumber": 80125,
@@ -22,7 +101,7 @@
       "locality": "Comunidade DOURADOS",
       "latitude": -22.82650326,
       "longitude": -43.29951507,
-      "reason": "Não identificado",
+      "reason": "Disputa",
       "policeAction": false,
       "agentPresence": false,
       "victims": [
