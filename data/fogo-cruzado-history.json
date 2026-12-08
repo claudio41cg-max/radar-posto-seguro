@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T23:44:04.997Z",
+  "generatedAt": "2026-12-08T08:38:18.228Z",
   "source": {
     "name": "Instituto Fogo Cruzado",
     "url": "https://fogocruzado.org.br/",
@@ -16,16 +16,29 @@
       "id": "fb3bbf14-5b3f-4a1f-a53c-54fc6cb4441a",
       "documentNumber": 80125,
       "date": "2026-12-07T20:15:00.000Z",
-      "address": "Comunidade da Tinta  - Cordovil, Rio de Janeiro - RJ, Brasil",
+      "address": "Comunidade Dourados - Cordovil, Rio de Janeiro - RJ, 21250-150, Brasil",
       "neighborhood": "CORDOVIL",
       "subNeighborhood": "",
-      "locality": "Comunidade DA TINTA",
-      "latitude": -22.8274953,
-      "longitude": -43.3026576,
+      "locality": "Comunidade DOURADOS",
+      "latitude": -22.82650326,
+      "longitude": -43.29951507,
       "reason": "Não identificado",
       "policeAction": false,
       "agentPresence": false,
-      "victims": []
+      "victims": [
+        {
+          "situation": "Dead",
+          "personType": "Civilian"
+        },
+        {
+          "situation": "Dead",
+          "personType": "Civilian"
+        },
+        {
+          "situation": "Dead",
+          "personType": "Civilian"
+        }
+      ]
     },
     {
       "id": "2ecdce01-15be-4989-a67d-0fbbd6d4b99f",

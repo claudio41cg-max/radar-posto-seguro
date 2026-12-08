@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T23:44:04.994Z",
+  "generatedAt": "2026-12-08T08:38:18.137Z",
   "source": {
     "name": "Instituto Fogo Cruzado",
     "url": "https://fogocruzado.org.br/",
@@ -10,23 +10,36 @@
     "coverage": "Municípios atendidos pelo Instituto Fogo Cruzado no estado",
     "days": 7
   },
-  "count": 60,
-  "lastUpdate": "2026-12-07T20:43:07-03:00",
+  "count": 56,
+  "lastUpdate": "2026-12-07T21:29:44-03:00",
   "occurrences": [
     {
       "id": "fb3bbf14-5b3f-4a1f-a53c-54fc6cb4441a",
       "documentNumber": 80125,
       "date": "2026-12-07T20:15:00.000Z",
-      "address": "Comunidade da Tinta  - Cordovil, Rio de Janeiro - RJ, Brasil",
+      "address": "Comunidade Dourados - Cordovil, Rio de Janeiro - RJ, 21250-150, Brasil",
       "neighborhood": "CORDOVIL",
       "subNeighborhood": "",
-      "locality": "Comunidade DA TINTA",
-      "latitude": -22.8274953,
-      "longitude": -43.3026576,
+      "locality": "Comunidade DOURADOS",
+      "latitude": -22.82650326,
+      "longitude": -43.29951507,
       "reason": "Não identificado",
       "policeAction": false,
       "agentPresence": false,
-      "victims": []
+      "victims": [
+        {
+          "situation": "Dead",
+          "personType": "Civilian"
+        },
+        {
+          "situation": "Dead",
+          "personType": "Civilian"
+        },
+        {
+          "situation": "Dead",
+          "personType": "Civilian"
+        }
+      ]
     },
     {
       "id": "2ecdce01-15be-4989-a67d-0fbbd6d4b99f",
@@ -992,80 +1005,6 @@
       "policeAction": true,
       "agentPresence": true,
       "victims": []
-    },
-    {
-      "id": "16148521-da67-495d-8bf9-5c1d0a8658d2",
-      "documentNumber": 80045,
-      "date": "2026-11-30T19:30:00.000Z",
-      "address": "Centro de Engenheiro Pedreira, Japeri - RJ, Brasil",
-      "neighborhood": "CENTRO DE ENGENHEIRO PEDREIRA",
-      "subNeighborhood": "",
-      "locality": "",
-      "latitude": -22.6782533,
-      "longitude": -43.6063309,
-      "reason": "Não identificado",
-      "policeAction": false,
-      "agentPresence": false,
-      "victims": [
-        {
-          "situation": "Dead",
-          "personType": "Civilian"
-        }
-      ]
-    },
-    {
-      "id": "c1d41f85-32f6-446f-b759-27d2e6612dd0",
-      "documentNumber": 80042,
-      "date": "2026-11-30T13:00:00.000Z",
-      "address": "Favelinha do Risca a Faca - Inoã, Maricá - RJ, 24942-250, Brasil",
-      "neighborhood": "INOA",
-      "subNeighborhood": "",
-      "locality": "FAVELINHA DO RISCA A FACA",
-      "latitude": -22.91349946794372,
-      "longitude": -42.93499545449219,
-      "reason": "Ação policial",
-      "policeAction": true,
-      "agentPresence": true,
-      "victims": []
-    },
-    {
-      "id": "0c4cc952-33c7-4ba4-8039-c1cad8b0928b",
-      "documentNumber": 80037,
-      "date": "2026-11-30T10:00:00.000Z",
-      "address": "Jardim Novo - Realengo, Rio de Janeiro - RJ, Brasil",
-      "neighborhood": "REALENGO",
-      "subNeighborhood": "JARDIM NOVO",
-      "locality": "",
-      "latitude": -22.8786524,
-      "longitude": -43.42851719999999,
-      "reason": "Operação policial",
-      "policeAction": true,
-      "agentPresence": true,
-      "victims": []
-    },
-    {
-      "id": "b0d0b42e-d004-440c-8841-80498cd83fed",
-      "documentNumber": 80041,
-      "date": "2026-11-30T00:00:00.000Z",
-      "address": "Ibirapitanga, Itaguaí - RJ, 23812-010, Brasil",
-      "neighborhood": "IBIRAPITANGA",
-      "subNeighborhood": "",
-      "locality": "",
-      "latitude": -22.8512154,
-      "longitude": -43.7552379,
-      "reason": "Disputa",
-      "policeAction": false,
-      "agentPresence": false,
-      "victims": [
-        {
-          "situation": "Dead",
-          "personType": "Civilian"
-        },
-        {
-          "situation": "Dead",
-          "personType": "Civilian"
-        }
-      ]
     }
   ]
 }
