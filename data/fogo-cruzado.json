@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T20:55:33.319Z",
+  "generatedAt": "2026-12-09T05:30:44.668Z",
   "source": {
     "name": "Instituto Fogo Cruzado",
     "url": "https://fogocruzado.org.br/",
@@ -10,9 +10,68 @@
     "coverage": "Municípios atendidos pelo Instituto Fogo Cruzado no estado",
     "days": 7
   },
-  "count": 60,
-  "lastUpdate": "2026-12-08T16:32:37-03:00",
+  "count": 57,
+  "lastUpdate": "2026-12-08T23:52:13-03:00",
   "occurrences": [
+    {
+      "id": "854178cd-16b0-4b02-872b-fd4676666492",
+      "documentNumber": 80138,
+      "date": "2026-12-08T23:05:00.000Z",
+      "address": "Morro do 48 - Senador Camará, Rio de Janeiro - RJ, 21825-080, Brasil",
+      "neighborhood": "SENADOR CAMARA",
+      "subNeighborhood": "",
+      "locality": "MORRO DO 48",
+      "latitude": -22.894855591283346,
+      "longitude": -43.478052649417776,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
+    {
+      "id": "864b0172-9b92-4a6d-a25d-f002276e652b",
+      "documentNumber": 80137,
+      "date": "2026-12-08T18:00:00.000Z",
+      "address": "Rua Dalila de Almeida Vaz, Morro da Torre (Jockey) - Jockey, São Gonçalo - RJ, Brasil",
+      "neighborhood": "JOCKEY",
+      "subNeighborhood": "",
+      "locality": "MORRO DA TORRE (JOCKEY)",
+      "latitude": -22.8402852,
+      "longitude": -42.9946265,
+      "reason": "Homicidio/Tentativa",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": [
+        {
+          "situation": "Wounded",
+          "personType": "Civilian"
+        },
+        {
+          "situation": "Dead",
+          "personType": "Civilian"
+        }
+      ]
+    },
+    {
+      "id": "0da76846-7366-4cb4-b1d4-2445b5b5d116",
+      "documentNumber": 80135,
+      "date": "2026-12-08T17:50:00.000Z",
+      "address": "Avenida Brasil - Bonsucesso, Rio de Janeiro - RJ, Brasil",
+      "neighborhood": "BONSUCESSO",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.8636832,
+      "longitude": -43.2480472,
+      "reason": "Tentativa/Roubo",
+      "policeAction": false,
+      "agentPresence": true,
+      "victims": [
+        {
+          "situation": "Dead",
+          "personType": "Civilian"
+        }
+      ]
+    },
     {
       "id": "5dbe7960-9bb0-4cca-bf03-0a3f2d0c70a5",
       "documentNumber": 80131,
@@ -64,6 +123,21 @@
       "latitude": -22.94843189309252,
       "longitude": -43.68033005263976,
       "reason": "Tentativa/Roubo de cargas",
+      "policeAction": true,
+      "agentPresence": true,
+      "victims": []
+    },
+    {
+      "id": "f98173a5-21a2-446a-b14d-659d19249bb0",
+      "documentNumber": 80133,
+      "date": "2026-12-08T08:00:00.000Z",
+      "address": "Comunidade Dois irmãos - Curicica, Rio de Janeiro - RJ, 22780-190, Brasil",
+      "neighborhood": "CURICICA",
+      "subNeighborhood": "",
+      "locality": "Comunidade PARQUE DOIS IRMAOS (CURICICA)",
+      "latitude": -22.95105015,
+      "longitude": -43.39378358,
+      "reason": "Operação policial",
       "policeAction": true,
       "agentPresence": true,
       "victims": []
@@ -151,6 +225,26 @@
       "victims": []
     },
     {
+      "id": "af6f545a-5aec-42fb-a2dc-2f699d449b91",
+      "documentNumber": 80134,
+      "date": "2026-12-06T23:45:00.000Z",
+      "address": "Rio das Pedras - Itanhangá, Rio de Janeiro - RJ, 22753-737, Brasil",
+      "neighborhood": "ITANHANGA",
+      "subNeighborhood": "",
+      "locality": "RIO DAS PEDRAS",
+      "latitude": -22.975582144895455,
+      "longitude": -43.33325272765687,
+      "reason": "Disputa",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": [
+        {
+          "situation": "Dead",
+          "personType": "Civilian"
+        }
+      ]
+    },
+    {
       "id": "55370446-12e5-4ea6-b439-78b16a9b3cfd",
       "documentNumber": 80118,
       "date": "2026-12-06T23:00:00.000Z",
@@ -190,7 +284,7 @@
       "locality": "Comunidade PARQUE DOIS IRMAOS (CURICICA)",
       "latitude": -22.95105015,
       "longitude": -43.39378358,
-      "reason": "Não identificado",
+      "reason": "Disputa",
       "policeAction": false,
       "agentPresence": false,
       "victims": []
@@ -240,10 +334,15 @@
       "locality": "Comunidade PARQUE DOIS IRMAOS (CURICICA)",
       "latitude": -22.95105015,
       "longitude": -43.39378358,
-      "reason": "Não identificado",
+      "reason": "Disputa",
       "policeAction": false,
       "agentPresence": false,
-      "victims": []
+      "victims": [
+        {
+          "situation": "Dead",
+          "personType": "Civilian"
+        }
+      ]
     },
     {
       "id": "5e2d3f42-7c5d-4ad1-894f-6f96f655b84c",
@@ -959,131 +1058,6 @@
           "personType": "Civilian"
         }
       ]
-    },
-    {
-      "id": "be784e17-3c9b-473d-9cdb-0b864feb8765",
-      "documentNumber": 80056,
-      "date": "2026-12-01T22:00:00.000Z",
-      "address": "Morro do Fubá (Complexo do Fubá) - Cascadura, Rio de Janeiro - RJ, 21311-130, Brasil",
-      "neighborhood": "CASCADURA",
-      "subNeighborhood": "",
-      "locality": "MORRO DO FUBA (COMPLEXO DO FUBA)",
-      "latitude": -22.892324971301786,
-      "longitude": -43.33377861518315,
-      "reason": "Ação policial",
-      "policeAction": true,
-      "agentPresence": true,
-      "victims": []
-    },
-    {
-      "id": "fc7962d4-9d85-4a40-a766-130a37ce74ba",
-      "documentNumber": 80058,
-      "date": "2026-12-01T22:00:00.000Z",
-      "address": "Buraco do Boi - Parque Flora, Nova Iguaçu - RJ, 26040-200, Brasil",
-      "neighborhood": "PARQUE FLORA",
-      "subNeighborhood": "",
-      "locality": "BURACO DO BOI",
-      "latitude": -22.707769,
-      "longitude": -43.451663,
-      "reason": "Não identificado",
-      "policeAction": false,
-      "agentPresence": false,
-      "victims": []
-    },
-    {
-      "id": "1e924be9-1911-47f8-8492-1ed636f771d1",
-      "documentNumber": 80054,
-      "date": "2026-12-01T20:30:00.000Z",
-      "address": "Colônia Juliano Moreira - Jacarepaguá, Rio de Janeiro - RJ, 22713-550, Brasil",
-      "neighborhood": "JACAREPAGUA",
-      "subNeighborhood": "",
-      "locality": "COLONIA JULIANO MOREIRA",
-      "latitude": -22.934696168550737,
-      "longitude": -43.39342490862055,
-      "reason": "Não identificado",
-      "policeAction": false,
-      "agentPresence": false,
-      "victims": []
-    },
-    {
-      "id": "030b4b33-fda1-4d7e-bcad-51b4e10f7932",
-      "documentNumber": 80055,
-      "date": "2026-12-01T17:00:00.000Z",
-      "address": "Comunidade do Cação - Brisa Mar, Itaguaí - RJ, 23826-234, Brasil",
-      "neighborhood": "BRISA MAR",
-      "subNeighborhood": "",
-      "locality": "COMUNIDADE DO CACAO",
-      "latitude": -22.872963970070618,
-      "longitude": -43.80472567626134,
-      "reason": "Disputa",
-      "policeAction": false,
-      "agentPresence": false,
-      "victims": []
-    },
-    {
-      "id": "c12dfbb9-a8b5-4a7a-bcbc-0f50ee6c3f07",
-      "documentNumber": 80053,
-      "date": "2026-12-01T11:00:00.000Z",
-      "address": "Rua Lima Drumond - Vaz Lobo, Rio de Janeiro - RJ, Brasil",
-      "neighborhood": "VAZ LOBO",
-      "subNeighborhood": "",
-      "locality": "",
-      "latitude": -22.8605117,
-      "longitude": -43.3266489,
-      "reason": "Homicidio/Tentativa",
-      "policeAction": false,
-      "agentPresence": false,
-      "victims": [
-        {
-          "situation": "Dead",
-          "personType": "Civilian"
-        }
-      ]
-    },
-    {
-      "id": "238bb527-e107-4758-8e7c-61df681135b4",
-      "documentNumber": 80050,
-      "date": "2026-12-01T04:30:00.000Z",
-      "address": "Morro do Andaraí - Andaraí, Rio de Janeiro - RJ, 20531-490, Brasil",
-      "neighborhood": "ANDARAI",
-      "subNeighborhood": "",
-      "locality": "MORRO DO ANDARAI",
-      "latitude": -22.933568432468146,
-      "longitude": -43.25820207329407,
-      "reason": "Operação policial",
-      "policeAction": true,
-      "agentPresence": true,
-      "victims": []
-    },
-    {
-      "id": "6dece276-1c73-4617-9f07-835f9a85bc92",
-      "documentNumber": 80048,
-      "date": "2026-12-01T00:09:00.000Z",
-      "address": "Morro do Andaraí - Andaraí, Rio de Janeiro, RJ, Brasil",
-      "neighborhood": "ANDARAI",
-      "subNeighborhood": "",
-      "locality": "MORRO DO ANDARAI",
-      "latitude": -22.933521434452004,
-      "longitude": -43.25851099126282,
-      "reason": "Não identificado",
-      "policeAction": false,
-      "agentPresence": false,
-      "victims": []
-    },
-    {
-      "id": "599066ba-7ea4-499c-bcfd-12eacb840145",
-      "documentNumber": 80065,
-      "date": "2026-12-01T00:00:00.000Z",
-      "address": "Comunidade do Ferroviário - Centro de Engenheiro Pedreira, Japeri - RJ, 26425-000, Brasil",
-      "neighborhood": "CENTRO DE ENGENHEIRO PEDREIRA",
-      "subNeighborhood": "",
-      "locality": "COMUNIDADE DO FERROVIÁRIO",
-      "latitude": -22.677342,
-      "longitude": -43.6168385,
-      "reason": "Ação policial",
-      "policeAction": true,
-      "agentPresence": true,
-      "victims": []
     }
   ]
 }

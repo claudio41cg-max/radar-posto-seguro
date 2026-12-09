@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T20:55:33.321Z",
+  "generatedAt": "2026-12-09T05:30:44.671Z",
   "source": {
     "name": "Instituto Fogo Cruzado",
     "url": "https://fogocruzado.org.br/",
@@ -10,8 +10,67 @@
     "state": "Rio de Janeiro",
     "retention": "Histórico acumulado desde a ativação"
   },
-  "count": 742,
+  "count": 747,
   "occurrences": [
+    {
+      "id": "854178cd-16b0-4b02-872b-fd4676666492",
+      "documentNumber": 80138,
+      "date": "2026-12-08T23:05:00.000Z",
+      "address": "Morro do 48 - Senador Camará, Rio de Janeiro - RJ, 21825-080, Brasil",
+      "neighborhood": "SENADOR CAMARA",
+      "subNeighborhood": "",
+      "locality": "MORRO DO 48",
+      "latitude": -22.894855591283346,
+      "longitude": -43.478052649417776,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
+    {
+      "id": "864b0172-9b92-4a6d-a25d-f002276e652b",
+      "documentNumber": 80137,
+      "date": "2026-12-08T18:00:00.000Z",
+      "address": "Rua Dalila de Almeida Vaz, Morro da Torre (Jockey) - Jockey, São Gonçalo - RJ, Brasil",
+      "neighborhood": "JOCKEY",
+      "subNeighborhood": "",
+      "locality": "MORRO DA TORRE (JOCKEY)",
+      "latitude": -22.8402852,
+      "longitude": -42.9946265,
+      "reason": "Homicidio/Tentativa",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": [
+        {
+          "situation": "Wounded",
+          "personType": "Civilian"
+        },
+        {
+          "situation": "Dead",
+          "personType": "Civilian"
+        }
+      ]
+    },
+    {
+      "id": "0da76846-7366-4cb4-b1d4-2445b5b5d116",
+      "documentNumber": 80135,
+      "date": "2026-12-08T17:50:00.000Z",
+      "address": "Avenida Brasil - Bonsucesso, Rio de Janeiro - RJ, Brasil",
+      "neighborhood": "BONSUCESSO",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.8636832,
+      "longitude": -43.2480472,
+      "reason": "Tentativa/Roubo",
+      "policeAction": false,
+      "agentPresence": true,
+      "victims": [
+        {
+          "situation": "Dead",
+          "personType": "Civilian"
+        }
+      ]
+    },
     {
       "id": "5dbe7960-9bb0-4cca-bf03-0a3f2d0c70a5",
       "documentNumber": 80131,
@@ -63,6 +122,21 @@
       "latitude": -22.94843189309252,
       "longitude": -43.68033005263976,
       "reason": "Tentativa/Roubo de cargas",
+      "policeAction": true,
+      "agentPresence": true,
+      "victims": []
+    },
+    {
+      "id": "f98173a5-21a2-446a-b14d-659d19249bb0",
+      "documentNumber": 80133,
+      "date": "2026-12-08T08:00:00.000Z",
+      "address": "Comunidade Dois irmãos - Curicica, Rio de Janeiro - RJ, 22780-190, Brasil",
+      "neighborhood": "CURICICA",
+      "subNeighborhood": "",
+      "locality": "Comunidade PARQUE DOIS IRMAOS (CURICICA)",
+      "latitude": -22.95105015,
+      "longitude": -43.39378358,
+      "reason": "Operação policial",
       "policeAction": true,
       "agentPresence": true,
       "victims": []
@@ -150,6 +224,26 @@
       "victims": []
     },
     {
+      "id": "af6f545a-5aec-42fb-a2dc-2f699d449b91",
+      "documentNumber": 80134,
+      "date": "2026-12-06T23:45:00.000Z",
+      "address": "Rio das Pedras - Itanhangá, Rio de Janeiro - RJ, 22753-737, Brasil",
+      "neighborhood": "ITANHANGA",
+      "subNeighborhood": "",
+      "locality": "RIO DAS PEDRAS",
+      "latitude": -22.975582144895455,
+      "longitude": -43.33325272765687,
+      "reason": "Disputa",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": [
+        {
+          "situation": "Dead",
+          "personType": "Civilian"
+        }
+      ]
+    },
+    {
       "id": "55370446-12e5-4ea6-b439-78b16a9b3cfd",
       "documentNumber": 80118,
       "date": "2026-12-06T23:00:00.000Z",
@@ -189,7 +283,7 @@
       "locality": "Comunidade PARQUE DOIS IRMAOS (CURICICA)",
       "latitude": -22.95105015,
       "longitude": -43.39378358,
-      "reason": "Não identificado",
+      "reason": "Disputa",
       "policeAction": false,
       "agentPresence": false,
       "victims": []
@@ -239,10 +333,15 @@
       "locality": "Comunidade PARQUE DOIS IRMAOS (CURICICA)",
       "latitude": -22.95105015,
       "longitude": -43.39378358,
-      "reason": "Não identificado",
+      "reason": "Disputa",
       "policeAction": false,
       "agentPresence": false,
-      "victims": []
+      "victims": [
+        {
+          "situation": "Dead",
+          "personType": "Civilian"
+        }
+      ]
     },
     {
       "id": "5e2d3f42-7c5d-4ad1-894f-6f96f655b84c",
