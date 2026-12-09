@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T05:30:44.671Z",
+  "generatedAt": "2026-12-09T19:19:24.333Z",
   "source": {
     "name": "Instituto Fogo Cruzado",
     "url": "https://fogocruzado.org.br/",
@@ -10,8 +10,121 @@
     "state": "Rio de Janeiro",
     "retention": "Histórico acumulado desde a ativação"
   },
-  "count": 747,
+  "count": 753,
   "occurrences": [
+    {
+      "id": "3d988274-a439-4b27-9f61-4f283783d5ce",
+      "documentNumber": 80144,
+      "date": "2026-12-09T11:00:00.000Z",
+      "address": "Morro da Coruja - Vila Lage, São Gonçalo - RJ, 24415-050, Brasil",
+      "neighborhood": "VILA LAGE",
+      "subNeighborhood": "",
+      "locality": "MORRO DA CORUJA",
+      "latitude": -22.848554,
+      "longitude": -43.086258,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
+    {
+      "id": "ec1cfe23-8c15-4051-895a-ed2419b690d5",
+      "documentNumber": 80147,
+      "date": "2026-12-09T11:00:00.000Z",
+      "address": "Morro do Guarani - Jardim Metrópole, São João de Meriti - RJ, 25575-430, Brasil",
+      "neighborhood": "JARDIM METROPOLE",
+      "subNeighborhood": "",
+      "locality": "MORRO DO GUARANI",
+      "latitude": -22.769921,
+      "longitude": -43.338981,
+      "reason": "Operação policial",
+      "policeAction": true,
+      "agentPresence": true,
+      "victims": [
+        {
+          "situation": "Dead",
+          "personType": "Civilian"
+        },
+        {
+          "situation": "Wounded",
+          "personType": "Civilian"
+        },
+        {
+          "situation": "Wounded",
+          "personType": "Agent"
+        }
+      ]
+    },
+    {
+      "id": "e34ec3b0-07f1-4923-98d8-15d6c904ba02",
+      "documentNumber": 80143,
+      "date": "2026-12-09T06:30:00.000Z",
+      "address": "Morro da Boa Esperança -  Jacaré, Niterói - RJ, 24350-200, Brasil",
+      "neighborhood": "JACARE",
+      "subNeighborhood": "",
+      "locality": "MORRO DA BOA ESPERANCA",
+      "latitude": -22.93853161181832,
+      "longitude": -43.05604353216762,
+      "reason": "Ação policial",
+      "policeAction": true,
+      "agentPresence": true,
+      "victims": []
+    },
+    {
+      "id": "2f51db20-d7f9-447b-8d84-32a942d03a8a",
+      "documentNumber": 80139,
+      "date": "2026-12-09T05:50:00.000Z",
+      "address": "Cidade de Deus, Rio de Janeiro - RJ, Brasil",
+      "neighborhood": "CIDADE DE DEUS",
+      "subNeighborhood": "",
+      "locality": "CIDADE DE DEUS",
+      "latitude": -22.9465337,
+      "longitude": -43.3697151,
+      "reason": "Operação policial",
+      "policeAction": true,
+      "agentPresence": true,
+      "victims": []
+    },
+    {
+      "id": "854a488c-2aa6-47c0-a36e-a4c5bde2f6aa",
+      "documentNumber": 80140,
+      "date": "2026-12-09T05:00:00.000Z",
+      "address": "Bela Vista, Rio Bonito - RJ, 28800-000, Brasil",
+      "neighborhood": "BELA VISTA",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.705308961067022,
+      "longitude": -42.61118244414894,
+      "reason": "Homicidio/Tentativa",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": [
+        {
+          "situation": "Dead",
+          "personType": "Agent"
+        }
+      ]
+    },
+    {
+      "id": "cbd5c0ec-9cf7-404b-80ab-6adc7efe52d6",
+      "documentNumber": 80141,
+      "date": "2026-12-09T03:30:00.000Z",
+      "address": "Avenida Jaime Poggi - Barra Olímpica, Rio de Janeiro - RJ, Brasil",
+      "neighborhood": "BARRA OLIMPICA",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.9681738,
+      "longitude": -43.3924984,
+      "reason": "Homicidio/Tentativa",
+      "policeAction": false,
+      "agentPresence": true,
+      "victims": [
+        {
+          "situation": "Dead",
+          "personType": "Agent"
+        }
+      ]
+    },
     {
       "id": "854178cd-16b0-4b02-872b-fd4676666492",
       "documentNumber": 80138,
@@ -47,7 +160,7 @@
         },
         {
           "situation": "Dead",
-          "personType": "Civilian"
+          "personType": "Agent"
         }
       ]
     },
@@ -130,7 +243,7 @@
       "id": "f98173a5-21a2-446a-b14d-659d19249bb0",
       "documentNumber": 80133,
       "date": "2026-12-08T08:00:00.000Z",
-      "address": "Comunidade Dois irmãos - Curicica, Rio de Janeiro - RJ, 22780-190, Brasil",
+      "address": "Comunidade Parque Dois irmãos - Curicica, Rio de Janeiro - RJ, 22780-190, Brasil",
       "neighborhood": "CURICICA",
       "subNeighborhood": "",
       "locality": "Comunidade PARQUE DOIS IRMAOS (CURICICA)",
