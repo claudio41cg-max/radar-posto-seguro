@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T19:19:24.333Z",
+  "generatedAt": "2026-12-10T08:21:13.756Z",
   "source": {
     "name": "Instituto Fogo Cruzado",
     "url": "https://fogocruzado.org.br/",
@@ -10,8 +10,38 @@
     "state": "Rio de Janeiro",
     "retention": "Histórico acumulado desde a ativação"
   },
-  "count": 753,
+  "count": 756,
   "occurrences": [
+    {
+      "id": "c3258320-82da-4b69-82e2-92b3e9f45bda",
+      "documentNumber": 80151,
+      "date": "2026-12-09T23:00:00.000Z",
+      "address": "Comunidade da Galinha - Inhaúma, Rio de Janeiro - RJ, 20765-270, Brasil",
+      "neighborhood": "INHAUMA",
+      "subNeighborhood": "",
+      "locality": "Comunidade DA GALINHA",
+      "latitude": -22.86758804,
+      "longitude": -43.2891417,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
+    {
+      "id": "c8ec387d-7a3a-4ee0-8f5f-69e419a14a26",
+      "documentNumber": 80150,
+      "date": "2026-12-09T18:00:00.000Z",
+      "address": "Rua São Francisco Xavier - Maracanã, Rio de Janeiro - RJ, Brasil",
+      "neighborhood": "MARACANA",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.9129411,
+      "longitude": -43.2351494,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
     {
       "id": "3d988274-a439-4b27-9f61-4f283783d5ce",
       "documentNumber": 80144,
@@ -97,7 +127,7 @@
       "longitude": -42.61118244414894,
       "reason": "Homicidio/Tentativa",
       "policeAction": false,
-      "agentPresence": false,
+      "agentPresence": true,
       "victims": [
         {
           "situation": "Dead",
@@ -340,8 +370,8 @@
       "id": "af6f545a-5aec-42fb-a2dc-2f699d449b91",
       "documentNumber": 80134,
       "date": "2026-12-06T23:45:00.000Z",
-      "address": "Rio das Pedras - Itanhangá, Rio de Janeiro - RJ, 22753-737, Brasil",
-      "neighborhood": "ITANHANGA",
+      "address": "Rio das Pedras - Jacarepaguá, Rio de Janeiro - RJ, 22753-737, Brasil",
+      "neighborhood": "JACAREPAGUA",
       "subNeighborhood": "",
       "locality": "RIO DAS PEDRAS",
       "latitude": -22.975582144895455,
@@ -520,6 +550,30 @@
       "policeAction": false,
       "agentPresence": false,
       "victims": []
+    },
+    {
+      "id": "c3fa2892-2756-493d-a6dc-19a1a23a6fa9",
+      "documentNumber": 80149,
+      "date": "2026-12-06T00:00:00.000Z",
+      "address": "Beira-Rio, Japeri - RJ, 26443-055, Brasil",
+      "neighborhood": "BEIRA RIO",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.633581066319948,
+      "longitude": -43.66714286330724,
+      "reason": "Ação policial",
+      "policeAction": true,
+      "agentPresence": true,
+      "victims": [
+        {
+          "situation": "Wounded",
+          "personType": "Civilian"
+        },
+        {
+          "situation": "Wounded",
+          "personType": "Civilian"
+        }
+      ]
     },
     {
       "id": "7610e739-6394-4f49-905b-09a42026ea78",
