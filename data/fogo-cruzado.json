@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T08:21:13.754Z",
+  "generatedAt": "2026-12-11T01:40:59.617Z",
   "source": {
     "name": "Instituto Fogo Cruzado",
     "url": "https://fogocruzado.org.br/",
@@ -10,9 +10,84 @@
     "coverage": "Municípios atendidos pelo Instituto Fogo Cruzado no estado",
     "days": 7
   },
-  "count": 54,
-  "lastUpdate": "2026-12-09T23:41:20-03:00",
+  "count": 50,
+  "lastUpdate": "2026-12-10T22:17:48-03:00",
   "occurrences": [
+    {
+      "id": "0266cb5b-1972-4cca-9fe0-3fc15e0c8e9a",
+      "documentNumber": 80161,
+      "date": "2026-12-10T21:30:00.000Z",
+      "address": "Vila Kennedy, Rio de Janeiro - RJ, Brasil",
+      "neighborhood": "VILA KENNEDY",
+      "subNeighborhood": "",
+      "locality": "VILA KENNEDY",
+      "latitude": -22.8572405,
+      "longitude": -43.4892386,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
+    {
+      "id": "29f5ea08-a694-4dad-b3af-fa955cf94168",
+      "documentNumber": 80159,
+      "date": "2026-12-10T18:10:00.000Z",
+      "address": "5 Bocas - Brás de Pina, Rio de Janeiro - RJ, 21863-710, Brasil",
+      "neighborhood": "BRAS DE PINA",
+      "subNeighborhood": "",
+      "locality": "Comunidade 5 BOCAS (COMPLEXO DE ISRAEL)",
+      "latitude": -22.82247302,
+      "longitude": -43.28508894,
+      "reason": "Ação policial",
+      "policeAction": true,
+      "agentPresence": true,
+      "victims": []
+    },
+    {
+      "id": "a46fea0e-57e2-4e4e-a665-e303c6d9ff72",
+      "documentNumber": 80158,
+      "date": "2026-12-10T16:30:00.000Z",
+      "address": "Sabugo, Distrito Sede, Paracambi - RJ, 26600-000, Brasil",
+      "neighborhood": "DISTRITO SEDE",
+      "subNeighborhood": "SABUGO",
+      "locality": "",
+      "latitude": -22.61521769332307,
+      "longitude": -43.72102773000224,
+      "reason": "Ação policial",
+      "policeAction": true,
+      "agentPresence": true,
+      "victims": []
+    },
+    {
+      "id": "0ff05ce8-8e2c-41b9-a0b7-3fdc20229911",
+      "documentNumber": 80157,
+      "date": "2026-12-10T16:02:00.000Z",
+      "address": "Av. Marisa Letícia Lula da Silva, Colônia Juliano Moreira - Jacarepaguá, Rio de Janeiro - RJ, 22713-523, Brasil",
+      "neighborhood": "JACAREPAGUA",
+      "subNeighborhood": "",
+      "locality": "COLONIA JULIANO MOREIRA",
+      "latitude": -22.93444018293264,
+      "longitude": -43.390489412001365,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
+    {
+      "id": "316554e8-097a-4f4b-84e3-99fcb28dc638",
+      "documentNumber": 80156,
+      "date": "2026-12-10T15:58:00.000Z",
+      "address": "Rua Leopoldo Bulhões - Manguinhos, Rio de Janeiro - RJ, 20911-300, Brasil",
+      "neighborhood": "MANGUINHOS",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.88489349045073,
+      "longitude": -43.248599938292436,
+      "reason": "Ação policial",
+      "policeAction": true,
+      "agentPresence": true,
+      "victims": []
+    },
     {
       "id": "c3258320-82da-4b69-82e2-92b3e9f45bda",
       "documentNumber": 80151,
@@ -32,16 +107,21 @@
       "id": "c8ec387d-7a3a-4ee0-8f5f-69e419a14a26",
       "documentNumber": 80150,
       "date": "2026-12-09T18:00:00.000Z",
-      "address": "Rua São Francisco Xavier - Maracanã, Rio de Janeiro - RJ, Brasil",
-      "neighborhood": "MARACANA",
+      "address": "R. São Francisco Xavier, São Francisco Xavier, Rio de Janeiro - RJ, 20550-010, Brasil",
+      "neighborhood": "SAO FRANCISCO XAVIER",
       "subNeighborhood": "",
       "locality": "",
-      "latitude": -22.9129411,
-      "longitude": -43.2351494,
-      "reason": "Não identificado",
-      "policeAction": false,
-      "agentPresence": false,
-      "victims": []
+      "latitude": -22.9193459,
+      "longitude": -43.2236481,
+      "reason": "Ação policial",
+      "policeAction": true,
+      "agentPresence": true,
+      "victims": [
+        {
+          "situation": "Wounded",
+          "personType": "Civilian"
+        }
+      ]
     },
     {
       "id": "3d988274-a439-4b27-9f61-4f283783d5ce",
@@ -827,169 +907,6 @@
           "personType": "Civilian"
         }
       ]
-    },
-    {
-      "id": "9a9b554e-45e5-4c6d-8554-d64aded337df",
-      "documentNumber": 80083,
-      "date": "2026-12-03T22:00:00.000Z",
-      "address": "Morro do Urubu (Complexo do Urubu) - Piedade, Rio de Janeiro - RJ, Brasil",
-      "neighborhood": "PIEDADE",
-      "subNeighborhood": "",
-      "locality": "MORRO DO URUBU (COMPLEXO DO URUBU)",
-      "latitude": -22.87657404,
-      "longitude": -43.30422326,
-      "reason": "Ação policial",
-      "policeAction": true,
-      "agentPresence": true,
-      "victims": []
-    },
-    {
-      "id": "7d184b30-3fb9-4bf5-9b34-0ef01e92f307",
-      "documentNumber": 80089,
-      "date": "2026-12-03T17:00:00.000Z",
-      "address": "Rua Tiaia, 14 - Rocha Miranda, Rio de Janeiro - RJ, 21545-020, Brasil",
-      "neighborhood": "ROCHA MIRANDA",
-      "subNeighborhood": "",
-      "locality": "",
-      "latitude": -22.84999757392461,
-      "longitude": -43.34614416008863,
-      "reason": "Homicidio/Tentativa",
-      "policeAction": false,
-      "agentPresence": false,
-      "victims": [
-        {
-          "situation": "Dead",
-          "personType": "Civilian"
-        }
-      ]
-    },
-    {
-      "id": "2887f56e-c1db-40e8-b773-c672f7e7f8cb",
-      "documentNumber": 80080,
-      "date": "2026-12-03T14:00:00.000Z",
-      "address": "Pantanal - Vila São José, Duque de Caxias - RJ, 25040-015, Brasil",
-      "neighborhood": "VILA SAO JOSE",
-      "subNeighborhood": "PANTANAL",
-      "locality": "",
-      "latitude": -22.7449197,
-      "longitude": -43.3163737,
-      "reason": "Disputa",
-      "policeAction": false,
-      "agentPresence": false,
-      "victims": [
-        {
-          "situation": "Dead",
-          "personType": "Civilian"
-        },
-        {
-          "situation": "Dead",
-          "personType": "Civilian"
-        },
-        {
-          "situation": "Dead",
-          "personType": "Civilian"
-        }
-      ]
-    },
-    {
-      "id": "12a1e205-b461-4449-a62b-5e188cdf5d06",
-      "documentNumber": 80090,
-      "date": "2026-12-03T12:30:00.000Z",
-      "address": "R. Dr. Mario Vianna - Santa Rosa, Niterói - RJ, 24241-001, Brasil",
-      "neighborhood": "SANTA ROSA",
-      "subNeighborhood": "",
-      "locality": "",
-      "latitude": -22.905312688335734,
-      "longitude": -43.09034419749579,
-      "reason": "Não identificado",
-      "policeAction": false,
-      "agentPresence": false,
-      "victims": []
-    },
-    {
-      "id": "ab740207-358c-4914-9d0b-a7f2640066db",
-      "documentNumber": 80074,
-      "date": "2026-12-03T10:00:00.000Z",
-      "address": "Praça Seca, Rio de Janeiro - RJ, 21321-801, Brasil",
-      "neighborhood": "PRACA SECA",
-      "subNeighborhood": "",
-      "locality": "",
-      "latitude": -22.900123019269202,
-      "longitude": -43.3539520116394,
-      "reason": "Operação policial",
-      "policeAction": true,
-      "agentPresence": true,
-      "victims": []
-    },
-    {
-      "id": "73153827-4e70-4e24-9788-9218c6a9db83",
-      "documentNumber": 80071,
-      "date": "2026-12-03T03:00:00.000Z",
-      "address": " Morro da Caixa d'Água - São Simão, Centro, Queimados - RJ, 26383-971, Brasil",
-      "neighborhood": "CENTRO",
-      "subNeighborhood": "SAO SIMAO",
-      "locality": "MORRO DA CAIXA D'AGUA",
-      "latitude": -22.715112022230915,
-      "longitude": -43.55277748346711,
-      "reason": "Ação policial",
-      "policeAction": true,
-      "agentPresence": true,
-      "victims": []
-    },
-    {
-      "id": "0a1f1b73-52d5-4983-bb4e-5d033a305ab2",
-      "documentNumber": 80075,
-      "date": "2026-12-03T00:00:00.000Z",
-      "address": "Rio das Pedras - Jacarepaguá, Rio de Janeiro - RJ, 22753-737, Brasil",
-      "neighborhood": "JACAREPAGUA",
-      "subNeighborhood": "",
-      "locality": "RIO DAS PEDRAS",
-      "latitude": -22.975582144895455,
-      "longitude": -43.33325272765687,
-      "reason": "Disputa",
-      "policeAction": false,
-      "agentPresence": false,
-      "victims": [
-        {
-          "situation": "Wounded",
-          "personType": "Civilian"
-        }
-      ]
-    },
-    {
-      "id": "f2fc4b1e-6963-4b98-bb7a-c1f8dbaca495",
-      "documentNumber": 80079,
-      "date": "2026-12-03T00:00:00.000Z",
-      "address": "Jardim Guandu, Nova Iguaçu - RJ, 26298-000, Brasil",
-      "neighborhood": "JARDIM GUANDU",
-      "subNeighborhood": "",
-      "locality": "",
-      "latitude": -22.81421220077037,
-      "longitude": -43.6249061115283,
-      "reason": "Homicidio/Tentativa",
-      "policeAction": false,
-      "agentPresence": false,
-      "victims": [
-        {
-          "situation": "Dead",
-          "personType": "Civilian"
-        }
-      ]
-    },
-    {
-      "id": "0546d988-fe95-469d-9966-34885f7d3472",
-      "documentNumber": 80078,
-      "date": "2026-12-03T00:00:00.000Z",
-      "address": "Vendas de Varandas - Santa Cruz, Rio de Janeiro - RJ, 23520-400, Brasil",
-      "neighborhood": "SANTA CRUZ",
-      "subNeighborhood": "",
-      "locality": "",
-      "latitude": -22.9422699,
-      "longitude": -43.6455917,
-      "reason": "Disputa",
-      "policeAction": false,
-      "agentPresence": false,
-      "victims": []
     }
   ]
 }

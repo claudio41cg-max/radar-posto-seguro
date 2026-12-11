@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T08:21:13.756Z",
+  "generatedAt": "2026-12-11T01:40:59.619Z",
   "source": {
     "name": "Instituto Fogo Cruzado",
     "url": "https://fogocruzado.org.br/",
@@ -10,8 +10,83 @@
     "state": "Rio de Janeiro",
     "retention": "Histórico acumulado desde a ativação"
   },
-  "count": 756,
+  "count": 761,
   "occurrences": [
+    {
+      "id": "0266cb5b-1972-4cca-9fe0-3fc15e0c8e9a",
+      "documentNumber": 80161,
+      "date": "2026-12-10T21:30:00.000Z",
+      "address": "Vila Kennedy, Rio de Janeiro - RJ, Brasil",
+      "neighborhood": "VILA KENNEDY",
+      "subNeighborhood": "",
+      "locality": "VILA KENNEDY",
+      "latitude": -22.8572405,
+      "longitude": -43.4892386,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
+    {
+      "id": "29f5ea08-a694-4dad-b3af-fa955cf94168",
+      "documentNumber": 80159,
+      "date": "2026-12-10T18:10:00.000Z",
+      "address": "5 Bocas - Brás de Pina, Rio de Janeiro - RJ, 21863-710, Brasil",
+      "neighborhood": "BRAS DE PINA",
+      "subNeighborhood": "",
+      "locality": "Comunidade 5 BOCAS (COMPLEXO DE ISRAEL)",
+      "latitude": -22.82247302,
+      "longitude": -43.28508894,
+      "reason": "Ação policial",
+      "policeAction": true,
+      "agentPresence": true,
+      "victims": []
+    },
+    {
+      "id": "a46fea0e-57e2-4e4e-a665-e303c6d9ff72",
+      "documentNumber": 80158,
+      "date": "2026-12-10T16:30:00.000Z",
+      "address": "Sabugo, Distrito Sede, Paracambi - RJ, 26600-000, Brasil",
+      "neighborhood": "DISTRITO SEDE",
+      "subNeighborhood": "SABUGO",
+      "locality": "",
+      "latitude": -22.61521769332307,
+      "longitude": -43.72102773000224,
+      "reason": "Ação policial",
+      "policeAction": true,
+      "agentPresence": true,
+      "victims": []
+    },
+    {
+      "id": "0ff05ce8-8e2c-41b9-a0b7-3fdc20229911",
+      "documentNumber": 80157,
+      "date": "2026-12-10T16:02:00.000Z",
+      "address": "Av. Marisa Letícia Lula da Silva, Colônia Juliano Moreira - Jacarepaguá, Rio de Janeiro - RJ, 22713-523, Brasil",
+      "neighborhood": "JACAREPAGUA",
+      "subNeighborhood": "",
+      "locality": "COLONIA JULIANO MOREIRA",
+      "latitude": -22.93444018293264,
+      "longitude": -43.390489412001365,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
+    {
+      "id": "316554e8-097a-4f4b-84e3-99fcb28dc638",
+      "documentNumber": 80156,
+      "date": "2026-12-10T15:58:00.000Z",
+      "address": "Rua Leopoldo Bulhões - Manguinhos, Rio de Janeiro - RJ, 20911-300, Brasil",
+      "neighborhood": "MANGUINHOS",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.88489349045073,
+      "longitude": -43.248599938292436,
+      "reason": "Ação policial",
+      "policeAction": true,
+      "agentPresence": true,
+      "victims": []
+    },
     {
       "id": "c3258320-82da-4b69-82e2-92b3e9f45bda",
       "documentNumber": 80151,
@@ -31,16 +106,21 @@
       "id": "c8ec387d-7a3a-4ee0-8f5f-69e419a14a26",
       "documentNumber": 80150,
       "date": "2026-12-09T18:00:00.000Z",
-      "address": "Rua São Francisco Xavier - Maracanã, Rio de Janeiro - RJ, Brasil",
-      "neighborhood": "MARACANA",
+      "address": "R. São Francisco Xavier, São Francisco Xavier, Rio de Janeiro - RJ, 20550-010, Brasil",
+      "neighborhood": "SAO FRANCISCO XAVIER",
       "subNeighborhood": "",
       "locality": "",
-      "latitude": -22.9129411,
-      "longitude": -43.2351494,
-      "reason": "Não identificado",
-      "policeAction": false,
-      "agentPresence": false,
-      "victims": []
+      "latitude": -22.9193459,
+      "longitude": -43.2236481,
+      "reason": "Ação policial",
+      "policeAction": true,
+      "agentPresence": true,
+      "victims": [
+        {
+          "situation": "Wounded",
+          "personType": "Civilian"
+        }
+      ]
     },
     {
       "id": "3d988274-a439-4b27-9f61-4f283783d5ce",
