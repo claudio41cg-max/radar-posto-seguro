@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T01:40:59.617Z",
+  "generatedAt": "2026-12-11T17:11:04.222Z",
   "source": {
     "name": "Instituto Fogo Cruzado",
     "url": "https://fogocruzado.org.br/",
@@ -10,19 +10,93 @@
     "coverage": "Municípios atendidos pelo Instituto Fogo Cruzado no estado",
     "days": 7
   },
-  "count": 50,
-  "lastUpdate": "2026-12-10T22:17:48-03:00",
+  "count": 55,
+  "lastUpdate": "2026-12-11T11:12:15-03:00",
   "occurrences": [
+    {
+      "id": "df3fa718-82ea-4fbc-a260-e9f71c69de0f",
+      "documentNumber": 80162,
+      "date": "2026-12-11T05:42:00.000Z",
+      "address": "Mangueira, R. Visc. de Niterói, Mangueira, Rio de Janeiro - RJ, 20943-001, Brasil",
+      "neighborhood": "MANGUEIRA",
+      "subNeighborhood": "",
+      "locality": "MANGUEIRA",
+      "latitude": -22.9029016,
+      "longitude": -43.2409,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
+    {
+      "id": "2beabea1-fdca-46c5-aa8a-063001154568",
+      "documentNumber": 80163,
+      "date": "2026-12-11T03:00:00.000Z",
+      "address": "Comunidade Cascatinha, Vargem Pequena, Rio de Janeiro - RJ, 22783-415, Brasil",
+      "neighborhood": "VARGEM GRANDE",
+      "subNeighborhood": "",
+      "locality": "Comunidade CASCATINHA",
+      "latitude": -22.9793839833479,
+      "longitude": -43.48046977462435,
+      "reason": "Operação policial",
+      "policeAction": true,
+      "agentPresence": true,
+      "victims": [
+        {
+          "situation": "Wounded",
+          "personType": "Civilian"
+        },
+        {
+          "situation": "Wounded",
+          "personType": "Civilian"
+        }
+      ]
+    },
+    {
+      "id": "0fee2b30-932d-424f-b41a-711905b6f27a",
+      "documentNumber": 80166,
+      "date": "2026-12-11T02:10:00.000Z",
+      "address": "Lido, R. Belford Roxo, Copacabana, Rio de Janeiro - RJ, 22021-010, Brasil",
+      "neighborhood": "COPACABANA",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.9636302,
+      "longitude": -43.1763551,
+      "reason": "Homicidio/Tentativa",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": [
+        {
+          "situation": "Dead",
+          "personType": "Civilian"
+        }
+      ]
+    },
+    {
+      "id": "01274312-0292-49a2-9481-5f5ad7df6967",
+      "documentNumber": 80165,
+      "date": "2026-12-11T01:05:00.000Z",
+      "address": "Comunidade do Guandu - Centro de Engenheiro Pedreira, Guandu, Japeri - RJ, 26420-130, Brasil",
+      "neighborhood": "GUANDU",
+      "subNeighborhood": "SANTA TEREZINHA",
+      "locality": "Comunidade DO GUANDU",
+      "latitude": -22.685739679174677,
+      "longitude": -43.63457797580493,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
     {
       "id": "0266cb5b-1972-4cca-9fe0-3fc15e0c8e9a",
       "documentNumber": 80161,
       "date": "2026-12-10T21:30:00.000Z",
-      "address": "Vila Kennedy, Rio de Janeiro - RJ, Brasil",
+      "address": "Vila Kennedy, Vila Kennedy - Rio de Janeiro - RJ, 21852-060, Brasil",
       "neighborhood": "VILA KENNEDY",
       "subNeighborhood": "",
       "locality": "VILA KENNEDY",
-      "latitude": -22.8572405,
-      "longitude": -43.4892386,
+      "latitude": -22.854950117767093,
+      "longitude": -43.48961240091436,
       "reason": "Não identificado",
       "policeAction": false,
       "agentPresence": false,
@@ -32,7 +106,7 @@
       "id": "29f5ea08-a694-4dad-b3af-fa955cf94168",
       "documentNumber": 80159,
       "date": "2026-12-10T18:10:00.000Z",
-      "address": "5 Bocas - Brás de Pina, Rio de Janeiro - RJ, 21863-710, Brasil",
+      "address": "5 Bocas (Complexo de Israel) - Brás de Pina, Rio de Janeiro - RJ, 21863-710, Brasil",
       "neighborhood": "BRAS DE PINA",
       "subNeighborhood": "",
       "locality": "Comunidade 5 BOCAS (COMPLEXO DE ISRAEL)",
@@ -233,6 +307,26 @@
         {
           "situation": "Dead",
           "personType": "Agent"
+        }
+      ]
+    },
+    {
+      "id": "c9496f40-b24c-4c0a-97a3-ad86d681aeae",
+      "documentNumber": 80167,
+      "date": "2026-12-09T00:00:00.000Z",
+      "address": "Comunidade Cova do Boi, R. Nelson Ramiro, Parque Sao Bento, Duque de Caxias - RJ, 25045-035, Brasil",
+      "neighborhood": "SAO BENTO",
+      "subNeighborhood": "",
+      "locality": "Comunidade COVA DO BOI",
+      "latitude": -22.7305236,
+      "longitude": -43.3075161,
+      "reason": "Disputa",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": [
+        {
+          "situation": "Wounded",
+          "personType": "Civilian"
         }
       ]
     },
