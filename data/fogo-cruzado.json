@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T17:11:04.222Z",
+  "generatedAt": "2026-12-12T08:47:48.911Z",
   "source": {
     "name": "Instituto Fogo Cruzado",
     "url": "https://fogocruzado.org.br/",
@@ -10,14 +10,64 @@
     "coverage": "Municípios atendidos pelo Instituto Fogo Cruzado no estado",
     "days": 7
   },
-  "count": 55,
-  "lastUpdate": "2026-12-11T11:12:15-03:00",
+  "count": 50,
+  "lastUpdate": "2026-12-11T23:38:47-03:00",
   "occurrences": [
+    {
+      "id": "2041f9cf-1ad5-4c22-8ffb-386c1d912120",
+      "documentNumber": 80175,
+      "date": "2026-12-11T23:00:00.000Z",
+      "address": " Av. Brás de Pina - Brás de Pina, Rio de Janeiro - RJ, 21210-673, Brasil",
+      "neighborhood": "BRAS DE PINA",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.837790138842006,
+      "longitude": -43.29103644959869,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
+    {
+      "id": "bcfa7bad-4246-43bf-a186-1ca50e337e89",
+      "documentNumber": 80173,
+      "date": "2026-12-11T22:15:00.000Z",
+      "address": "Comunidade do Guarda (Parque União) - Del Castilho, Rio de Janeiro - RJ, 20760-070, Brasil",
+      "neighborhood": "DEL CASTILHO",
+      "subNeighborhood": "",
+      "locality": "Comunidade DO GUARDA (OU PARQUE UNIAO DE DEL CASTILHO)",
+      "latitude": -22.8807534,
+      "longitude": -43.2786469,
+      "reason": "Disputa",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
+    {
+      "id": "a9a0ddac-05a1-40a9-8837-804e9b462c22",
+      "documentNumber": 80168,
+      "date": "2026-12-11T10:00:00.000Z",
+      "address": "Cidade de Deus, Cidade de Deus - Rio de Janeiro - RJ, Brasil",
+      "neighborhood": "CIDADE DE DEUS",
+      "subNeighborhood": "",
+      "locality": "CIDADE DE DEUS",
+      "latitude": -22.9465337,
+      "longitude": -43.3697151,
+      "reason": "Ação policial",
+      "policeAction": true,
+      "agentPresence": true,
+      "victims": [
+        {
+          "situation": "Dead",
+          "personType": "Civilian"
+        }
+      ]
+    },
     {
       "id": "df3fa718-82ea-4fbc-a260-e9f71c69de0f",
       "documentNumber": 80162,
       "date": "2026-12-11T05:42:00.000Z",
-      "address": "Mangueira, R. Visc. de Niterói, Mangueira, Rio de Janeiro - RJ, 20943-001, Brasil",
+      "address": "R. Visc. de Niterói, Mangueira, Mangueira - Rio de Janeiro - RJ, 20943-001, Brasil",
       "neighborhood": "MANGUEIRA",
       "subNeighborhood": "",
       "locality": "MANGUEIRA",
@@ -32,7 +82,7 @@
       "id": "2beabea1-fdca-46c5-aa8a-063001154568",
       "documentNumber": 80163,
       "date": "2026-12-11T03:00:00.000Z",
-      "address": "Comunidade Cascatinha, Vargem Pequena, Rio de Janeiro - RJ, 22783-415, Brasil",
+      "address": "Comunidade Cascatinha, Vargem Grande, Rio de Janeiro - RJ, 22783-415, Brasil",
       "neighborhood": "VARGEM GRANDE",
       "subNeighborhood": "",
       "locality": "Comunidade CASCATINHA",
@@ -56,7 +106,7 @@
       "id": "0fee2b30-932d-424f-b41a-711905b6f27a",
       "documentNumber": 80166,
       "date": "2026-12-11T02:10:00.000Z",
-      "address": "Lido, R. Belford Roxo, Copacabana, Rio de Janeiro - RJ, 22021-010, Brasil",
+      "address": "R. Belford Roxo, Lido - Copacabana, Rio de Janeiro - RJ, 22021-010, Brasil",
       "neighborhood": "COPACABANA",
       "subNeighborhood": "",
       "locality": "",
@@ -76,9 +126,9 @@
       "id": "01274312-0292-49a2-9481-5f5ad7df6967",
       "documentNumber": 80165,
       "date": "2026-12-11T01:05:00.000Z",
-      "address": "Comunidade do Guandu - Centro de Engenheiro Pedreira, Guandu, Japeri - RJ, 26420-130, Brasil",
+      "address": "Comunidade do Guandu - Guandu, Japeri - RJ, 26420-130, Brasil",
       "neighborhood": "GUANDU",
-      "subNeighborhood": "SANTA TEREZINHA",
+      "subNeighborhood": "",
       "locality": "Comunidade DO GUANDU",
       "latitude": -22.685739679174677,
       "longitude": -43.63457797580493,
@@ -86,6 +136,26 @@
       "policeAction": false,
       "agentPresence": false,
       "victims": []
+    },
+    {
+      "id": "725cddd0-c1e2-4a36-95f9-62e22bd25a6b",
+      "documentNumber": 80174,
+      "date": "2026-12-10T23:30:00.000Z",
+      "address": "Praça Mato Grosso, Vila  Santa Cecília - Irajá, Rio de Janeiro - RJ, Brasil",
+      "neighborhood": "IRAJA",
+      "subNeighborhood": "",
+      "locality": "VILA SANTA CECILIA",
+      "latitude": -22.8426317,
+      "longitude": -43.325712,
+      "reason": "Tentativa/Roubo",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": [
+        {
+          "situation": "Dead",
+          "personType": "Civilian"
+        }
+      ]
     },
     {
       "id": "0266cb5b-1972-4cca-9fe0-3fc15e0c8e9a",
@@ -314,7 +384,7 @@
       "id": "c9496f40-b24c-4c0a-97a3-ad86d681aeae",
       "documentNumber": 80167,
       "date": "2026-12-09T00:00:00.000Z",
-      "address": "Comunidade Cova do Boi, R. Nelson Ramiro, Parque Sao Bento, Duque de Caxias - RJ, 25045-035, Brasil",
+      "address": "R. Nelson Ramiro, Comunidade Cova do Boi, Parque São Bento - Duque de Caxias - RJ, 25045-035, Brasil",
       "neighborhood": "SAO BENTO",
       "subNeighborhood": "",
       "locality": "Comunidade COVA DO BOI",
@@ -846,161 +916,6 @@
       "policeAction": true,
       "agentPresence": true,
       "victims": []
-    },
-    {
-      "id": "b389c417-6bed-4e46-88eb-ebe7ff41d49b",
-      "documentNumber": 80100,
-      "date": "2026-12-04T23:00:00.000Z",
-      "address": "Fonseca, Niterói - RJ, Brasil",
-      "neighborhood": "FONSECA",
-      "subNeighborhood": "",
-      "locality": "",
-      "latitude": -22.8813858,
-      "longitude": -43.0871384,
-      "reason": "Não identificado",
-      "policeAction": false,
-      "agentPresence": false,
-      "victims": []
-    },
-    {
-      "id": "8f2052b2-d14a-4253-a5dd-99dc6bbd1fb9",
-      "documentNumber": 80093,
-      "date": "2026-12-04T19:20:00.000Z",
-      "address": "Rua Orica - Brás de Pina, Rio de Janeiro - RJ, Brasil",
-      "neighborhood": "BRAS DE PINA",
-      "subNeighborhood": "",
-      "locality": "",
-      "latitude": -22.8304039,
-      "longitude": -43.2960944,
-      "reason": "Não identificado",
-      "policeAction": false,
-      "agentPresence": false,
-      "victims": []
-    },
-    {
-      "id": "72e85ed7-dadb-45a0-8c13-f419612ee2f9",
-      "documentNumber": 80094,
-      "date": "2026-12-04T18:00:00.000Z",
-      "address": "Praça Adão Pereira Nunes (Praça da Lincoln) - Curicica, Rio de Janeiro - RJ, Brasil",
-      "neighborhood": "CURICICA",
-      "subNeighborhood": "",
-      "locality": "",
-      "latitude": -22.9441609,
-      "longitude": -43.3852397,
-      "reason": "Disputa",
-      "policeAction": false,
-      "agentPresence": false,
-      "victims": [
-        {
-          "situation": "Dead",
-          "personType": "Civilian"
-        }
-      ]
-    },
-    {
-      "id": "a182bbe5-c512-4923-896a-0659a220eb19",
-      "documentNumber": 80095,
-      "date": "2026-12-04T17:00:00.000Z",
-      "address": "Comunidade Mato Dentro - Praia de Itaipuaçu, Maricá - RJ, 24937-010, Brasil",
-      "neighborhood": "PRAIA DE ITAIPUACU",
-      "subNeighborhood": "",
-      "locality": "",
-      "latitude": -22.956871571781893,
-      "longitude": -42.99884187431336,
-      "reason": "Ação policial",
-      "policeAction": true,
-      "agentPresence": true,
-      "victims": [
-        {
-          "situation": "Wounded",
-          "personType": "Civilian"
-        }
-      ]
-    },
-    {
-      "id": "7e5bf4e7-3749-4e96-af5b-a73cc2aac491",
-      "documentNumber": 80092,
-      "date": "2026-12-04T16:30:00.000Z",
-      "address": "Gardênia Azul, Rio de Janeiro - RJ, Brasil",
-      "neighborhood": "GARDENIA AZUL",
-      "subNeighborhood": "",
-      "locality": "",
-      "latitude": -22.9582037,
-      "longitude": -43.3529536,
-      "reason": "Ação policial",
-      "policeAction": true,
-      "agentPresence": true,
-      "victims": []
-    },
-    {
-      "id": "0f8d5e47-c953-4459-ac9c-b96a5974d476",
-      "documentNumber": 80102,
-      "date": "2026-12-04T15:30:00.000Z",
-      "address": "Estr. de Itararé, Complexo do Alemão, Rio de Janeiro - RJ, 21061-240, Brasil",
-      "neighborhood": "COMPLEXO DO ALEMAO",
-      "subNeighborhood": "",
-      "locality": "",
-      "latitude": -22.861810322755105,
-      "longitude": -43.267794158960776,
-      "reason": "Ação policial",
-      "policeAction": true,
-      "agentPresence": true,
-      "victims": [
-        {
-          "situation": "Wounded",
-          "personType": "Civilian"
-        }
-      ]
-    },
-    {
-      "id": "ae6ffb7e-6b4f-4fbb-88ab-8a3c2297a549",
-      "documentNumber": 80085,
-      "date": "2026-12-04T10:30:00.000Z",
-      "address": "Alameda São Boaventura, 343 - Fonseca, Niterói - RJ, 24120-196, Brasil",
-      "neighborhood": "FONSECA",
-      "subNeighborhood": "",
-      "locality": "",
-      "latitude": -22.8804926,
-      "longitude": -43.1011177,
-      "reason": "Ação policial",
-      "policeAction": true,
-      "agentPresence": true,
-      "victims": []
-    },
-    {
-      "id": "fb2f773f-85d7-4b5b-ba6d-ff0a703d4676",
-      "documentNumber": 80084,
-      "date": "2026-12-04T08:44:00.000Z",
-      "address": "Complexo do Chapadão - Pavuna, Rio de Janeiro - RJ, 21655-180, Brasil",
-      "neighborhood": "PAVUNA",
-      "subNeighborhood": "",
-      "locality": "COMPLEXO DO CHAPADAO",
-      "latitude": -22.822990086235126,
-      "longitude": -43.37883125219549,
-      "reason": "Não identificado",
-      "policeAction": false,
-      "agentPresence": false,
-      "victims": []
-    },
-    {
-      "id": "4a7fbaf3-349a-44bc-8be0-5df61348c3f0",
-      "documentNumber": 80082,
-      "date": "2026-12-04T03:00:00.000Z",
-      "address": "R. Dr. Furquim Mendes, Corte 8 (Complexo da Mangueirinha), Vila Centenário, Centenário, Duque de Caxias - RJ, 25030-170, Brasil",
-      "neighborhood": "CENTENARIO",
-      "subNeighborhood": "VILA CENTENARIO",
-      "locality": "CORTE 8 (COMPLEXO DA MANGUEIRINHA)",
-      "latitude": -22.7693941,
-      "longitude": -43.3130514,
-      "reason": "Ação policial",
-      "policeAction": true,
-      "agentPresence": true,
-      "victims": [
-        {
-          "situation": "Dead",
-          "personType": "Civilian"
-        }
-      ]
     }
   ]
 }
