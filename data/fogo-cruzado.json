@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T08:47:48.911Z",
+  "generatedAt": "2026-12-13T00:37:12.657Z",
   "source": {
     "name": "Instituto Fogo Cruzado",
     "url": "https://fogocruzado.org.br/",
@@ -10,9 +10,132 @@
     "coverage": "Municípios atendidos pelo Instituto Fogo Cruzado no estado",
     "days": 7
   },
-  "count": 50,
-  "lastUpdate": "2026-12-11T23:38:47-03:00",
+  "count": 54,
+  "lastUpdate": "2026-12-12T20:47:01-03:00",
   "occurrences": [
+    {
+      "id": "88531268-b49d-488e-94dc-cc8eef234ceb",
+      "documentNumber": 80187,
+      "date": "2026-12-12T14:45:00.000Z",
+      "address": "Comunidade Nova Aurora (Cabeça de Porco) - Taquara, Rio de Janeiro, RJ, 22725-800, Brasil",
+      "neighborhood": "TAQUARA",
+      "subNeighborhood": "",
+      "locality": "Comunidade NOVA AURORA (CABECA DE PORCO)",
+      "latitude": -22.91695341486991,
+      "longitude": -43.3757493531613,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
+    {
+      "id": "7bb55611-c538-4044-a14f-997e59b1f6ab",
+      "documentNumber": 80180,
+      "date": "2026-12-12T10:53:00.000Z",
+      "address": "Rua Cel. Camisão - Cordovil, Rio de Janeiro - RJ, 21250-290, Brasil",
+      "neighborhood": "CORDOVIL",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.824018229770083,
+      "longitude": -43.30143567795088,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
+    {
+      "id": "1206ffb4-b0a6-443b-a6c1-c01d8f7ffd10",
+      "documentNumber": 80185,
+      "date": "2026-12-12T10:00:00.000Z",
+      "address": "Av. Arthur Antônio Sendas, Parque Analândia - Parque Araruama, São João de Meriti - RJ, 25586-080, Brasil",
+      "neighborhood": "PARQUE ARARUAMA",
+      "subNeighborhood": "PARQUE ANALANDIA",
+      "locality": "",
+      "latitude": -22.7999307,
+      "longitude": -43.3381569,
+      "reason": "Tentativa/Roubo",
+      "policeAction": false,
+      "agentPresence": true,
+      "victims": [
+        {
+          "situation": "Dead",
+          "personType": "Civilian"
+        },
+        {
+          "situation": "Wounded",
+          "personType": "Civilian"
+        },
+        {
+          "situation": "Wounded",
+          "personType": "Agent"
+        }
+      ]
+    },
+    {
+      "id": "d7445ef9-81e0-4717-aa53-fa2e8eaab376",
+      "documentNumber": 80188,
+      "date": "2026-12-12T10:00:00.000Z",
+      "address": "Bairro 13 (Jardim Catarina), Jardim Catarina, São Gonçalo - RJ, Brasil",
+      "neighborhood": "JARDIM CATARINA",
+      "subNeighborhood": "",
+      "locality": "BAIRRO 13 (JARDIM CATARINA)",
+      "latitude": -22.79743062576258,
+      "longitude": -42.991146961376955,
+      "reason": "Ação policial",
+      "policeAction": true,
+      "agentPresence": true,
+      "victims": [
+        {
+          "situation": "Wounded",
+          "personType": "Civilian"
+        }
+      ]
+    },
+    {
+      "id": "9da76796-c4fb-4aaa-b9b4-b48b4015814b",
+      "documentNumber": 80184,
+      "date": "2026-12-12T08:00:00.000Z",
+      "address": "Comunidade Bin Laden (Complexo da Pedreira) - Costa Barros, Rio de Janeiro - RJ, 21515-570, Brasil",
+      "neighborhood": "COSTA BARROS",
+      "subNeighborhood": "",
+      "locality": "Comunidade BIN LADEN (COMPLEXO DA PEDREIRA)",
+      "latitude": -22.824249,
+      "longitude": -43.3678679,
+      "reason": "Ação policial",
+      "policeAction": true,
+      "agentPresence": true,
+      "victims": []
+    },
+    {
+      "id": "6e2bcb07-8737-460f-838f-1e0b27135c6e",
+      "documentNumber": 80182,
+      "date": "2026-12-12T05:23:00.000Z",
+      "address": "Estrada do Vigário Geral - Vigário Geral, Rio de Janeiro - RJ, 21241-302, Brasil",
+      "neighborhood": "VIGARIO GERAL",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.811130914352358,
+      "longitude": -43.30889828769037,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
+    {
+      "id": "74699914-6daa-4141-95e1-1da05d65c3d9",
+      "documentNumber": 80181,
+      "date": "2026-12-12T02:00:00.000Z",
+      "address": "Pantanal - Vila São José, Duque de Caxias - RJ, 25040-560, Brasil",
+      "neighborhood": "VILA SAO JOSE",
+      "subNeighborhood": "PANTANAL",
+      "locality": "",
+      "latitude": -22.7452746,
+      "longitude": -43.3201647,
+      "reason": "Disputa",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
     {
       "id": "2041f9cf-1ad5-4c22-8ffb-386c1d912120",
       "documentNumber": 80175,
@@ -135,6 +258,21 @@
       "reason": "Não identificado",
       "policeAction": false,
       "agentPresence": false,
+      "victims": []
+    },
+    {
+      "id": "0bab698d-4ec3-4592-ad0b-056081ed2dbe",
+      "documentNumber": 80186,
+      "date": "2026-12-11T00:00:00.000Z",
+      "address": "Arsenal, São Gonçalo - RJ, 24571-000, Brasil",
+      "neighborhood": "ARSENAL",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.8640591,
+      "longitude": -43.0081294,
+      "reason": "Operação policial",
+      "policeAction": true,
+      "agentPresence": true,
       "victims": []
     },
     {
@@ -414,6 +552,26 @@
       "policeAction": false,
       "agentPresence": false,
       "victims": []
+    },
+    {
+      "id": "7315a377-84a5-49fc-a07c-0759582816ff",
+      "documentNumber": 80189,
+      "date": "2026-12-08T22:00:00.000Z",
+      "address": "Aldeia Campista, R. Ambrosina, Vila Isabel, Rio de Janeiro - RJ, 20540-120, Brasil",
+      "neighborhood": "VILA ISABEL",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.9209002,
+      "longitude": -43.2389298,
+      "reason": "Tentativa/Roubo",
+      "policeAction": false,
+      "agentPresence": true,
+      "victims": [
+        {
+          "situation": "Wounded",
+          "personType": "Civilian"
+        }
+      ]
     },
     {
       "id": "864b0172-9b92-4a6d-a25d-f002276e652b",
@@ -819,103 +977,6 @@
           "personType": "Civilian"
         }
       ]
-    },
-    {
-      "id": "7610e739-6394-4f49-905b-09a42026ea78",
-      "documentNumber": 80105,
-      "date": "2026-12-05T22:00:00.000Z",
-      "address": "Morro Santo André - Senador Camará, Rio de Janeiro - RJ, 21831-440, Brasil",
-      "neighborhood": "SENADOR CAMARA",
-      "subNeighborhood": "",
-      "locality": "MORRO SANTO ANDRE",
-      "latitude": -22.895833,
-      "longitude": -43.4825,
-      "reason": "Disputa",
-      "policeAction": false,
-      "agentPresence": false,
-      "victims": []
-    },
-    {
-      "id": "d5cb551d-165a-4476-bed2-12a962cf379e",
-      "documentNumber": 80101,
-      "date": "2026-12-05T16:50:00.000Z",
-      "address": "Morro Santo André - Sarapuí, Senador Camará, Rio de Janeiro - RJ, 21831-440, Brasil",
-      "neighborhood": "SENADOR CAMARA",
-      "subNeighborhood": "SARAPUI",
-      "locality": "MORRO SANTO ANDRE",
-      "latitude": -22.895833,
-      "longitude": -43.4825,
-      "reason": "Disputa",
-      "policeAction": false,
-      "agentPresence": false,
-      "victims": []
-    },
-    {
-      "id": "43efe6f6-9c2f-4c81-be4d-fd07a4d07f44",
-      "documentNumber": 80099,
-      "date": "2026-12-05T14:00:00.000Z",
-      "address": "Rua Zaida - Grama, Nova Iguaçu - RJ, Brasil",
-      "neighborhood": "GRAMA",
-      "subNeighborhood": "",
-      "locality": "",
-      "latitude": -22.6986025,
-      "longitude": -43.4235461,
-      "reason": "Disputa",
-      "policeAction": false,
-      "agentPresence": false,
-      "victims": [
-        {
-          "situation": "Dead",
-          "personType": "Civilian"
-        },
-        {
-          "situation": "Dead",
-          "personType": "Civilian"
-        },
-        {
-          "situation": "Dead",
-          "personType": "Civilian"
-        },
-        {
-          "situation": "Wounded",
-          "personType": "Civilian"
-        }
-      ]
-    },
-    {
-      "id": "7973994b-0ba4-48be-9213-5ad977a8be02",
-      "documentNumber": 80108,
-      "date": "2026-12-05T10:00:00.000Z",
-      "address": "Av. do Canal - Engenho do Mato, Niterói - RJ, Brasil",
-      "neighborhood": "ENGENHO DO MATO",
-      "subNeighborhood": "",
-      "locality": "",
-      "latitude": -22.9257999,
-      "longitude": -43.006228,
-      "reason": "Briga",
-      "policeAction": false,
-      "agentPresence": false,
-      "victims": [
-        {
-          "situation": "Dead",
-          "personType": "Civilian"
-        }
-      ]
-    },
-    {
-      "id": "cc139eb6-5c39-4279-b438-940a2994370f",
-      "documentNumber": 80103,
-      "date": "2026-12-05T03:00:00.000Z",
-      "address": "R. do Amor, Jardim do Amanhã II - Cidade de Deus, Rio de Janeiro - RJ, 23085-575, Brasil",
-      "neighborhood": "CIDADE DE DEUS",
-      "subNeighborhood": "",
-      "locality": "",
-      "latitude": -22.953874749108955,
-      "longitude": -43.36550376345363,
-      "reason": "Operação policial",
-      "policeAction": true,
-      "agentPresence": true,
-      "victims": []
     }
   ]
 }
