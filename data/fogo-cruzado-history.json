@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T00:37:12.660Z",
+  "generatedAt": "2026-12-13T13:49:39.195Z",
   "source": {
     "name": "Instituto Fogo Cruzado",
     "url": "https://fogocruzado.org.br/",
@@ -10,8 +10,53 @@
     "state": "Rio de Janeiro",
     "retention": "Histórico acumulado desde a ativação"
   },
-  "count": 779,
+  "count": 783,
   "occurrences": [
+    {
+      "id": "9f232b65-cb0b-40a4-b70f-e238e2f79f4f",
+      "documentNumber": 80196,
+      "date": "2026-12-13T02:00:00.000Z",
+      "address": "Av. Prof. João Brasil, Comunidade Nova Brasilia, Engenhoca, Niterói - RJ, 24130-081, Brasil",
+      "neighborhood": "ENGENHOCA",
+      "subNeighborhood": "",
+      "locality": "Comunidade NOVA BRASILIA",
+      "latitude": -22.8651514,
+      "longitude": -43.088368,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
+    {
+      "id": "7114531d-48a0-420b-8e7d-80944a26ed2c",
+      "documentNumber": 80193,
+      "date": "2026-12-13T00:15:00.000Z",
+      "address": "Complexo do Caju - Caju, Rio de Janeiro - RJ, 20931-005, Brasil",
+      "neighborhood": "CAJU",
+      "subNeighborhood": "",
+      "locality": "COMPLEXO DO CAJU",
+      "latitude": -22.88040806851387,
+      "longitude": -43.22587020392944,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
+    {
+      "id": "37748da1-d0fc-4921-a075-c74230d36ed1",
+      "documentNumber": 80190,
+      "date": "2026-12-12T21:40:00.000Z",
+      "address": "Morro do Juramento - Tomás Coelho, Rio de Janeiro - RJ, 21370-470, Brasil",
+      "neighborhood": "TOMAS COELHO",
+      "subNeighborhood": "",
+      "locality": "MORRO DO JURAMENTO (COMPLEXO DO JURAMENTO)",
+      "latitude": -22.8628891,
+      "longitude": -43.3122253,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
     {
       "id": "88531268-b49d-488e-94dc-cc8eef234ceb",
       "documentNumber": 80187,
@@ -365,6 +410,21 @@
       "latitude": -22.88489349045073,
       "longitude": -43.248599938292436,
       "reason": "Ação policial",
+      "policeAction": true,
+      "agentPresence": true,
+      "victims": []
+    },
+    {
+      "id": "ab7207f0-db9a-4597-ae3c-dd88ec7b4b44",
+      "documentNumber": 80195,
+      "date": "2026-12-10T10:00:00.000Z",
+      "address": "AV. Brasil - Manguinhos, Rio de Janeiro - RJ, 21046-500, Brasil",
+      "neighborhood": "MANGUINHOS",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.8745936,
+      "longitude": -43.2437325,
+      "reason": "Tentativa/Roubo de cargas",
       "policeAction": true,
       "agentPresence": true,
       "victims": []
