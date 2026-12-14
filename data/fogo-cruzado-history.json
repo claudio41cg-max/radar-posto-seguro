@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T04:39:48.617Z",
+  "generatedAt": "2026-12-14T21:43:27.234Z",
   "source": {
     "name": "Instituto Fogo Cruzado",
     "url": "https://fogocruzado.org.br/",
@@ -10,8 +10,88 @@
     "state": "Rio de Janeiro",
     "retention": "Histórico acumulado desde a ativação"
   },
-  "count": 790,
+  "count": 795,
   "occurrences": [
+    {
+      "id": "0bec1032-e7d6-42e2-8925-075e8df25276",
+      "documentNumber": 80212,
+      "date": "2026-12-14T16:30:00.000Z",
+      "address": "Estrada de Botafogo - Costa Barros, Rio de Janeiro - RJ, Brasil",
+      "neighborhood": "COSTA BARROS",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.8213538,
+      "longitude": -43.366417,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
+    {
+      "id": "e10ef271-3260-48ac-b257-bb649b173ad8",
+      "documentNumber": 80211,
+      "date": "2026-12-14T12:00:00.000Z",
+      "address": "Cidade de Deus, Rio de Janeiro - RJ, Brasil",
+      "neighborhood": "CIDADE DE DEUS",
+      "subNeighborhood": "",
+      "locality": "CIDADE DE DEUS",
+      "latitude": -22.9465337,
+      "longitude": -43.3697151,
+      "reason": "Ação policial",
+      "policeAction": true,
+      "agentPresence": true,
+      "victims": [
+        {
+          "situation": "Wounded",
+          "personType": "Civilian"
+        }
+      ]
+    },
+    {
+      "id": "405ffee8-f757-4b08-be08-4610a1cf265c",
+      "documentNumber": 80209,
+      "date": "2026-12-14T10:00:00.000Z",
+      "address": "Comunidade Curral das Éguas, Realengo, Rio de Janeiro - RJ, 21710-422, Brasil",
+      "neighborhood": "REALENGO",
+      "subNeighborhood": "",
+      "locality": "Comunidade CURRAL DAS EGUAS",
+      "latitude": -22.87318,
+      "longitude": -43.419906,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
+    {
+      "id": "9752448a-cc19-4313-9971-0c7506d33868",
+      "documentNumber": 80207,
+      "date": "2026-12-14T08:30:00.000Z",
+      "address": "Comunidade do Anaia Pequena, Anaia Pequena, São Gonçalo - RJ, 24752-445, Brasil",
+      "neighborhood": "ANAIA PEQUENO",
+      "subNeighborhood": "",
+      "locality": "Comunidade DO ANAIA PEQUENO",
+      "latitude": -22.8619209,
+      "longitude": -42.9959577,
+      "reason": "Ação policial",
+      "policeAction": true,
+      "agentPresence": true,
+      "victims": []
+    },
+    {
+      "id": "f8c2e9d3-7bd8-450a-8815-8b66146b4739",
+      "documentNumber": 80205,
+      "date": "2026-12-14T04:34:00.000Z",
+      "address": "Comunidade da Regata,  Itanhangá, Rio de Janeiro - RJ, 22753-030, Brasil",
+      "neighborhood": "ITANHANGA",
+      "subNeighborhood": "",
+      "locality": "Comunidade DA REGATA",
+      "latitude": -22.9880804,
+      "longitude": -43.3301421,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
     {
       "id": "54bc33e1-0aed-468a-b7db-fbfd2c9bfa12",
       "documentNumber": 80204,
@@ -239,12 +319,12 @@
       "id": "9da76796-c4fb-4aaa-b9b4-b48b4015814b",
       "documentNumber": 80184,
       "date": "2026-12-12T08:00:00.000Z",
-      "address": "Comunidade Bin Laden (Complexo da Pedreira) - Costa Barros, Rio de Janeiro - RJ, 21515-570, Brasil",
+      "address": "Complexo da Pedreira - Costa Barros - Rio de Janeiro - RJ, 21532-200, Brasil",
       "neighborhood": "COSTA BARROS",
       "subNeighborhood": "",
-      "locality": "Comunidade BIN LADEN (COMPLEXO DA PEDREIRA)",
-      "latitude": -22.824249,
-      "longitude": -43.3678679,
+      "locality": "COMPLEXO DA PEDREIRA",
+      "latitude": -22.820918688017382,
+      "longitude": -43.35966639047722,
       "reason": "Ação policial",
       "policeAction": true,
       "agentPresence": true,
