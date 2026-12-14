@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T13:49:39.193Z",
+  "generatedAt": "2026-12-14T04:39:48.614Z",
   "source": {
     "name": "Instituto Fogo Cruzado",
     "url": "https://fogocruzado.org.br/",
@@ -10,9 +10,89 @@
     "coverage": "Municípios atendidos pelo Instituto Fogo Cruzado no estado",
     "days": 7
   },
-  "count": 58,
-  "lastUpdate": "2026-12-13T10:42:06-03:00",
+  "count": 53,
+  "lastUpdate": "2026-12-13T22:01:44-03:00",
   "occurrences": [
+    {
+      "id": "54bc33e1-0aed-468a-b7db-fbfd2c9bfa12",
+      "documentNumber": 80204,
+      "date": "2026-12-13T21:00:00.000Z",
+      "address": "Comunidade Parque Dois Irmãos - Curicica, Rio de Janeiro - RJ, 22780-190, Brasil",
+      "neighborhood": "CURICICA",
+      "subNeighborhood": "",
+      "locality": "Comunidade PARQUE DOIS IRMAOS (CURICICA)",
+      "latitude": -22.95105015,
+      "longitude": -43.39378358,
+      "reason": "Ação policial",
+      "policeAction": true,
+      "agentPresence": true,
+      "victims": [
+        {
+          "situation": "Wounded",
+          "personType": "Civilian"
+        }
+      ]
+    },
+    {
+      "id": "c1f47b21-4c42-4012-89e6-1571de39ea5c",
+      "documentNumber": 80202,
+      "date": "2026-12-13T19:50:00.000Z",
+      "address": "Praça Jauru - Taquara, Rio de Janeiro - RJ, 22725-422, Brasil",
+      "neighborhood": "TAQUARA",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.916479955314824,
+      "longitude": -43.378044918521596,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
+    {
+      "id": "9608e713-b38c-497c-987f-c922cbb1878b",
+      "documentNumber": 80198,
+      "date": "2026-12-13T17:00:00.000Z",
+      "address": "Comunidade do Rio da Prata - Bangu, Rio de Janeiro - RJ, 21825-010, Brasil",
+      "neighborhood": "BANGU",
+      "subNeighborhood": "",
+      "locality": "COMUNIDADE DO RIO DA PRATA",
+      "latitude": -22.8913577,
+      "longitude": -43.478651,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
+    {
+      "id": "5f866efc-c121-4830-ba51-47a9631cf35b",
+      "documentNumber": 80197,
+      "date": "2026-12-13T16:10:00.000Z",
+      "address": "Comunidade Dourados - Cordovil, Rio de Janeiro - RJ, 21250-150, Brasil",
+      "neighborhood": "CORDOVIL",
+      "subNeighborhood": "",
+      "locality": "Comunidade DOURADOS",
+      "latitude": -22.826148,
+      "longitude": -43.2993937,
+      "reason": "Disputa",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
+    {
+      "id": "1e0d4f73-4f48-48f7-9aee-97b488f6057a",
+      "documentNumber": 80199,
+      "date": "2026-12-13T15:30:00.000Z",
+      "address": "Comunidade da Alma - Amendoeira, São Gonçalo - RJ, 24730-410, Brasil",
+      "neighborhood": "AMENDOEIRA",
+      "subNeighborhood": "",
+      "locality": "Comunidade DA ALMA",
+      "latitude": -22.83613746,
+      "longitude": -42.98539293,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
     {
       "id": "9f232b65-cb0b-40a4-b70f-e238e2f79f4f",
       "documentNumber": 80196,
@@ -53,10 +133,30 @@
       "locality": "MORRO DO JURAMENTO (COMPLEXO DO JURAMENTO)",
       "latitude": -22.8628891,
       "longitude": -43.3122253,
-      "reason": "Não identificado",
+      "reason": "Disputa",
       "policeAction": false,
       "agentPresence": false,
       "victims": []
+    },
+    {
+      "id": "bbf02eeb-75ae-4d12-b754-6938e958b729",
+      "documentNumber": 80201,
+      "date": "2026-12-12T15:00:00.000Z",
+      "address": "Babi - Recantus, Belford Roxo - RJ, 26163-200, Brasil",
+      "neighborhood": "RECANTUS",
+      "subNeighborhood": "BABI",
+      "locality": "",
+      "latitude": -22.7132523,
+      "longitude": -43.3874989,
+      "reason": "Disputa",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": [
+        {
+          "situation": "Dead",
+          "personType": "Civilian"
+        }
+      ]
     },
     {
       "id": "88531268-b49d-488e-94dc-cc8eef234ceb",
@@ -77,13 +177,13 @@
       "id": "7bb55611-c538-4044-a14f-997e59b1f6ab",
       "documentNumber": 80180,
       "date": "2026-12-12T10:53:00.000Z",
-      "address": "Rua Cel. Camisão - Cordovil, Rio de Janeiro - RJ, 21250-290, Brasil",
+      "address": "Comunidade Dourados - Cordovil, Rio de Janeiro - RJ, 21250-150, Brasil",
       "neighborhood": "CORDOVIL",
       "subNeighborhood": "",
-      "locality": "",
-      "latitude": -22.824018229770083,
-      "longitude": -43.30143567795088,
-      "reason": "Não identificado",
+      "locality": "Comunidade DOURADOS",
+      "latitude": -22.82676036321136,
+      "longitude": -43.29941851047546,
+      "reason": "Disputa",
       "policeAction": false,
       "agentPresence": false,
       "victims": []
@@ -209,7 +309,16 @@
       "reason": "Disputa",
       "policeAction": false,
       "agentPresence": false,
-      "victims": []
+      "victims": [
+        {
+          "situation": "Dead",
+          "personType": "Civilian"
+        },
+        {
+          "situation": "Dead",
+          "personType": "Civilian"
+        }
+      ]
     },
     {
       "id": "a9a0ddac-05a1-40a9-8837-804e9b462c22",
@@ -414,6 +523,26 @@
       "policeAction": true,
       "agentPresence": true,
       "victims": []
+    },
+    {
+      "id": "90bbabb4-e51b-429c-9d51-81bc4ac88382",
+      "documentNumber": 80203,
+      "date": "2026-12-10T15:00:00.000Z",
+      "address": "Comunidade 5 Bocas (Complexo de Israel) - Brás de Pina, Rio de Janeiro - RJ, 21863-710, Brasil",
+      "neighborhood": "BRAS DE PINA",
+      "subNeighborhood": "",
+      "locality": "Comunidade 5 BOCAS (COMPLEXO DE ISRAEL)",
+      "latitude": -22.82247302,
+      "longitude": -43.28508894,
+      "reason": "Disputa",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": [
+        {
+          "situation": "Dead",
+          "personType": "Civilian"
+        }
+      ]
     },
     {
       "id": "ab7207f0-db9a-4597-ae3c-dd88ec7b4b44",
@@ -828,215 +957,6 @@
       "policeAction": true,
       "agentPresence": true,
       "victims": []
-    },
-    {
-      "id": "af6f545a-5aec-42fb-a2dc-2f699d449b91",
-      "documentNumber": 80134,
-      "date": "2026-12-06T23:45:00.000Z",
-      "address": "Rio das Pedras - Jacarepaguá, Rio de Janeiro - RJ, 22753-737, Brasil",
-      "neighborhood": "JACAREPAGUA",
-      "subNeighborhood": "",
-      "locality": "RIO DAS PEDRAS",
-      "latitude": -22.975582144895455,
-      "longitude": -43.33325272765687,
-      "reason": "Disputa",
-      "policeAction": false,
-      "agentPresence": false,
-      "victims": [
-        {
-          "situation": "Dead",
-          "personType": "Civilian"
-        }
-      ]
-    },
-    {
-      "id": "55370446-12e5-4ea6-b439-78b16a9b3cfd",
-      "documentNumber": 80118,
-      "date": "2026-12-06T23:00:00.000Z",
-      "address": "Brisa Mar, Itaguaí - RJ, 23825-205, Brasil",
-      "neighborhood": "BRISA MAR",
-      "subNeighborhood": "",
-      "locality": "",
-      "latitude": -22.8786860015408,
-      "longitude": -43.816856178573616,
-      "reason": "Disputa",
-      "policeAction": false,
-      "agentPresence": false,
-      "victims": []
-    },
-    {
-      "id": "4b8d1e73-e13f-41c2-bfaa-ffcbc2566ac9",
-      "documentNumber": 80114,
-      "date": "2026-12-06T22:00:00.000Z",
-      "address": "Comunidade Nova Aurora (Cabeça de Porco), Taquara - RJ, 22725-800, Brasil",
-      "neighborhood": "TAQUARA",
-      "subNeighborhood": "",
-      "locality": "Comunidade NOVA AURORA (CABECA DE PORCO)",
-      "latitude": -22.91695341486991,
-      "longitude": -43.3757493531613,
-      "reason": "Disputa",
-      "policeAction": false,
-      "agentPresence": false,
-      "victims": []
-    },
-    {
-      "id": "e58b44a6-81a3-4554-b43a-b0fda3946161",
-      "documentNumber": 80116,
-      "date": "2026-12-06T22:00:00.000Z",
-      "address": "Comunidade Parque Dois Irmãos  - Curicica, Rio de Janeiro - RJ, 22780-190, Brasil",
-      "neighborhood": "CURICICA",
-      "subNeighborhood": "",
-      "locality": "Comunidade PARQUE DOIS IRMAOS (CURICICA)",
-      "latitude": -22.95105015,
-      "longitude": -43.39378358,
-      "reason": "Disputa",
-      "policeAction": false,
-      "agentPresence": false,
-      "victims": []
-    },
-    {
-      "id": "66c442e8-a313-4897-a872-ecbaf1700076",
-      "documentNumber": 80122,
-      "date": "2026-12-06T22:00:00.000Z",
-      "address": "Av. Vinte e Dois de Maio, Centro, Itaboraí - RJ, 24800-065, Brasil",
-      "neighborhood": "CENTRO",
-      "subNeighborhood": "",
-      "locality": "",
-      "latitude": -22.7467121,
-      "longitude": -42.8571748,
-      "reason": "Tiros a esmo",
-      "policeAction": true,
-      "agentPresence": true,
-      "victims": []
-    },
-    {
-      "id": "69f8066d-2ec2-44e8-9077-30ddc02862d2",
-      "documentNumber": 80120,
-      "date": "2026-12-06T22:00:00.000Z",
-      "address": "Estrada do Cafundá, Morro do Jordão - Tanque, Rio de Janeiro - RJ, 22725-549, Brasil",
-      "neighborhood": "TANQUE",
-      "subNeighborhood": "",
-      "locality": "MORRO DO JORDAO",
-      "latitude": -22.912514840382688,
-      "longitude": -43.376688772506704,
-      "reason": "Ação policial",
-      "policeAction": true,
-      "agentPresence": true,
-      "victims": [
-        {
-          "situation": "Dead",
-          "personType": "Agent"
-        }
-      ]
-    },
-    {
-      "id": "d9354535-cc5b-4b4c-b9aa-2167e965aef1",
-      "documentNumber": 80112,
-      "date": "2026-12-06T21:00:00.000Z",
-      "address": "Comunidade Parque Dois Irmãos - Curicica, Rio de Janeiro - RJ, 22780-190, Brasil",
-      "neighborhood": "CURICICA",
-      "subNeighborhood": "",
-      "locality": "Comunidade PARQUE DOIS IRMAOS (CURICICA)",
-      "latitude": -22.95105015,
-      "longitude": -43.39378358,
-      "reason": "Disputa",
-      "policeAction": false,
-      "agentPresence": false,
-      "victims": [
-        {
-          "situation": "Dead",
-          "personType": "Civilian"
-        }
-      ]
-    },
-    {
-      "id": "5e2d3f42-7c5d-4ad1-894f-6f96f655b84c",
-      "documentNumber": 80109,
-      "date": "2026-12-06T11:00:00.000Z",
-      "address": "Estrada do Mato Alto - Campo Grande, Rio de Janeiro - RJ, Brasil",
-      "neighborhood": "CAMPO GRANDE",
-      "subNeighborhood": "",
-      "locality": "",
-      "latitude": -22.9399999,
-      "longitude": -43.5760206,
-      "reason": "Ação policial",
-      "policeAction": true,
-      "agentPresence": true,
-      "victims": [
-        {
-          "situation": "Dead",
-          "personType": "Civilian"
-        }
-      ]
-    },
-    {
-      "id": "ee9f26f3-9a6a-426f-a98f-f5f611b748ff",
-      "documentNumber": 80106,
-      "date": "2026-12-06T10:32:00.000Z",
-      "address": "Santa Teresa, Belford Roxo - RJ, 26193-575, Brasil",
-      "neighborhood": "SANTA TEREZA",
-      "subNeighborhood": "",
-      "locality": "",
-      "latitude": -22.748250833865356,
-      "longitude": -43.3381902677051,
-      "reason": "Ação policial",
-      "policeAction": true,
-      "agentPresence": true,
-      "victims": []
-    },
-    {
-      "id": "e8f386a3-b8cd-41a2-b414-35ff7d936784",
-      "documentNumber": 80111,
-      "date": "2026-12-06T10:30:00.000Z",
-      "address": "Morro do 48 - Senador Camará, Rio de Janeiro - RJ, 21825-080, Brasil",
-      "neighborhood": "SENADOR CAMARA",
-      "subNeighborhood": "",
-      "locality": "MORRO DO 48",
-      "latitude": -22.894855591283346,
-      "longitude": -43.478052649417776,
-      "reason": "Disputa",
-      "policeAction": false,
-      "agentPresence": false,
-      "victims": []
-    },
-    {
-      "id": "91aeb99b-88d5-4cda-a046-a608702bac8f",
-      "documentNumber": 80107,
-      "date": "2026-12-06T06:00:00.000Z",
-      "address": "Turiaçú, Rio de Janeiro - RJ, Brasil",
-      "neighborhood": "TURIACU",
-      "subNeighborhood": "",
-      "locality": "",
-      "latitude": -22.8613813,
-      "longitude": -43.3438018,
-      "reason": "Não identificado",
-      "policeAction": false,
-      "agentPresence": false,
-      "victims": []
-    },
-    {
-      "id": "c3fa2892-2756-493d-a6dc-19a1a23a6fa9",
-      "documentNumber": 80149,
-      "date": "2026-12-06T00:00:00.000Z",
-      "address": "Beira-Rio, Japeri - RJ, 26443-055, Brasil",
-      "neighborhood": "BEIRA RIO",
-      "subNeighborhood": "",
-      "locality": "",
-      "latitude": -22.633581066319948,
-      "longitude": -43.66714286330724,
-      "reason": "Ação policial",
-      "policeAction": true,
-      "agentPresence": true,
-      "victims": [
-        {
-          "situation": "Wounded",
-          "personType": "Civilian"
-        },
-        {
-          "situation": "Wounded",
-          "personType": "Civilian"
-        }
-      ]
     }
   ]
 }
