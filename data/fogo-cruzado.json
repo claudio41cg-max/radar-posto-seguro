@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T07:29:54.177Z",
+  "generatedAt": "2026-12-16T18:16:58.782Z",
   "source": {
     "name": "Instituto Fogo Cruzado",
     "url": "https://fogocruzado.org.br/",
@@ -10,9 +10,74 @@
     "coverage": "Municípios atendidos pelo Instituto Fogo Cruzado no estado",
     "days": 7
   },
-  "count": 54,
-  "lastUpdate": "2026-12-16T00:37:15-03:00",
+  "count": 62,
+  "lastUpdate": "2026-12-16T14:58:43-03:00",
   "occurrences": [
+    {
+      "id": "b5d2f0ac-03e9-418a-9626-31d5c9686898",
+      "documentNumber": 80233,
+      "date": "2026-12-16T12:00:00.000Z",
+      "address": "Vila Kennedy, Vila Kennedy, Rio de Janeiro - RJ, 21850-480, Brasil",
+      "neighborhood": "VILA KENNEDY",
+      "subNeighborhood": "",
+      "locality": "VILA KENNEDY",
+      "latitude": -22.8572405,
+      "longitude": -43.4892386,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
+    {
+      "id": "a2e29c11-187b-4013-bf44-d1c6b9efe54a",
+      "documentNumber": 80235,
+      "date": "2026-12-16T11:45:00.000Z",
+      "address": "Av. Brasil - Vila Kennedy, Rio de Janeiro - RJ, 23095-700, Brasil",
+      "neighborhood": "VILA KENNEDY",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.854792000779675,
+      "longitude": -43.486604308941686,
+      "reason": "Ação policial",
+      "policeAction": true,
+      "agentPresence": true,
+      "victims": []
+    },
+    {
+      "id": "dba9889b-e27b-4909-96b5-2fedbe5dcb26",
+      "documentNumber": 80234,
+      "date": "2026-12-16T11:00:00.000Z",
+      "address": "Barros Filho, Rio de Janeiro - RJ, 21515-001, Brasil",
+      "neighborhood": "BARROS FILHO",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.835943222,
+      "longitude": -43.3620872498,
+      "reason": "Tentativa/Roubo de cargas",
+      "policeAction": true,
+      "agentPresence": true,
+      "victims": []
+    },
+    {
+      "id": "400cc54e-9f04-4cc5-aff9-51925920f74b",
+      "documentNumber": 80229,
+      "date": "2026-12-16T10:00:00.000Z",
+      "address": "Comunidade do JJ, Tomás Coelho, Rio de Janeiro - RJ, 21370-460, Brasil",
+      "neighborhood": "TOMAS COELHO",
+      "subNeighborhood": "",
+      "locality": "COMUNIDADE DO JJ",
+      "latitude": -22.8651859,
+      "longitude": -43.3106501,
+      "reason": "Operação policial",
+      "policeAction": true,
+      "agentPresence": true,
+      "victims": [
+        {
+          "situation": "Wounded",
+          "personType": "Civilian"
+        }
+      ]
+    },
     {
       "id": "85155dbd-baf1-43f7-828a-bc10116fbdd3",
       "documentNumber": 80223,
@@ -26,6 +91,21 @@
       "reason": "Não identificado",
       "policeAction": false,
       "agentPresence": false,
+      "victims": []
+    },
+    {
+      "id": "5ad3b7a1-7b32-477b-ad96-950e9855c98f",
+      "documentNumber": 80227,
+      "date": "2026-12-15T22:00:00.000Z",
+      "address": "Malvina, Taquara, Rio de Janeiro - RJ, 22720-011, Brasil",
+      "neighborhood": "TAQUARA",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.9199784,
+      "longitude": -43.3775425,
+      "reason": "Ação policial",
+      "policeAction": true,
+      "agentPresence": true,
       "victims": []
     },
     {
@@ -119,6 +199,56 @@
       "victims": [
         {
           "situation": "Dead",
+          "personType": "Civilian"
+        }
+      ]
+    },
+    {
+      "id": "7c49e0ef-6f1a-4f77-be2f-f4549a3f7c45",
+      "documentNumber": 80226,
+      "date": "2026-12-15T00:00:00.000Z",
+      "address": "Tomazinho, São João de Meriti - RJ, 25530-362, Brasil",
+      "neighborhood": "TOMAZINHO",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.8006309,
+      "longitude": -43.3922905,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
+    {
+      "id": "a0c7f152-a9d3-41df-b8e9-06c7f03dadca",
+      "documentNumber": 80231,
+      "date": "2026-12-15T00:00:00.000Z",
+      "address": "Complexo da Serrinha - Madureira, Rio de Janeiro - RJ, 21360-370, Brasil",
+      "neighborhood": "MADUREIRA",
+      "subNeighborhood": "",
+      "locality": "COMPLEXO DA SERRINHA",
+      "latitude": -22.865234368280305,
+      "longitude": -43.32736504288331,
+      "reason": "Tiros a esmo",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
+    {
+      "id": "5b8c93a9-3857-431c-ba05-99de3e3362b2",
+      "documentNumber": 80236,
+      "date": "2026-12-14T22:15:00.000Z",
+      "address": "Av. Dr. Arruda Negreiros - Carlos Sampaio, Nova Iguaçu - RJ, 26089-310, Brasil",
+      "neighborhood": "CARLOS SAMPAIO",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.70145449182777,
+      "longitude": -43.52026708937053,
+      "reason": "Briga",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": [
+        {
+          "situation": "Wounded",
           "personType": "Civilian"
         }
       ]
