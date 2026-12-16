@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T15:46:38.474Z",
+  "generatedAt": "2026-12-16T07:29:54.180Z",
   "source": {
     "name": "Instituto Fogo Cruzado",
     "url": "https://fogocruzado.org.br/",
@@ -10,8 +10,118 @@
     "state": "Rio de Janeiro",
     "retention": "Histórico acumulado desde a ativação"
   },
-  "count": 797,
+  "count": 803,
   "occurrences": [
+    {
+      "id": "85155dbd-baf1-43f7-828a-bc10116fbdd3",
+      "documentNumber": 80223,
+      "date": "2026-12-15T22:45:00.000Z",
+      "address": "Morro do Jordão - Taquara, Rio de Janeiro - RJ, 22730-521, Brasil",
+      "neighborhood": "TAQUARA",
+      "subNeighborhood": "",
+      "locality": "MORRO DO JORDAO",
+      "latitude": -22.921260424755136,
+      "longitude": -43.366389089889516,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
+    {
+      "id": "b1da59eb-2043-43c2-8f81-6b3335742fc8",
+      "documentNumber": 80221,
+      "date": "2026-12-15T20:38:00.000Z",
+      "address": "Comunidade Nova Aurora (Cabeça de Porco) - Taquara, Rio de Janeiro - RJ, 22725-520, Brasil",
+      "neighborhood": "TAQUARA",
+      "subNeighborhood": "",
+      "locality": "Comunidade NOVA AURORA (CABECA DE PORCO)",
+      "latitude": -22.916806420171337,
+      "longitude": -43.37656045225064,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
+    {
+      "id": "1ccb6546-7444-4525-853b-285237afd13b",
+      "documentNumber": 80220,
+      "date": "2026-12-15T15:00:00.000Z",
+      "address": "Morro dos 40 - Japeri - RJ, 26433-205, Brasil",
+      "neighborhood": "NI",
+      "subNeighborhood": "",
+      "locality": "MORRO DOS 40",
+      "latitude": -22.6498189,
+      "longitude": -43.6446476,
+      "reason": "Ação policial",
+      "policeAction": true,
+      "agentPresence": true,
+      "victims": [
+        {
+          "situation": "Wounded",
+          "personType": "Civilian"
+        }
+      ]
+    },
+    {
+      "id": "49c80a25-dc12-4e94-b261-ec4b04f00813",
+      "documentNumber": 80219,
+      "date": "2026-12-15T13:00:00.000Z",
+      "address": "Av. Ten-Cel. Muniz de Aragão - Freguesia (Jacarepaguá), Rio de Janeiro - RJ, 22765-003, Brasil",
+      "neighborhood": "FREGUESIA (JACAREPAGUA)",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.9505492,
+      "longitude": -43.3416921,
+      "reason": "Homicidio/Tentativa",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": [
+        {
+          "situation": "Dead",
+          "personType": "Civilian"
+        }
+      ]
+    },
+    {
+      "id": "53561926-656a-4c7b-9019-bcc8c431ddcd",
+      "documentNumber": 80216,
+      "date": "2026-12-15T12:46:00.000Z",
+      "address": "Rua Edgard Werneck - Cidade de Deus, Rio de Janeiro - RJ, 22772-520, Brasil",
+      "neighborhood": "CIDADE DE DEUS",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.947366503968333,
+      "longitude": -43.36059891238977,
+      "reason": "Ação policial",
+      "policeAction": true,
+      "agentPresence": true,
+      "victims": [
+        {
+          "situation": "Wounded",
+          "personType": "Civilian"
+        }
+      ]
+    },
+    {
+      "id": "6b8d75bf-4541-4b4c-a8d0-5c59cb09917a",
+      "documentNumber": 80218,
+      "date": "2026-12-15T00:00:00.000Z",
+      "address": "Av. Brasil - Vila Kennedy, Rio de Janeiro - RJ, 23095-700, Brasil",
+      "neighborhood": "VILA KENNEDY",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.855699268294003,
+      "longitude": -43.480940497314464,
+      "reason": "Homicidio/Tentativa",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": [
+        {
+          "situation": "Dead",
+          "personType": "Civilian"
+        }
+      ]
+    },
     {
       "id": "0bec1032-e7d6-42e2-8925-075e8df25276",
       "documentNumber": 80212,
@@ -200,7 +310,7 @@
       "id": "101e1c69-11ab-478c-975f-a52cd58e1951",
       "documentNumber": 80213,
       "date": "2026-12-13T02:30:00.000Z",
-      "address": "Coelho Neto, Rio de Janeiro - RJ, 21545-290, Brasil",
+      "address": "Rua Jacirendi - Coelho Neto, Rio de Janeiro - RJ, 21545-290, Brasil",
       "neighborhood": "COELHO NETO",
       "subNeighborhood": "",
       "locality": "",
