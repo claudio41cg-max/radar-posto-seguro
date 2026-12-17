@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T18:16:58.782Z",
+  "generatedAt": "2026-12-17T00:16:01.353Z",
   "source": {
     "name": "Instituto Fogo Cruzado",
     "url": "https://fogocruzado.org.br/",
@@ -10,9 +10,44 @@
     "coverage": "Municípios atendidos pelo Instituto Fogo Cruzado no estado",
     "days": 7
   },
-  "count": 62,
-  "lastUpdate": "2026-12-16T14:58:43-03:00",
+  "count": 57,
+  "lastUpdate": "2026-12-16T18:14:59-03:00",
   "occurrences": [
+    {
+      "id": "8935a9db-614b-46d7-9e8e-4404744bcda0",
+      "documentNumber": 80238,
+      "date": "2026-12-16T15:00:00.000Z",
+      "address": "Comunidade 5 Bocas (Complexo de Israel) -  Brás de Pina, Rio de Janeiro - RJ, 21070-030, Brasil",
+      "neighborhood": "BRAS DE PINA",
+      "subNeighborhood": "",
+      "locality": "Comunidade 5 BOCAS (COMPLEXO DE ISRAEL)",
+      "latitude": -22.8220738,
+      "longitude": -43.2854462,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
+    {
+      "id": "76fc3c39-cdad-436a-8ee7-b947b6484be5",
+      "documentNumber": 80237,
+      "date": "2026-12-16T14:20:00.000Z",
+      "address": "Mangueira, São Gonçalo - RJ, 24435-410, Brasil",
+      "neighborhood": "MANGUEIRA",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.82939598763028,
+      "longitude": -43.07028980578232,
+      "reason": "Briga",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": [
+        {
+          "situation": "Wounded",
+          "personType": "Civilian"
+        }
+      ]
+    },
     {
       "id": "b5d2f0ac-03e9-418a-9626-31d5c9686898",
       "documentNumber": 80233,
@@ -47,12 +82,12 @@
       "id": "dba9889b-e27b-4909-96b5-2fedbe5dcb26",
       "documentNumber": 80234,
       "date": "2026-12-16T11:00:00.000Z",
-      "address": "Barros Filho, Rio de Janeiro - RJ, 21515-001, Brasil",
+      "address": "Conjunto Fazenda Botafogo (Complexo da Pedreira) - Barros Filho, Rio de Janeiro - RJ, 21530-220, Brasil",
       "neighborhood": "BARROS FILHO",
       "subNeighborhood": "",
-      "locality": "",
-      "latitude": -22.835943222,
-      "longitude": -43.3620872498,
+      "locality": "CONJUNTO FAZENDA BOTAFOGO (COMPLEXO DA PEDREIRA)",
+      "latitude": -22.828649508986118,
+      "longitude": -43.35880948950254,
       "reason": "Tentativa/Roubo de cargas",
       "policeAction": true,
       "agentPresence": true,
@@ -79,6 +114,21 @@
       ]
     },
     {
+      "id": "e4a89861-e2e5-4028-b0f2-a836523ad2a8",
+      "documentNumber": 80240,
+      "date": "2026-12-16T10:00:00.000Z",
+      "address": "Comunidade Parque Dois Irmãos - Curicica, Rio de Janeiro - RJ, 22780-190, Brasil",
+      "neighborhood": "CURICICA",
+      "subNeighborhood": "",
+      "locality": "Comunidade PARQUE DOIS IRMAOS (CURICICA)",
+      "latitude": -22.95105015,
+      "longitude": -43.39378358,
+      "reason": "Ação policial",
+      "policeAction": true,
+      "agentPresence": true,
+      "victims": []
+    },
+    {
       "id": "85155dbd-baf1-43f7-828a-bc10116fbdd3",
       "documentNumber": 80223,
       "date": "2026-12-15T22:45:00.000Z",
@@ -97,12 +147,12 @@
       "id": "5ad3b7a1-7b32-477b-ad96-950e9855c98f",
       "documentNumber": 80227,
       "date": "2026-12-15T22:00:00.000Z",
-      "address": "Malvina, Taquara, Rio de Janeiro - RJ, 22720-011, Brasil",
+      "address": "Malvina - Taquara, Rio de Janeiro - RJ, 22720-011, Brasil",
       "neighborhood": "TAQUARA",
       "subNeighborhood": "",
       "locality": "",
-      "latitude": -22.9199784,
-      "longitude": -43.3775425,
+      "latitude": -22.9191113607331,
+      "longitude": -43.377926278109236,
       "reason": "Ação policial",
       "policeAction": true,
       "agentPresence": true,
@@ -222,10 +272,10 @@
       "id": "a0c7f152-a9d3-41df-b8e9-06c7f03dadca",
       "documentNumber": 80231,
       "date": "2026-12-15T00:00:00.000Z",
-      "address": "Complexo da Serrinha - Madureira, Rio de Janeiro - RJ, 21360-370, Brasil",
+      "address": "Morro  da Serrinha - Madureira, Rio de Janeiro - RJ, 21360-370, Brasil",
       "neighborhood": "MADUREIRA",
       "subNeighborhood": "",
-      "locality": "COMPLEXO DA SERRINHA",
+      "locality": "MORRO DA SERRINHA (COMPLEXO DA SERRINHA)",
       "latitude": -22.865234368280305,
       "longitude": -43.32736504288331,
       "reason": "Tiros a esmo",
@@ -252,6 +302,21 @@
           "personType": "Civilian"
         }
       ]
+    },
+    {
+      "id": "72bb0961-6c5f-4fd5-9ec6-22a77e1d6538",
+      "documentNumber": 80239,
+      "date": "2026-12-14T19:00:00.000Z",
+      "address": "Osvaldo Cruz, Rio de Janeiro - RJ, 21340-380, Brasil",
+      "neighborhood": "OSVALDO CRUZ",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.873091,
+      "longitude": -43.3528233,
+      "reason": "Briga",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
     },
     {
       "id": "0bec1032-e7d6-42e2-8925-075e8df25276",
@@ -922,174 +987,6 @@
       "policeAction": true,
       "agentPresence": true,
       "victims": []
-    },
-    {
-      "id": "c3258320-82da-4b69-82e2-92b3e9f45bda",
-      "documentNumber": 80151,
-      "date": "2026-12-09T23:00:00.000Z",
-      "address": "Comunidade da Galinha - Inhaúma, Rio de Janeiro - RJ, 20765-270, Brasil",
-      "neighborhood": "INHAUMA",
-      "subNeighborhood": "",
-      "locality": "Comunidade DA GALINHA",
-      "latitude": -22.86758804,
-      "longitude": -43.2891417,
-      "reason": "Não identificado",
-      "policeAction": false,
-      "agentPresence": false,
-      "victims": []
-    },
-    {
-      "id": "c8ec387d-7a3a-4ee0-8f5f-69e419a14a26",
-      "documentNumber": 80150,
-      "date": "2026-12-09T18:00:00.000Z",
-      "address": "R. São Francisco Xavier, São Francisco Xavier, Rio de Janeiro - RJ, 20550-010, Brasil",
-      "neighborhood": "SAO FRANCISCO XAVIER",
-      "subNeighborhood": "",
-      "locality": "",
-      "latitude": -22.9193459,
-      "longitude": -43.2236481,
-      "reason": "Ação policial",
-      "policeAction": true,
-      "agentPresence": true,
-      "victims": [
-        {
-          "situation": "Wounded",
-          "personType": "Civilian"
-        }
-      ]
-    },
-    {
-      "id": "3d988274-a439-4b27-9f61-4f283783d5ce",
-      "documentNumber": 80144,
-      "date": "2026-12-09T11:00:00.000Z",
-      "address": "Morro da Coruja - Vila Lage, São Gonçalo - RJ, 24415-050, Brasil",
-      "neighborhood": "VILA LAGE",
-      "subNeighborhood": "",
-      "locality": "MORRO DA CORUJA",
-      "latitude": -22.848554,
-      "longitude": -43.086258,
-      "reason": "Não identificado",
-      "policeAction": false,
-      "agentPresence": false,
-      "victims": []
-    },
-    {
-      "id": "ec1cfe23-8c15-4051-895a-ed2419b690d5",
-      "documentNumber": 80147,
-      "date": "2026-12-09T11:00:00.000Z",
-      "address": "Morro do Guarani - Jardim Metrópole, São João de Meriti - RJ, 25575-430, Brasil",
-      "neighborhood": "JARDIM METROPOLE",
-      "subNeighborhood": "",
-      "locality": "MORRO DO GUARANI",
-      "latitude": -22.769921,
-      "longitude": -43.338981,
-      "reason": "Operação policial",
-      "policeAction": true,
-      "agentPresence": true,
-      "victims": [
-        {
-          "situation": "Dead",
-          "personType": "Civilian"
-        },
-        {
-          "situation": "Wounded",
-          "personType": "Civilian"
-        },
-        {
-          "situation": "Wounded",
-          "personType": "Agent"
-        }
-      ]
-    },
-    {
-      "id": "e34ec3b0-07f1-4923-98d8-15d6c904ba02",
-      "documentNumber": 80143,
-      "date": "2026-12-09T06:30:00.000Z",
-      "address": "Morro da Boa Esperança -  Jacaré, Niterói - RJ, 24350-200, Brasil",
-      "neighborhood": "JACARE",
-      "subNeighborhood": "",
-      "locality": "MORRO DA BOA ESPERANCA",
-      "latitude": -22.93853161181832,
-      "longitude": -43.05604353216762,
-      "reason": "Ação policial",
-      "policeAction": true,
-      "agentPresence": true,
-      "victims": []
-    },
-    {
-      "id": "2f51db20-d7f9-447b-8d84-32a942d03a8a",
-      "documentNumber": 80139,
-      "date": "2026-12-09T05:50:00.000Z",
-      "address": "Cidade de Deus, Rio de Janeiro - RJ, Brasil",
-      "neighborhood": "CIDADE DE DEUS",
-      "subNeighborhood": "",
-      "locality": "CIDADE DE DEUS",
-      "latitude": -22.9465337,
-      "longitude": -43.3697151,
-      "reason": "Operação policial",
-      "policeAction": true,
-      "agentPresence": true,
-      "victims": []
-    },
-    {
-      "id": "854a488c-2aa6-47c0-a36e-a4c5bde2f6aa",
-      "documentNumber": 80140,
-      "date": "2026-12-09T05:00:00.000Z",
-      "address": "Bela Vista, Rio Bonito - RJ, 28800-000, Brasil",
-      "neighborhood": "BELA VISTA",
-      "subNeighborhood": "",
-      "locality": "",
-      "latitude": -22.705308961067022,
-      "longitude": -42.61118244414894,
-      "reason": "Homicidio/Tentativa",
-      "policeAction": false,
-      "agentPresence": true,
-      "victims": [
-        {
-          "situation": "Dead",
-          "personType": "Agent"
-        }
-      ]
-    },
-    {
-      "id": "cbd5c0ec-9cf7-404b-80ab-6adc7efe52d6",
-      "documentNumber": 80141,
-      "date": "2026-12-09T03:30:00.000Z",
-      "address": "Avenida Jaime Poggi - Barra Olímpica, Rio de Janeiro - RJ, Brasil",
-      "neighborhood": "BARRA OLIMPICA",
-      "subNeighborhood": "",
-      "locality": "",
-      "latitude": -22.9681738,
-      "longitude": -43.3924984,
-      "reason": "Homicidio/Tentativa",
-      "policeAction": false,
-      "agentPresence": true,
-      "victims": [
-        {
-          "situation": "Dead",
-          "personType": "Agent"
-        }
-      ]
-    },
-    {
-      "id": "c9496f40-b24c-4c0a-97a3-ad86d681aeae",
-      "documentNumber": 80167,
-      "date": "2026-12-09T00:00:00.000Z",
-      "address": "R. Nelson Ramiro, Comunidade Cova do Boi, Parque São Bento - Duque de Caxias - RJ, 25045-035, Brasil",
-      "neighborhood": "SAO BENTO",
-      "subNeighborhood": "",
-      "locality": "Comunidade COVA DO BOI",
-      "latitude": -22.7305236,
-      "longitude": -43.3075161,
-      "reason": "Disputa",
-      "policeAction": false,
-      "agentPresence": false,
-      "victims": [
-        {
-          "situation": "Wounded",
-          "personType": "Civilian"
-        }
-      ]
     }
   ]
 }

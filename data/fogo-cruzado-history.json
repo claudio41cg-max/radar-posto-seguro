@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T18:16:58.785Z",
+  "generatedAt": "2026-12-17T00:16:01.355Z",
   "source": {
     "name": "Instituto Fogo Cruzado",
     "url": "https://fogocruzado.org.br/",
@@ -10,8 +10,43 @@
     "state": "Rio de Janeiro",
     "retention": "Histórico acumulado desde a ativação"
   },
-  "count": 811,
+  "count": 815,
   "occurrences": [
+    {
+      "id": "8935a9db-614b-46d7-9e8e-4404744bcda0",
+      "documentNumber": 80238,
+      "date": "2026-12-16T15:00:00.000Z",
+      "address": "Comunidade 5 Bocas (Complexo de Israel) -  Brás de Pina, Rio de Janeiro - RJ, 21070-030, Brasil",
+      "neighborhood": "BRAS DE PINA",
+      "subNeighborhood": "",
+      "locality": "Comunidade 5 BOCAS (COMPLEXO DE ISRAEL)",
+      "latitude": -22.8220738,
+      "longitude": -43.2854462,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
+    {
+      "id": "76fc3c39-cdad-436a-8ee7-b947b6484be5",
+      "documentNumber": 80237,
+      "date": "2026-12-16T14:20:00.000Z",
+      "address": "Mangueira, São Gonçalo - RJ, 24435-410, Brasil",
+      "neighborhood": "MANGUEIRA",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.82939598763028,
+      "longitude": -43.07028980578232,
+      "reason": "Briga",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": [
+        {
+          "situation": "Wounded",
+          "personType": "Civilian"
+        }
+      ]
+    },
     {
       "id": "b5d2f0ac-03e9-418a-9626-31d5c9686898",
       "documentNumber": 80233,
@@ -46,12 +81,12 @@
       "id": "dba9889b-e27b-4909-96b5-2fedbe5dcb26",
       "documentNumber": 80234,
       "date": "2026-12-16T11:00:00.000Z",
-      "address": "Barros Filho, Rio de Janeiro - RJ, 21515-001, Brasil",
+      "address": "Conjunto Fazenda Botafogo (Complexo da Pedreira) - Barros Filho, Rio de Janeiro - RJ, 21530-220, Brasil",
       "neighborhood": "BARROS FILHO",
       "subNeighborhood": "",
-      "locality": "",
-      "latitude": -22.835943222,
-      "longitude": -43.3620872498,
+      "locality": "CONJUNTO FAZENDA BOTAFOGO (COMPLEXO DA PEDREIRA)",
+      "latitude": -22.828649508986118,
+      "longitude": -43.35880948950254,
       "reason": "Tentativa/Roubo de cargas",
       "policeAction": true,
       "agentPresence": true,
@@ -78,6 +113,21 @@
       ]
     },
     {
+      "id": "e4a89861-e2e5-4028-b0f2-a836523ad2a8",
+      "documentNumber": 80240,
+      "date": "2026-12-16T10:00:00.000Z",
+      "address": "Comunidade Parque Dois Irmãos - Curicica, Rio de Janeiro - RJ, 22780-190, Brasil",
+      "neighborhood": "CURICICA",
+      "subNeighborhood": "",
+      "locality": "Comunidade PARQUE DOIS IRMAOS (CURICICA)",
+      "latitude": -22.95105015,
+      "longitude": -43.39378358,
+      "reason": "Ação policial",
+      "policeAction": true,
+      "agentPresence": true,
+      "victims": []
+    },
+    {
       "id": "85155dbd-baf1-43f7-828a-bc10116fbdd3",
       "documentNumber": 80223,
       "date": "2026-12-15T22:45:00.000Z",
@@ -96,12 +146,12 @@
       "id": "5ad3b7a1-7b32-477b-ad96-950e9855c98f",
       "documentNumber": 80227,
       "date": "2026-12-15T22:00:00.000Z",
-      "address": "Malvina, Taquara, Rio de Janeiro - RJ, 22720-011, Brasil",
+      "address": "Malvina - Taquara, Rio de Janeiro - RJ, 22720-011, Brasil",
       "neighborhood": "TAQUARA",
       "subNeighborhood": "",
       "locality": "",
-      "latitude": -22.9199784,
-      "longitude": -43.3775425,
+      "latitude": -22.9191113607331,
+      "longitude": -43.377926278109236,
       "reason": "Ação policial",
       "policeAction": true,
       "agentPresence": true,
@@ -221,10 +271,10 @@
       "id": "a0c7f152-a9d3-41df-b8e9-06c7f03dadca",
       "documentNumber": 80231,
       "date": "2026-12-15T00:00:00.000Z",
-      "address": "Complexo da Serrinha - Madureira, Rio de Janeiro - RJ, 21360-370, Brasil",
+      "address": "Morro  da Serrinha - Madureira, Rio de Janeiro - RJ, 21360-370, Brasil",
       "neighborhood": "MADUREIRA",
       "subNeighborhood": "",
-      "locality": "COMPLEXO DA SERRINHA",
+      "locality": "MORRO DA SERRINHA (COMPLEXO DA SERRINHA)",
       "latitude": -22.865234368280305,
       "longitude": -43.32736504288331,
       "reason": "Tiros a esmo",
@@ -251,6 +301,21 @@
           "personType": "Civilian"
         }
       ]
+    },
+    {
+      "id": "72bb0961-6c5f-4fd5-9ec6-22a77e1d6538",
+      "documentNumber": 80239,
+      "date": "2026-12-14T19:00:00.000Z",
+      "address": "Osvaldo Cruz, Rio de Janeiro - RJ, 21340-380, Brasil",
+      "neighborhood": "OSVALDO CRUZ",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.873091,
+      "longitude": -43.3528233,
+      "reason": "Briga",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
     },
     {
       "id": "0bec1032-e7d6-42e2-8925-075e8df25276",
