@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T06:01:12.984Z",
+  "generatedAt": "2026-12-17T12:49:36.557Z",
   "source": {
     "name": "Instituto Fogo Cruzado",
     "url": "https://fogocruzado.org.br/",
@@ -10,9 +10,29 @@
     "coverage": "Municípios atendidos pelo Instituto Fogo Cruzado no estado",
     "days": 7
   },
-  "count": 58,
-  "lastUpdate": "2026-12-16T22:37:13-03:00",
+  "count": 59,
+  "lastUpdate": "2026-12-17T09:09:20-03:00",
   "occurrences": [
+    {
+      "id": "fbac1bf6-7bda-4ae3-8023-fbfdc3516af6",
+      "documentNumber": 80242,
+      "date": "2026-12-16T22:00:00.000Z",
+      "address": "AV Brasil, Guadalupe, Rio de Janeiro - RJ, 21660-000, Brasil",
+      "neighborhood": "GUADALUPE",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.8429818,
+      "longitude": -43.3740549,
+      "reason": "Tentativa/Roubo",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": [
+        {
+          "situation": "Dead",
+          "personType": "Civilian"
+        }
+      ]
+    },
     {
       "id": "5cbf12d5-e9ba-409f-baa4-d14047951235",
       "documentNumber": 80241,
@@ -47,12 +67,12 @@
       "id": "76fc3c39-cdad-436a-8ee7-b947b6484be5",
       "documentNumber": 80237,
       "date": "2026-12-16T14:20:00.000Z",
-      "address": "Mangueira, São Gonçalo - RJ, 24435-410, Brasil",
+      "address": "Tv. Joaquim de Almeida, Mangueira, São Gonçalo - RJ, 24435-473, Brasil",
       "neighborhood": "MANGUEIRA",
       "subNeighborhood": "",
       "locality": "",
-      "latitude": -22.82939598763028,
-      "longitude": -43.07028980578232,
+      "latitude": -22.8275295,
+      "longitude": -43.0711126,
       "reason": "Briga",
       "policeAction": false,
       "agentPresence": false,
