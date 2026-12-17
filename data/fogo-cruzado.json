@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T00:16:01.353Z",
+  "generatedAt": "2026-12-17T06:01:12.984Z",
   "source": {
     "name": "Instituto Fogo Cruzado",
     "url": "https://fogocruzado.org.br/",
@@ -10,9 +10,24 @@
     "coverage": "Municípios atendidos pelo Instituto Fogo Cruzado no estado",
     "days": 7
   },
-  "count": 57,
-  "lastUpdate": "2026-12-16T18:14:59-03:00",
+  "count": 58,
+  "lastUpdate": "2026-12-16T22:37:13-03:00",
   "occurrences": [
+    {
+      "id": "5cbf12d5-e9ba-409f-baa4-d14047951235",
+      "documentNumber": 80241,
+      "date": "2026-12-16T20:50:00.000Z",
+      "address": "Avenida Antares - Santa Cruz, Rio de Janeiro - RJ, Brasil",
+      "neighborhood": "SANTA CRUZ",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.9217617,
+      "longitude": -43.6637108,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
     {
       "id": "8935a9db-614b-46d7-9e8e-4404744bcda0",
       "documentNumber": 80238,
