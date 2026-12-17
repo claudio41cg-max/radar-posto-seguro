@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T12:49:36.557Z",
+  "generatedAt": "2026-12-17T18:05:48.609Z",
   "source": {
     "name": "Instituto Fogo Cruzado",
     "url": "https://fogocruzado.org.br/",
@@ -10,9 +10,39 @@
     "coverage": "Municípios atendidos pelo Instituto Fogo Cruzado no estado",
     "days": 7
   },
-  "count": 59,
-  "lastUpdate": "2026-12-17T09:09:20-03:00",
+  "count": 61,
+  "lastUpdate": "2026-12-17T14:29:46-03:00",
   "occurrences": [
+    {
+      "id": "43f035dc-f512-47b5-8f34-ecedb1f6783b",
+      "documentNumber": 80246,
+      "date": "2026-12-17T14:05:00.000Z",
+      "address": "Cidade de Deus, Rio de Janeiro - RJ, 22770-360, Brasil",
+      "neighborhood": "CIDADE DE DEUS",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.9416375,
+      "longitude": -43.3604622,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
+    {
+      "id": "aa838548-ffa7-45ff-ad2b-9f0d9213ecd6",
+      "documentNumber": 80245,
+      "date": "2026-12-17T13:55:00.000Z",
+      "address": "Morro do Sereno (Complexo da Penha) - Penha Circular, Rio de Janeiro - RJ, 21210-380, Brasil",
+      "neighborhood": "PENHA CIRCULAR",
+      "subNeighborhood": "",
+      "locality": "MORRO DO SERENO (COMPLEXO DA PENHA)",
+      "latitude": -22.8421666,
+      "longitude": -43.2937717,
+      "reason": "Ação policial",
+      "policeAction": true,
+      "agentPresence": true,
+      "victims": []
+    },
     {
       "id": "fbac1bf6-7bda-4ae3-8023-fbfdc3516af6",
       "documentNumber": 80242,
@@ -58,10 +88,19 @@
       "locality": "Comunidade 5 BOCAS (COMPLEXO DE ISRAEL)",
       "latitude": -22.8220738,
       "longitude": -43.2854462,
-      "reason": "Não identificado",
-      "policeAction": false,
-      "agentPresence": false,
-      "victims": []
+      "reason": "Ação policial",
+      "policeAction": true,
+      "agentPresence": true,
+      "victims": [
+        {
+          "situation": "Wounded",
+          "personType": "Civilian"
+        },
+        {
+          "situation": "Dead",
+          "personType": "Civilian"
+        }
+      ]
     },
     {
       "id": "76fc3c39-cdad-436a-8ee7-b947b6484be5",
