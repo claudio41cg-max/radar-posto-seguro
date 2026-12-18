@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T13:45:54.141Z",
+  "generatedAt": "2026-12-18T18:26:08.396Z",
   "source": {
     "name": "Instituto Fogo Cruzado",
     "url": "https://fogocruzado.org.br/",
@@ -10,8 +10,28 @@
     "state": "Rio de Janeiro",
     "retention": "Histórico acumulado desde a ativação"
   },
-  "count": 828,
+  "count": 832,
   "occurrences": [
+    {
+      "id": "48f4ea44-ac90-46ea-9599-d893e4817ca0",
+      "documentNumber": 80261,
+      "date": "2026-12-18T14:00:00.000Z",
+      "address": "Rua Mario Santoro, Loteamento Walmar - São José de Imbassai, Maricá - RJ, 24942-395, Brasil",
+      "neighborhood": "SAO JOSE DO IMBASSAI",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.93688440226244,
+      "longitude": -42.89984160103447,
+      "reason": "Homicidio/Tentativa",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": [
+        {
+          "situation": "Dead",
+          "personType": "Civilian"
+        }
+      ]
+    },
     {
       "id": "3a7a495f-4c49-45d8-8550-99932f3e7518",
       "documentNumber": 80253,
@@ -37,6 +57,21 @@
       "locality": "",
       "latitude": -22.823675836330032,
       "longitude": -43.29761266508178,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
+    {
+      "id": "c5c6fc03-4ca9-4cb0-8aa4-e00653aa8560",
+      "documentNumber": 80257,
+      "date": "2026-12-18T00:45:00.000Z",
+      "address": "Pilares, Rio de Janeiro - RJ, 20760-600, Brasil",
+      "neighborhood": "PILARES",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.8811789,
+      "longitude": -43.2904278,
       "reason": "Não identificado",
       "policeAction": false,
       "agentPresence": false,
@@ -73,15 +108,45 @@
       "victims": []
     },
     {
+      "id": "3390a2e1-d4a3-47c1-aa32-363ab176b999",
+      "documentNumber": 80258,
+      "date": "2026-12-18T00:00:00.000Z",
+      "address": "Morro do Engenho da Rainha - Engenho da Rainha, Rio de Janeiro - RJ, 20761-050, Brasil",
+      "neighborhood": "ENGENHO DA RAINHA",
+      "subNeighborhood": "",
+      "locality": "MORRO DO ENGENHO DA RAINHA",
+      "latitude": -22.874164697993592,
+      "longitude": -43.29188783201598,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
+    {
+      "id": "cded0dfe-4115-48c8-b2e2-845bd9dc9e35",
+      "documentNumber": 80259,
+      "date": "2026-12-18T00:00:00.000Z",
+      "address": "Parada de Lucas (Complexo de Israel), Vigário Geral, Rio de Janeiro - RJ, 21241-368, Brasil",
+      "neighborhood": "VIGARIO GERAL",
+      "subNeighborhood": "",
+      "locality": "Comunidade PARADA DE LUCAS (COMPLEXO DE ISRAEL)",
+      "latitude": -22.8100624,
+      "longitude": -43.3018198,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
+    {
       "id": "75f8b403-3476-4357-b083-a26eb85c3089",
       "documentNumber": 80251,
       "date": "2026-12-17T22:15:00.000Z",
-      "address": "Vilar dos Teles, São João de Meriti - RJ, Brasil",
+      "address": "Vilar dos Teles, São João de Meriti - RJ, 25561-161, Brasil",
       "neighborhood": "VILAR DOS TELES",
       "subNeighborhood": "",
       "locality": "",
-      "latitude": -22.772296,
-      "longitude": -43.3632538,
+      "latitude": -22.77556049512132,
+      "longitude": -43.36211654337769,
       "reason": "Não identificado",
       "policeAction": false,
       "agentPresence": false,
@@ -112,7 +177,7 @@
       "locality": "Comunidade DO TERREIRAO",
       "latitude": -23.023972108970035,
       "longitude": -43.47774894970703,
-      "reason": "Não identificado",
+      "reason": "Ação policial",
       "policeAction": true,
       "agentPresence": true,
       "victims": []
@@ -387,7 +452,7 @@
       "longitude": -43.5935783,
       "reason": "Homicidio/Tentativa",
       "policeAction": false,
-      "agentPresence": false,
+      "agentPresence": true,
       "victims": []
     },
     {
