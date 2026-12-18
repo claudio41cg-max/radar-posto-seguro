@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T21:58:18.216Z",
+  "generatedAt": "2026-12-18T01:22:15.723Z",
   "source": {
     "name": "Instituto Fogo Cruzado",
     "url": "https://fogocruzado.org.br/",
@@ -10,20 +10,20 @@
     "coverage": "Municípios atendidos pelo Instituto Fogo Cruzado no estado",
     "days": 7
   },
-  "count": 64,
+  "count": 56,
   "lastUpdate": "2026-12-17T17:56:22-03:00",
   "occurrences": [
     {
       "id": "1f0f62b8-4d32-482a-b82f-cad88c98f26c",
       "documentNumber": 80249,
       "date": "2026-12-17T17:35:00.000Z",
-      "address": "Comunidade do Terreirão - Recreio dos Bandeirantes, Rio de Janeiro - RJ, 22795-150, Brasil",
+      "address": "R. do Arquiteto, Comunidade do Terreirão - Recreio dos Bandeirantes, Rio de Janeiro - RJ, 22795-565, Brasil",
       "neighborhood": "RECREIO DOS BANDEIRANTES",
       "subNeighborhood": "",
       "locality": "Comunidade DO TERREIRAO",
-      "latitude": -23.02478446,
-      "longitude": -43.47595282,
-      "reason": "Não identificado",
+      "latitude": -23.023972108970035,
+      "longitude": -43.47774894970703,
+      "reason": "Ação policial",
       "policeAction": false,
       "agentPresence": false,
       "victims": []
@@ -987,136 +987,6 @@
       "latitude": -22.8640591,
       "longitude": -43.0081294,
       "reason": "Operação policial",
-      "policeAction": true,
-      "agentPresence": true,
-      "victims": []
-    },
-    {
-      "id": "725cddd0-c1e2-4a36-95f9-62e22bd25a6b",
-      "documentNumber": 80174,
-      "date": "2026-12-10T23:30:00.000Z",
-      "address": "Praça Mato Grosso, Vila  Santa Cecília - Irajá, Rio de Janeiro - RJ, Brasil",
-      "neighborhood": "IRAJA",
-      "subNeighborhood": "",
-      "locality": "VILA SANTA CECILIA",
-      "latitude": -22.8426317,
-      "longitude": -43.325712,
-      "reason": "Tentativa/Roubo",
-      "policeAction": false,
-      "agentPresence": false,
-      "victims": [
-        {
-          "situation": "Dead",
-          "personType": "Civilian"
-        }
-      ]
-    },
-    {
-      "id": "0266cb5b-1972-4cca-9fe0-3fc15e0c8e9a",
-      "documentNumber": 80161,
-      "date": "2026-12-10T21:30:00.000Z",
-      "address": "Vila Kennedy, Vila Kennedy - Rio de Janeiro - RJ, 21852-060, Brasil",
-      "neighborhood": "VILA KENNEDY",
-      "subNeighborhood": "",
-      "locality": "VILA KENNEDY",
-      "latitude": -22.854950117767093,
-      "longitude": -43.48961240091436,
-      "reason": "Não identificado",
-      "policeAction": false,
-      "agentPresence": false,
-      "victims": []
-    },
-    {
-      "id": "29f5ea08-a694-4dad-b3af-fa955cf94168",
-      "documentNumber": 80159,
-      "date": "2026-12-10T18:10:00.000Z",
-      "address": "5 Bocas (Complexo de Israel) - Brás de Pina, Rio de Janeiro - RJ, 21863-710, Brasil",
-      "neighborhood": "BRAS DE PINA",
-      "subNeighborhood": "",
-      "locality": "Comunidade 5 BOCAS (COMPLEXO DE ISRAEL)",
-      "latitude": -22.82247302,
-      "longitude": -43.28508894,
-      "reason": "Ação policial",
-      "policeAction": true,
-      "agentPresence": true,
-      "victims": []
-    },
-    {
-      "id": "a46fea0e-57e2-4e4e-a665-e303c6d9ff72",
-      "documentNumber": 80158,
-      "date": "2026-12-10T16:30:00.000Z",
-      "address": "Sabugo, Distrito Sede, Paracambi - RJ, 26600-000, Brasil",
-      "neighborhood": "DISTRITO SEDE",
-      "subNeighborhood": "SABUGO",
-      "locality": "",
-      "latitude": -22.61521769332307,
-      "longitude": -43.72102773000224,
-      "reason": "Ação policial",
-      "policeAction": true,
-      "agentPresence": true,
-      "victims": []
-    },
-    {
-      "id": "0ff05ce8-8e2c-41b9-a0b7-3fdc20229911",
-      "documentNumber": 80157,
-      "date": "2026-12-10T16:02:00.000Z",
-      "address": "Av. Marisa Letícia Lula da Silva, Colônia Juliano Moreira - Jacarepaguá, Rio de Janeiro - RJ, 22713-523, Brasil",
-      "neighborhood": "JACAREPAGUA",
-      "subNeighborhood": "",
-      "locality": "COLONIA JULIANO MOREIRA",
-      "latitude": -22.93444018293264,
-      "longitude": -43.390489412001365,
-      "reason": "Não identificado",
-      "policeAction": false,
-      "agentPresence": false,
-      "victims": []
-    },
-    {
-      "id": "316554e8-097a-4f4b-84e3-99fcb28dc638",
-      "documentNumber": 80156,
-      "date": "2026-12-10T15:58:00.000Z",
-      "address": "Rua Leopoldo Bulhões - Manguinhos, Rio de Janeiro - RJ, 20911-300, Brasil",
-      "neighborhood": "MANGUINHOS",
-      "subNeighborhood": "",
-      "locality": "",
-      "latitude": -22.88489349045073,
-      "longitude": -43.248599938292436,
-      "reason": "Ação policial",
-      "policeAction": true,
-      "agentPresence": true,
-      "victims": []
-    },
-    {
-      "id": "90bbabb4-e51b-429c-9d51-81bc4ac88382",
-      "documentNumber": 80203,
-      "date": "2026-12-10T15:00:00.000Z",
-      "address": "Comunidade 5 Bocas (Complexo de Israel) - Brás de Pina, Rio de Janeiro - RJ, 21863-710, Brasil",
-      "neighborhood": "BRAS DE PINA",
-      "subNeighborhood": "",
-      "locality": "Comunidade 5 BOCAS (COMPLEXO DE ISRAEL)",
-      "latitude": -22.82247302,
-      "longitude": -43.28508894,
-      "reason": "Disputa",
-      "policeAction": false,
-      "agentPresence": false,
-      "victims": [
-        {
-          "situation": "Dead",
-          "personType": "Civilian"
-        }
-      ]
-    },
-    {
-      "id": "ab7207f0-db9a-4597-ae3c-dd88ec7b4b44",
-      "documentNumber": 80195,
-      "date": "2026-12-10T10:00:00.000Z",
-      "address": "AV. Brasil - Manguinhos, Rio de Janeiro - RJ, 21046-500, Brasil",
-      "neighborhood": "MANGUINHOS",
-      "subNeighborhood": "",
-      "locality": "",
-      "latitude": -22.8745936,
-      "longitude": -43.2437325,
-      "reason": "Tentativa/Roubo de cargas",
       "policeAction": true,
       "agentPresence": true,
       "victims": []

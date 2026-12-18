@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T21:58:18.218Z",
+  "generatedAt": "2026-12-18T01:22:15.726Z",
   "source": {
     "name": "Instituto Fogo Cruzado",
     "url": "https://fogocruzado.org.br/",
@@ -16,13 +16,13 @@
       "id": "1f0f62b8-4d32-482a-b82f-cad88c98f26c",
       "documentNumber": 80249,
       "date": "2026-12-17T17:35:00.000Z",
-      "address": "Comunidade do Terreirão - Recreio dos Bandeirantes, Rio de Janeiro - RJ, 22795-150, Brasil",
+      "address": "R. do Arquiteto, Comunidade do Terreirão - Recreio dos Bandeirantes, Rio de Janeiro - RJ, 22795-565, Brasil",
       "neighborhood": "RECREIO DOS BANDEIRANTES",
       "subNeighborhood": "",
       "locality": "Comunidade DO TERREIRAO",
-      "latitude": -23.02478446,
-      "longitude": -43.47595282,
-      "reason": "Não identificado",
+      "latitude": -23.023972108970035,
+      "longitude": -43.47774894970703,
+      "reason": "Ação policial",
       "policeAction": false,
       "agentPresence": false,
       "victims": []
