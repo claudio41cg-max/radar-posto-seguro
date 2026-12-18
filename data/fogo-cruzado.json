@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T01:22:15.723Z",
+  "generatedAt": "2026-12-18T07:05:36.466Z",
   "source": {
     "name": "Instituto Fogo Cruzado",
     "url": "https://fogocruzado.org.br/",
@@ -10,9 +10,39 @@
     "coverage": "Municípios atendidos pelo Instituto Fogo Cruzado no estado",
     "days": 7
   },
-  "count": 56,
-  "lastUpdate": "2026-12-17T17:56:22-03:00",
+  "count": 58,
+  "lastUpdate": "2026-12-17T23:23:58-03:00",
   "occurrences": [
+    {
+      "id": "75f8b403-3476-4357-b083-a26eb85c3089",
+      "documentNumber": 80251,
+      "date": "2026-12-17T22:15:00.000Z",
+      "address": "Vilar dos Teles, São João de Meriti - RJ, Brasil",
+      "neighborhood": "VILAR DOS TELES",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.772296,
+      "longitude": -43.3632538,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
+    {
+      "id": "725b5f26-dafb-4634-9c71-92c054afefe0",
+      "documentNumber": 80250,
+      "date": "2026-12-17T19:45:00.000Z",
+      "address": "Rua do Monjolo - Pitangueiras, Rio de Janeiro - RJ, Brasil",
+      "neighborhood": "PITANGUEIRAS",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.816863,
+      "longitude": -43.1799851,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
     {
       "id": "1f0f62b8-4d32-482a-b82f-cad88c98f26c",
       "documentNumber": 80249,
@@ -23,9 +53,9 @@
       "locality": "Comunidade DO TERREIRAO",
       "latitude": -23.023972108970035,
       "longitude": -43.47774894970703,
-      "reason": "Ação policial",
-      "policeAction": false,
-      "agentPresence": false,
+      "reason": "Não identificado",
+      "policeAction": true,
+      "agentPresence": true,
       "victims": []
     },
     {
