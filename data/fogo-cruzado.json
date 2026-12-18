@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T07:05:36.466Z",
+  "generatedAt": "2026-12-18T13:45:54.139Z",
   "source": {
     "name": "Instituto Fogo Cruzado",
     "url": "https://fogocruzado.org.br/",
@@ -10,9 +10,69 @@
     "coverage": "Municípios atendidos pelo Instituto Fogo Cruzado no estado",
     "days": 7
   },
-  "count": 58,
-  "lastUpdate": "2026-12-17T23:23:58-03:00",
+  "count": 62,
+  "lastUpdate": "2026-12-18T10:42:55-03:00",
   "occurrences": [
+    {
+      "id": "3a7a495f-4c49-45d8-8550-99932f3e7518",
+      "documentNumber": 80253,
+      "date": "2026-12-18T09:00:00.000Z",
+      "address": "Buraco do Boi - Parque Flora, Nova Iguaçu - RJ, 26040-200, Brasil",
+      "neighborhood": "PARQUE FLORA",
+      "subNeighborhood": "",
+      "locality": "BURACO DO BOI",
+      "latitude": -22.707769,
+      "longitude": -43.451663,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
+    {
+      "id": "2c399c08-c3dc-48af-991c-15c7b71484fc",
+      "documentNumber": 80256,
+      "date": "2026-12-18T00:59:00.000Z",
+      "address": "Cordovil, Rio de Janeiro - RJ, 21215-310, Brasil",
+      "neighborhood": "CORDOVIL",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.823675836330032,
+      "longitude": -43.29761266508178,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
+    {
+      "id": "32d8d337-1146-4231-8024-a469ccc1bdcb",
+      "documentNumber": 80254,
+      "date": "2026-12-18T00:00:00.000Z",
+      "address": "Morro do São Simão, São Simao, Predeira, Queimados - RJ, 26380-350, Brasil",
+      "neighborhood": "PEDREIRA",
+      "subNeighborhood": "SAO SIMAO",
+      "locality": "MORRO DO SAO SIMAO",
+      "latitude": -22.710130413801135,
+      "longitude": -43.550097547984,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
+    {
+      "id": "01c6ef6e-8e92-4e8c-8f66-84517cace7f6",
+      "documentNumber": 80255,
+      "date": "2026-12-18T00:00:00.000Z",
+      "address": " Comunidade do Lixão - Centro, Duque de Caxias - RJ, 25011-370, Brasil",
+      "neighborhood": "CENTRO",
+      "subNeighborhood": "",
+      "locality": "Comunidade DO LIXAO",
+      "latitude": -22.797893,
+      "longitude": -43.308876,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
     {
       "id": "75f8b403-3476-4357-b083-a26eb85c3089",
       "documentNumber": 80251,
