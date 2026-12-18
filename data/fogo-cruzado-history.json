@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T18:26:08.396Z",
+  "generatedAt": "2026-12-18T22:21:35.387Z",
   "source": {
     "name": "Instituto Fogo Cruzado",
     "url": "https://fogocruzado.org.br/",
@@ -10,7 +10,7 @@
     "state": "Rio de Janeiro",
     "retention": "Histórico acumulado desde a ativação"
   },
-  "count": 832,
+  "count": 833,
   "occurrences": [
     {
       "id": "48f4ea44-ac90-46ea-9599-d893e4817ca0",
@@ -181,6 +181,26 @@
       "policeAction": true,
       "agentPresence": true,
       "victims": []
+    },
+    {
+      "id": "cbe79c5d-da4b-4ac9-8d2e-9d74b9ae0a1c",
+      "documentNumber": 80262,
+      "date": "2026-12-17T15:00:00.000Z",
+      "address": "Citrolândia, Magé - RJ, 25902-730, Brasil",
+      "neighborhood": "CITROLANDIA",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.5886544,
+      "longitude": -43.0162811,
+      "reason": "Homicidio/Tentativa",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": [
+        {
+          "situation": "Dead",
+          "personType": "Civilian"
+        }
+      ]
     },
     {
       "id": "43f035dc-f512-47b5-8f34-ecedb1f6783b",
