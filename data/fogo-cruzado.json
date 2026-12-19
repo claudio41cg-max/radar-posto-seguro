@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T06:52:38.318Z",
+  "generatedAt": "2026-12-19T13:04:38.796Z",
   "source": {
     "name": "Instituto Fogo Cruzado",
     "url": "https://fogocruzado.org.br/",
@@ -10,9 +10,33 @@
     "coverage": "Municípios atendidos pelo Instituto Fogo Cruzado no estado",
     "days": 7
   },
-  "count": 60,
-  "lastUpdate": "2026-12-18T20:36:24-03:00",
+  "count": 61,
+  "lastUpdate": "2026-12-19T09:08:56-03:00",
   "occurrences": [
+    {
+      "id": "91e51734-7c57-441f-93cc-3269906f6262",
+      "documentNumber": 80266,
+      "date": "2026-12-18T22:15:00.000Z",
+      "address": "R. Srg. Paulo Moreira, Comunidade Sgt. Paulo Moreira - Freguesia (Jacarepaguá), Rio de Janeiro - RJ, 22743-110, Brasil",
+      "neighborhood": "FREGUESIA (JACAREPAGUA)",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.933748201512905,
+      "longitude": -43.346938218743134,
+      "reason": "Ação policial",
+      "policeAction": true,
+      "agentPresence": true,
+      "victims": [
+        {
+          "situation": "Dead",
+          "personType": "Civilian"
+        },
+        {
+          "situation": "Wounded",
+          "personType": "Civilian"
+        }
+      ]
+    },
     {
       "id": "90cd0b46-b93a-4cdb-9871-ed2ca0a0bc81",
       "documentNumber": 80263,
