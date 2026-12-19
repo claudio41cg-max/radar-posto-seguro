@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T22:21:35.387Z",
+  "generatedAt": "2026-12-19T01:25:45.739Z",
   "source": {
     "name": "Instituto Fogo Cruzado",
     "url": "https://fogocruzado.org.br/",
@@ -10,8 +10,23 @@
     "state": "Rio de Janeiro",
     "retention": "Histórico acumulado desde a ativação"
   },
-  "count": 833,
+  "count": 834,
   "occurrences": [
+    {
+      "id": "90cd0b46-b93a-4cdb-9871-ed2ca0a0bc81",
+      "documentNumber": 80263,
+      "date": "2026-12-18T16:20:00.000Z",
+      "address": "Fernão  Cardim- Engenho de Dentro, Rio de Janeiro - RJ, 20771-020, Brasil",
+      "neighborhood": "ENGENHO DE DENTRO",
+      "subNeighborhood": "",
+      "locality": "Comunidade FERNAO CARDIM",
+      "latitude": -22.88555202,
+      "longitude": -43.28747901,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
     {
       "id": "48f4ea44-ac90-46ea-9599-d893e4817ca0",
       "documentNumber": 80261,
