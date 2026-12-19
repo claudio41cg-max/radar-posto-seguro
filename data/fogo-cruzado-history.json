@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T17:32:39.422Z",
+  "generatedAt": "2026-12-19T20:28:21.580Z",
   "source": {
     "name": "Instituto Fogo Cruzado",
     "url": "https://fogocruzado.org.br/",
@@ -10,8 +10,28 @@
     "state": "Rio de Janeiro",
     "retention": "Histórico acumulado desde a ativação"
   },
-  "count": 839,
+  "count": 842,
   "occurrences": [
+    {
+      "id": "e56ecc35-d71f-4802-a0fd-39b85d769af2",
+      "documentNumber": 80271,
+      "date": "2026-12-19T10:00:00.000Z",
+      "address": "Av. Dep. Octávio Cabral, 1500, Ecologia - Jardim America, Itaguaí - RJ, 23810-305, Brasil",
+      "neighborhood": "JARDIM AMERICA",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.866552895814632,
+      "longitude": -43.7620163292323,
+      "reason": "Homicidio/Tentativa",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": [
+        {
+          "situation": "Dead",
+          "personType": "Civilian"
+        }
+      ]
+    },
     {
       "id": "c6d5902a-83bb-4f31-9a8a-47b0d69f6f70",
       "documentNumber": 80267,
@@ -63,6 +83,21 @@
           "personType": "Civilian"
         }
       ]
+    },
+    {
+      "id": "09746b6d-9fcb-4f0a-bb36-d7ac015ce46d",
+      "documentNumber": 80272,
+      "date": "2026-12-19T00:30:00.000Z",
+      "address": "São Bento, Duque de Caxias - RJ, 25045-067, Brasil",
+      "neighborhood": "SAO BENTO",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.72865675807352,
+      "longitude": -43.304122353309225,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
     },
     {
       "id": "c177db73-4373-4b0f-9dbf-287727cbcf33",
@@ -129,6 +164,21 @@
       "latitude": -22.88555202,
       "longitude": -43.28747901,
       "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
+    {
+      "id": "06db6abf-d903-4270-8e8c-3228c53107c4",
+      "documentNumber": 80273,
+      "date": "2026-12-18T15:00:00.000Z",
+      "address": "Rua Inácio Serra - Tomazinho, São João de Meriti - RJ, Brasil",
+      "neighborhood": "TOMAZINHO",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.8061873,
+      "longitude": -43.3948579,
+      "reason": "Homicidio/Tentativa",
       "policeAction": false,
       "agentPresence": false,
       "victims": []
