@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T14:39:16.362Z",
+  "generatedAt": "2026-12-20T18:53:48.924Z",
   "source": {
     "name": "Instituto Fogo Cruzado",
     "url": "https://fogocruzado.org.br/",
@@ -10,38 +10,71 @@
     "coverage": "Municípios atendidos pelo Instituto Fogo Cruzado no estado",
     "days": 7
   },
-  "count": 61,
-  "lastUpdate": "2026-12-20T09:30:42-03:00",
+  "count": 62,
+  "lastUpdate": "2026-12-20T15:01:07-03:00",
   "occurrences": [
+    {
+      "id": "0e4aeaeb-582d-4544-b27b-6c40930dbd52",
+      "documentNumber": 80277,
+      "date": "2026-12-20T12:30:00.000Z",
+      "address": "Comunidade da Guarda (Parque União) - Del Castilho, Rio de Janeiro - RJ, 20760-070, Brasil",
+      "neighborhood": "DEL CASTILHO",
+      "subNeighborhood": "",
+      "locality": "Comunidade DO GUARDA (OU PARQUE UNIAO DE DEL CASTILHO)",
+      "latitude": -22.8807534,
+      "longitude": -43.2786469,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
     {
       "id": "158128d9-0b59-4b45-8145-8eadc36b8313",
       "documentNumber": 80275,
-      "date": "2026-12-20T06:00:00.000Z",
-      "address": "Corte 8 (Complexo da Mangueirinha) -  Centenario, Duque de Caxias - RJ, 25030-050, Brasil",
+      "date": "2026-12-20T07:00:00.000Z",
+      "address": "Avenida Governador Leonel de Moura Brizola, Corte 8 (Complexo da Mangueirinha) - Centenário, Duque de Caxias - RJ, Brasil",
       "neighborhood": "CENTENARIO",
       "subNeighborhood": "",
       "locality": "CORTE 8 (COMPLEXO DA MANGUEIRINHA)",
-      "latitude": -22.77095968425896,
-      "longitude": -43.30980255,
+      "latitude": -22.7715553,
+      "longitude": -43.3067364,
       "reason": "Ação policial",
       "policeAction": true,
       "agentPresence": true,
-      "victims": []
+      "victims": [
+        {
+          "situation": "Wounded",
+          "personType": "Agent"
+        },
+        {
+          "situation": "Dead",
+          "personType": "Civilian"
+        }
+      ]
     },
     {
       "id": "99439722-7013-45fc-b67a-387759ac582e",
       "documentNumber": 80274,
       "date": "2026-12-20T05:20:00.000Z",
-      "address": "Cidade Alta (Complexo de Israel) - Cordovil, Rio de Janeiro - RJ, 21010-640, Brasil",
+      "address": "Comunidade Dourados - Cordovil, Rio de Janeiro - RJ, 21250-150, Brasil",
       "neighborhood": "CORDOVIL",
       "subNeighborhood": "",
-      "locality": "CIDADE ALTA (COMPLEXO DE ISRAEL)",
-      "latitude": -22.82007088,
-      "longitude": -43.29432515,
-      "reason": "Não identificado",
+      "locality": "Comunidade DOURADOS",
+      "latitude": -22.82650326,
+      "longitude": -43.29951507,
+      "reason": "Disputa",
       "policeAction": false,
       "agentPresence": false,
-      "victims": []
+      "victims": [
+        {
+          "situation": "Dead",
+          "personType": "Civilian"
+        },
+        {
+          "situation": "Wounded",
+          "personType": "Civilian"
+        }
+      ]
     },
     {
       "id": "e56ecc35-d71f-4802-a0fd-39b85d769af2",
@@ -188,7 +221,7 @@
       "id": "90cd0b46-b93a-4cdb-9871-ed2ca0a0bc81",
       "documentNumber": 80263,
       "date": "2026-12-18T16:20:00.000Z",
-      "address": "Fernão  Cardim- Engenho de Dentro, Rio de Janeiro - RJ, 20771-020, Brasil",
+      "address": "Fernão  Cardim - Engenho de Dentro, Rio de Janeiro - RJ, 20771-020, Brasil",
       "neighborhood": "ENGENHO DE DENTRO",
       "subNeighborhood": "",
       "locality": "Comunidade FERNAO CARDIM",
