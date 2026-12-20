@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T08:18:24.220Z",
+  "generatedAt": "2026-12-20T14:39:16.405Z",
   "source": {
     "name": "Instituto Fogo Cruzado",
     "url": "https://fogocruzado.org.br/",
@@ -10,8 +10,38 @@
     "state": "Rio de Janeiro",
     "retention": "Histórico acumulado desde a ativação"
   },
-  "count": 842,
+  "count": 844,
   "occurrences": [
+    {
+      "id": "158128d9-0b59-4b45-8145-8eadc36b8313",
+      "documentNumber": 80275,
+      "date": "2026-12-20T06:00:00.000Z",
+      "address": "Corte 8 (Complexo da Mangueirinha) -  Centenario, Duque de Caxias - RJ, 25030-050, Brasil",
+      "neighborhood": "CENTENARIO",
+      "subNeighborhood": "",
+      "locality": "CORTE 8 (COMPLEXO DA MANGUEIRINHA)",
+      "latitude": -22.77095968425896,
+      "longitude": -43.30980255,
+      "reason": "Ação policial",
+      "policeAction": true,
+      "agentPresence": true,
+      "victims": []
+    },
+    {
+      "id": "99439722-7013-45fc-b67a-387759ac582e",
+      "documentNumber": 80274,
+      "date": "2026-12-20T05:20:00.000Z",
+      "address": "Cidade Alta (Complexo de Israel) - Cordovil, Rio de Janeiro - RJ, 21010-640, Brasil",
+      "neighborhood": "CORDOVIL",
+      "subNeighborhood": "",
+      "locality": "CIDADE ALTA (COMPLEXO DE ISRAEL)",
+      "latitude": -22.82007088,
+      "longitude": -43.29432515,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
     {
       "id": "e56ecc35-d71f-4802-a0fd-39b85d769af2",
       "documentNumber": 80271,
