@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T18:53:48.924Z",
+  "generatedAt": "2026-12-20T22:14:50.819Z",
   "source": {
     "name": "Instituto Fogo Cruzado",
     "url": "https://fogocruzado.org.br/",
@@ -10,9 +10,24 @@
     "coverage": "Municípios atendidos pelo Instituto Fogo Cruzado no estado",
     "days": 7
   },
-  "count": 62,
-  "lastUpdate": "2026-12-20T15:01:07-03:00",
+  "count": 63,
+  "lastUpdate": "2026-12-20T16:03:55-03:00",
   "occurrences": [
+    {
+      "id": "bf7324eb-1009-4183-ad4b-62d32c776617",
+      "documentNumber": 80279,
+      "date": "2026-12-20T15:50:00.000Z",
+      "address": "Cidade de Deus, Rio de Janeiro - RJ, Brasil",
+      "neighborhood": "CIDADE DE DEUS",
+      "subNeighborhood": "",
+      "locality": "CIDADE DE DEUS",
+      "latitude": -22.9465337,
+      "longitude": -43.3697151,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
     {
       "id": "0e4aeaeb-582d-4544-b27b-6c40930dbd52",
       "documentNumber": 80277,
