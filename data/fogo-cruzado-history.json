@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T16:58:28.756Z",
+  "generatedAt": "2026-12-21T23:30:10.826Z",
   "source": {
     "name": "Instituto Fogo Cruzado",
     "url": "https://fogocruzado.org.br/",
@@ -10,8 +10,38 @@
     "state": "Rio de Janeiro",
     "retention": "Histórico acumulado desde a ativação"
   },
-  "count": 852,
+  "count": 855,
   "occurrences": [
+    {
+      "id": "5e3d9a63-8dfe-413b-84c6-d463014cafde",
+      "documentNumber": 80292,
+      "date": "2026-12-21T19:10:00.000Z",
+      "address": "Comunidade Dourados e Tinta - Cordovil, Rio de Janeiro - RJ, 21250-150, Brasil",
+      "neighborhood": "CORDOVIL",
+      "subNeighborhood": "",
+      "locality": "Comunidade DOURADOS",
+      "latitude": -22.82650326,
+      "longitude": -43.29951507,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
+    {
+      "id": "296439da-d6cc-4caf-910d-b07556a107c0",
+      "documentNumber": 80290,
+      "date": "2026-12-21T17:30:00.000Z",
+      "address": "Cidade de Deus, Rio de Janeiro - RJ, Brasil",
+      "neighborhood": "CIDADE DE DEUS",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.9465337,
+      "longitude": -43.3697151,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
     {
       "id": "80b3cf0b-d3c5-49ac-848f-e8b341690005",
       "documentNumber": 80287,
@@ -499,6 +529,26 @@
       "policeAction": false,
       "agentPresence": false,
       "victims": []
+    },
+    {
+      "id": "af327032-b550-4273-8559-59a4df9d1dc9",
+      "documentNumber": 80291,
+      "date": "2026-12-17T22:00:00.000Z",
+      "address": "Suruí (Centro), Magé - RJ, 25922-380, Brasil",
+      "neighborhood": "SURUI (CENTRO)",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.66750853356542,
+      "longitude": -43.13491096900329,
+      "reason": "Homicidio/Tentativa",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": [
+        {
+          "situation": "Dead",
+          "personType": "Civilian"
+        }
+      ]
     },
     {
       "id": "725b5f26-dafb-4634-9c71-92c054afefe0",
