@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T07:22:08.632Z",
+  "generatedAt": "2026-12-21T16:58:28.756Z",
   "source": {
     "name": "Instituto Fogo Cruzado",
     "url": "https://fogocruzado.org.br/",
@@ -10,8 +10,92 @@
     "state": "Rio de Janeiro",
     "retention": "Histórico acumulado desde a ativação"
   },
-  "count": 847,
+  "count": 852,
   "occurrences": [
+    {
+      "id": "80b3cf0b-d3c5-49ac-848f-e8b341690005",
+      "documentNumber": 80287,
+      "date": "2026-12-21T10:00:00.000Z",
+      "address": "Praça Seca, Rio de Janeiro - RJ, 21321-801, Brasil",
+      "neighborhood": "PRACA SECA",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.900063719826846,
+      "longitude": -43.3538983674591,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
+    {
+      "id": "c0db438d-5408-4ccd-a128-83b125ebd53a",
+      "documentNumber": 80288,
+      "date": "2026-12-21T10:00:00.000Z",
+      "address": "Estrada do Cafundá - Tanque, Rio de Janeiro - RJ, Brasil",
+      "neighborhood": "TANQUE",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.9142357,
+      "longitude": -43.3729282,
+      "reason": "Homicidio/Tentativa",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": [
+        {
+          "situation": "Wounded",
+          "personType": "Civilian"
+        },
+        {
+          "situation": "Wounded",
+          "personType": "Civilian"
+        }
+      ]
+    },
+    {
+      "id": "72022f45-10eb-4989-9e06-a53c64f24efa",
+      "documentNumber": 80286,
+      "date": "2026-12-21T09:00:00.000Z",
+      "address": "Favelinha da Renascer (Ou Chacara do Tanque) - Tanque, Rio de Janeiro - RJ, 22733-240, Brasil",
+      "neighborhood": "TANQUE",
+      "subNeighborhood": "",
+      "locality": "FAVELINHA DA RENASCER (OU CHACARA DO TANQUE)",
+      "latitude": -22.915556,
+      "longitude": -43.3625,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
+    {
+      "id": "8c30bb40-1d2e-4495-aa43-cc4cd25036f3",
+      "documentNumber": 80283,
+      "date": "2026-12-20T22:00:00.000Z",
+      "address": "Morro do Chaves - Barros Filho, Rio de Janeiro - RJ, 21515-000, Brasil",
+      "neighborhood": "BARROS FILHO",
+      "subNeighborhood": "",
+      "locality": "MORRO DO CHAVES (COMPLEXO DA PEDREIRA)",
+      "latitude": -22.8336836,
+      "longitude": -43.3629504,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
+    {
+      "id": "b6cd02bf-10c9-4797-abba-5d2ae1b97d72",
+      "documentNumber": 80284,
+      "date": "2026-12-20T22:00:00.000Z",
+      "address": "Morro do Juramento - Vicente de Carvalho, Rio de Janeiro - RJ, Brasil",
+      "neighborhood": "VICENTE DE CARVALHO",
+      "subNeighborhood": "",
+      "locality": "MORRO DO JURAMENTO (COMPLEXO DO JURAMENTO)",
+      "latitude": -22.8627778,
+      "longitude": -43.3152778,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
     {
       "id": "a25bbd8a-5dd2-403f-ab41-c0c25700fc2b",
       "documentNumber": 80282,
