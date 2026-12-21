@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T22:14:50.822Z",
+  "generatedAt": "2026-12-21T01:19:25.158Z",
   "source": {
     "name": "Instituto Fogo Cruzado",
     "url": "https://fogocruzado.org.br/",
@@ -10,18 +10,33 @@
     "state": "Rio de Janeiro",
     "retention": "Histórico acumulado desde a ativação"
   },
-  "count": 846,
+  "count": 847,
   "occurrences": [
+    {
+      "id": "a25bbd8a-5dd2-403f-ab41-c0c25700fc2b",
+      "documentNumber": 80282,
+      "date": "2026-12-20T21:00:00.000Z",
+      "address": "Estr. da Boiúna, Boiúna - Taquara, Rio de Janeiro - RJ, 22723-018, Brasil",
+      "neighborhood": "TAQUARA",
+      "subNeighborhood": "",
+      "locality": "BOIUNA",
+      "latitude": -22.909553628325206,
+      "longitude": -43.40716176403198,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
     {
       "id": "bf7324eb-1009-4183-ad4b-62d32c776617",
       "documentNumber": 80279,
       "date": "2026-12-20T15:50:00.000Z",
-      "address": "Cidade de Deus, Rio de Janeiro - RJ, Brasil",
+      "address": "Cidade de Deus, Cidade de Deus, Rio de Janeiro - RJ, 22773-200, Brasil",
       "neighborhood": "CIDADE DE DEUS",
       "subNeighborhood": "",
       "locality": "CIDADE DE DEUS",
-      "latitude": -22.9465337,
-      "longitude": -43.3697151,
+      "latitude": -22.95012991880426,
+      "longitude": -43.365573769281006,
       "reason": "Não identificado",
       "policeAction": false,
       "agentPresence": false,
@@ -85,7 +100,7 @@
           "personType": "Civilian"
         },
         {
-          "situation": "Wounded",
+          "situation": "Dead",
           "personType": "Civilian"
         }
       ]
@@ -952,7 +967,7 @@
       "id": "9752448a-cc19-4313-9971-0c7506d33868",
       "documentNumber": 80207,
       "date": "2026-12-14T08:30:00.000Z",
-      "address": "Comunidade do Anaia Pequena, Anaia Pequena, São Gonçalo - RJ, 24752-445, Brasil",
+      "address": "Comunidade do Anaia Pequeno, Anaia Pequeno, São Gonçalo - RJ, 24752-445, Brasil",
       "neighborhood": "ANAIA PEQUENO",
       "subNeighborhood": "",
       "locality": "Comunidade DO ANAIA PEQUENO",
