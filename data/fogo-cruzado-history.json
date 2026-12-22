@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T23:30:10.826Z",
+  "generatedAt": "2026-12-22T04:05:52.409Z",
   "source": {
     "name": "Instituto Fogo Cruzado",
     "url": "https://fogocruzado.org.br/",
@@ -10,8 +10,38 @@
     "state": "Rio de Janeiro",
     "retention": "Histórico acumulado desde a ativação"
   },
-  "count": 855,
+  "count": 861,
   "occurrences": [
+    {
+      "id": "760bbac4-418f-4fff-9fe1-c6cdeae4f93f",
+      "documentNumber": 80298,
+      "date": "2026-12-21T22:45:00.000Z",
+      "address": "Comunidade do Guandu - Santa Terezinha - Guandu, Japeri - RJ, 26420-130, Brasil",
+      "neighborhood": "GUANDU",
+      "subNeighborhood": "SANTA TEREZINHA",
+      "locality": "Comunidade DO GUANDU",
+      "latitude": -22.685739679174677,
+      "longitude": -43.63457797580493,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
+    {
+      "id": "f4300ba4-4121-4322-88d3-10a97591fc79",
+      "documentNumber": 80297,
+      "date": "2026-12-21T19:40:00.000Z",
+      "address": "Comunidade Massapê - Santa Cruz da Serra, Duque de Caxias - RJ, Brasil",
+      "neighborhood": "SANTA CRUZ DA SERRA",
+      "subNeighborhood": "",
+      "locality": "Comunidade MASSAPE",
+      "latitude": -22.64437658848786,
+      "longitude": -43.27378513465577,
+      "reason": "Disputa",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
     {
       "id": "5e3d9a63-8dfe-413b-84c6-d463014cafde",
       "documentNumber": 80292,
@@ -26,6 +56,26 @@
       "policeAction": false,
       "agentPresence": false,
       "victims": []
+    },
+    {
+      "id": "d727721e-8316-4645-8a7d-6c0b3c6b75c1",
+      "documentNumber": 80294,
+      "date": "2026-12-21T18:00:00.000Z",
+      "address": "Comunidade do Cação - Brisa Mar, Itaguaí - RJ, 23826-234, Brasil",
+      "neighborhood": "BRISA MAR",
+      "subNeighborhood": "",
+      "locality": "COMUNIDADE DO CACAO",
+      "latitude": -22.873023281354115,
+      "longitude": -43.80480077811376,
+      "reason": "Ação policial",
+      "policeAction": true,
+      "agentPresence": true,
+      "victims": [
+        {
+          "situation": "Wounded",
+          "personType": "Civilian"
+        }
+      ]
     },
     {
       "id": "296439da-d6cc-4caf-910d-b07556a107c0",
@@ -97,6 +147,30 @@
       "victims": []
     },
     {
+      "id": "18c78b31-2189-47b6-9a67-f64552333f80",
+      "documentNumber": 80293,
+      "date": "2026-12-21T02:30:00.000Z",
+      "address": "Estr. de Madureira - Jardim Nova Era, Nova Iguaçu - RJ, 26265-090, Brasil",
+      "neighborhood": "NOVA ERA",
+      "subNeighborhood": "JARDIM NOVA ERA",
+      "locality": "",
+      "latitude": -22.768008921160522,
+      "longitude": -43.505573908003996,
+      "reason": "Tentativa/Roubo",
+      "policeAction": false,
+      "agentPresence": true,
+      "victims": [
+        {
+          "situation": "Dead",
+          "personType": "Civilian"
+        },
+        {
+          "situation": "Wounded",
+          "personType": "Civilian"
+        }
+      ]
+    },
+    {
       "id": "8c30bb40-1d2e-4495-aa43-cc4cd25036f3",
       "documentNumber": 80283,
       "date": "2026-12-20T22:00:00.000Z",
@@ -155,6 +229,26 @@
       "policeAction": false,
       "agentPresence": false,
       "victims": []
+    },
+    {
+      "id": "9b7e40d1-5cf5-4f74-8ec4-ad67719501f7",
+      "documentNumber": 80296,
+      "date": "2026-12-20T15:00:00.000Z",
+      "address": "Austin, Nova Iguaçu - RJ, Brasil",
+      "neighborhood": "AUSTIN",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.7212223,
+      "longitude": -43.5244344,
+      "reason": "Briga",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": [
+        {
+          "situation": "Dead",
+          "personType": "Civilian"
+        }
+      ]
     },
     {
       "id": "0e4aeaeb-582d-4544-b27b-6c40930dbd52",
@@ -216,6 +310,30 @@
         {
           "situation": "Dead",
           "personType": "Civilian"
+        }
+      ]
+    },
+    {
+      "id": "b002a299-431d-412e-bc04-ea2ccf58c5af",
+      "documentNumber": 80295,
+      "date": "2026-12-19T20:00:00.000Z",
+      "address": "Tinguazinho, Nova Iguaçu - RJ, 26087-050, Brasil",
+      "neighborhood": "TINGUAZINHO",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.724388284204455,
+      "longitude": -43.5140874209015,
+      "reason": "Homicidio/Tentativa",
+      "policeAction": false,
+      "agentPresence": true,
+      "victims": [
+        {
+          "situation": "Dead",
+          "personType": "Civilian"
+        },
+        {
+          "situation": "Dead",
+          "personType": "Agent"
         }
       ]
     },
