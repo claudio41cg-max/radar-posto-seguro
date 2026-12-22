@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T11:24:24.840Z",
+  "generatedAt": "2026-12-22T18:11:31.592Z",
   "source": {
     "name": "Instituto Fogo Cruzado",
     "url": "https://fogocruzado.org.br/",
@@ -10,9 +10,39 @@
     "coverage": "Municípios atendidos pelo Instituto Fogo Cruzado no estado",
     "days": 7
   },
-  "count": 64,
-  "lastUpdate": "2026-12-22T08:20:27-03:00",
+  "count": 67,
+  "lastUpdate": "2026-12-22T12:54:38-03:00",
   "occurrences": [
+    {
+      "id": "19b21ea5-1ce9-443b-8b96-cd26b793218f",
+      "documentNumber": 80306,
+      "date": "2026-12-22T12:00:00.000Z",
+      "address": "Estrada de Botafogo - Costa Barros, Rio de Janeiro - RJ, Brasil",
+      "neighborhood": "COSTA BARROS",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.8213538,
+      "longitude": -43.366417,
+      "reason": "Ação policial",
+      "policeAction": true,
+      "agentPresence": true,
+      "victims": []
+    },
+    {
+      "id": "f1ecfc45-cf43-4299-a2dd-9b4603d1b0b4",
+      "documentNumber": 80303,
+      "date": "2026-12-22T06:00:00.000Z",
+      "address": "Babilonia, Leme, Rio de Janeiro - RJ, 22010-060, Brasil",
+      "neighborhood": "LEME",
+      "subNeighborhood": "",
+      "locality": "BABILONIA",
+      "latitude": -22.960443,
+      "longitude": -43.170702,
+      "reason": "Disputa",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
     {
       "id": "0fe061ea-8f71-4fbf-a6eb-29be1d75921c",
       "documentNumber": 80300,
@@ -47,6 +77,26 @@
       "policeAction": false,
       "agentPresence": false,
       "victims": []
+    },
+    {
+      "id": "17f2164a-0217-4221-a441-69bbd9f859dc",
+      "documentNumber": 80304,
+      "date": "2026-12-22T03:00:00.000Z",
+      "address": "Comunidade Parque Dois Irmãos - Curicica, Rio de Janeiro - RJ, 22780-190, Brasil",
+      "neighborhood": "CURICICA",
+      "subNeighborhood": "",
+      "locality": "Comunidade PARQUE DOIS IRMAOS (CURICICA)",
+      "latitude": -22.95105015,
+      "longitude": -43.39378358,
+      "reason": "Ação policial",
+      "policeAction": true,
+      "agentPresence": true,
+      "victims": [
+        {
+          "situation": "Dead",
+          "personType": "Civilian"
+        }
+      ]
     },
     {
       "id": "760bbac4-418f-4fff-9fe1-c6cdeae4f93f",
