@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T18:11:31.595Z",
+  "generatedAt": "2026-12-22T23:14:39.948Z",
   "source": {
     "name": "Instituto Fogo Cruzado",
     "url": "https://fogocruzado.org.br/",
@@ -40,7 +40,12 @@
       "reason": "Disputa",
       "policeAction": false,
       "agentPresence": false,
-      "victims": []
+      "victims": [
+        {
+          "situation": "Dead",
+          "personType": "Civilian"
+        }
+      ]
     },
     {
       "id": "0fe061ea-8f71-4fbf-a6eb-29be1d75921c",
