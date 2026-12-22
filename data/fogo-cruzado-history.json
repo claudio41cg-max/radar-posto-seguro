@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T04:05:52.409Z",
+  "generatedAt": "2026-12-22T11:24:24.842Z",
   "source": {
     "name": "Instituto Fogo Cruzado",
     "url": "https://fogocruzado.org.br/",
@@ -10,8 +10,43 @@
     "state": "Rio de Janeiro",
     "retention": "Histórico acumulado desde a ativação"
   },
-  "count": 861,
+  "count": 863,
   "occurrences": [
+    {
+      "id": "0fe061ea-8f71-4fbf-a6eb-29be1d75921c",
+      "documentNumber": 80300,
+      "date": "2026-12-22T05:26:00.000Z",
+      "address": "Morro da Primavera  - Cavalcanti, Rio de Janeiro - RJ, 21370-280, Brasil",
+      "neighborhood": "CAVALCANTI",
+      "subNeighborhood": "",
+      "locality": "MORRO DA PRIMAVERA",
+      "latitude": -22.86902669,
+      "longitude": -43.31696145,
+      "reason": "Ação policial",
+      "policeAction": true,
+      "agentPresence": true,
+      "victims": [
+        {
+          "situation": "Wounded",
+          "personType": "Civilian"
+        }
+      ]
+    },
+    {
+      "id": "eb8b566d-69a9-4220-a313-a26537d97fba",
+      "documentNumber": 80301,
+      "date": "2026-12-22T05:00:00.000Z",
+      "address": "Chapéu Mangueira- Leme, Rio de Janeiro - RJ, Brasil",
+      "neighborhood": "LEME",
+      "subNeighborhood": "",
+      "locality": "CHAPEU-MANGUEIRA",
+      "latitude": -22.9606502,
+      "longitude": -43.16945,
+      "reason": "Disputa",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
     {
       "id": "760bbac4-418f-4fff-9fe1-c6cdeae4f93f",
       "documentNumber": 80298,
