@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T23:14:39.948Z",
+  "generatedAt": "2026-12-23T03:22:12.805Z",
   "source": {
     "name": "Instituto Fogo Cruzado",
     "url": "https://fogocruzado.org.br/",
@@ -10,8 +10,53 @@
     "state": "Rio de Janeiro",
     "retention": "Histórico acumulado desde a ativação"
   },
-  "count": 866,
+  "count": 869,
   "occurrences": [
+    {
+      "id": "e5d87e1f-490f-43aa-a337-a23d40b5a26e",
+      "documentNumber": 80309,
+      "date": "2026-12-22T21:35:00.000Z",
+      "address": "Comunidade 5 Bocas (Complexo de Israel) - Brás de Pina, Rio de Janeiro - RJ, 21863-710, Brasil",
+      "neighborhood": "BRAS DE PINA",
+      "subNeighborhood": "",
+      "locality": "Comunidade 5 BOCAS (COMPLEXO DE ISRAEL)",
+      "latitude": -22.82247302,
+      "longitude": -43.28508894,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
+    {
+      "id": "12088d9a-49eb-437a-946c-de0a117f6e5e",
+      "documentNumber": 80311,
+      "date": "2026-12-22T20:20:00.000Z",
+      "address": "Gramacho, Duque de Caxias - RJ, Brasil",
+      "neighborhood": "GRAMACHO",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.7523096,
+      "longitude": -43.2739077,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
+    {
+      "id": "66b14719-f1a6-4c91-809c-527fc3f40f72",
+      "documentNumber": 80310,
+      "date": "2026-12-22T16:00:00.000Z",
+      "address": "Cabral, Nilópolis - RJ, Brasil",
+      "neighborhood": "CABRAL",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.8218951,
+      "longitude": -43.4181607,
+      "reason": "Ação policial",
+      "policeAction": true,
+      "agentPresence": true,
+      "victims": []
+    },
     {
       "id": "19b21ea5-1ce9-443b-8b96-cd26b793218f",
       "documentNumber": 80306,
