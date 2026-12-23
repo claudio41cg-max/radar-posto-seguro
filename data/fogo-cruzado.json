@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T17:30:30.978Z",
+  "generatedAt": "2026-12-23T22:06:30.301Z",
   "source": {
     "name": "Instituto Fogo Cruzado",
     "url": "https://fogocruzado.org.br/",
@@ -10,8 +10,8 @@
     "coverage": "Municípios atendidos pelo Instituto Fogo Cruzado no estado",
     "days": 7
   },
-  "count": 63,
-  "lastUpdate": "2026-12-23T13:51:14-03:00",
+  "count": 64,
+  "lastUpdate": "2026-12-23T15:10:21-03:00",
   "occurrences": [
     {
       "id": "b9bc19a5-d27f-4384-8563-042b9e730063",
@@ -42,6 +42,26 @@
       "policeAction": true,
       "agentPresence": true,
       "victims": []
+    },
+    {
+      "id": "65009c63-c20c-438b-8a53-f0f042d7e21d",
+      "documentNumber": 80321,
+      "date": "2026-12-23T02:00:00.000Z",
+      "address": "Rua Begônia, Jardim Redentor - Redentor, Belford Roxo - RJ, 26115-140, Brasil",
+      "neighborhood": "REDENTOR",
+      "subNeighborhood": "JARDIM REDENTOR",
+      "locality": "",
+      "latitude": -22.75999187274115,
+      "longitude": -43.36437285916901,
+      "reason": "Briga",
+      "policeAction": false,
+      "agentPresence": true,
+      "victims": [
+        {
+          "situation": "Dead",
+          "personType": "Civilian"
+        }
+      ]
     },
     {
       "id": "e5d87e1f-490f-43aa-a337-a23d40b5a26e",
@@ -116,12 +136,7 @@
       "reason": "Disputa",
       "policeAction": false,
       "agentPresence": false,
-      "victims": [
-        {
-          "situation": "Dead",
-          "personType": "Civilian"
-        }
-      ]
+      "victims": []
     },
     {
       "id": "0fe061ea-8f71-4fbf-a6eb-29be1d75921c",
@@ -147,16 +162,21 @@
       "id": "eb8b566d-69a9-4220-a313-a26537d97fba",
       "documentNumber": 80301,
       "date": "2026-12-22T05:00:00.000Z",
-      "address": "Chapéu Mangueira- Leme, Rio de Janeiro - RJ, Brasil",
+      "address": "Chapeu-Mangueira - Leme, Rio de Janeiro - RJ, 22010-020, Brasil",
       "neighborhood": "LEME",
       "subNeighborhood": "",
       "locality": "CHAPEU-MANGUEIRA",
-      "latitude": -22.9606502,
-      "longitude": -43.16945,
+      "latitude": -22.960483494633095,
+      "longitude": -43.16815060750853,
       "reason": "Disputa",
       "policeAction": false,
       "agentPresence": false,
-      "victims": []
+      "victims": [
+        {
+          "situation": "Dead",
+          "personType": "Civilian"
+        }
+      ]
     },
     {
       "id": "17f2164a-0217-4221-a441-69bbd9f859dc",
@@ -327,11 +347,11 @@
       "agentPresence": true,
       "victims": [
         {
-          "situation": "Dead",
+          "situation": "Wounded",
           "personType": "Civilian"
         },
         {
-          "situation": "Wounded",
+          "situation": "Dead",
           "personType": "Civilian"
         }
       ]
