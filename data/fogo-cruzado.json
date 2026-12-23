@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T10:30:03.907Z",
+  "generatedAt": "2026-12-23T17:30:30.978Z",
   "source": {
     "name": "Instituto Fogo Cruzado",
     "url": "https://fogocruzado.org.br/",
@@ -10,9 +10,39 @@
     "coverage": "Municípios atendidos pelo Instituto Fogo Cruzado no estado",
     "days": 7
   },
-  "count": 60,
-  "lastUpdate": "2026-12-22T23:48:39-03:00",
+  "count": 63,
+  "lastUpdate": "2026-12-23T13:51:14-03:00",
   "occurrences": [
+    {
+      "id": "b9bc19a5-d27f-4384-8563-042b9e730063",
+      "documentNumber": 80314,
+      "date": "2026-12-23T07:20:00.000Z",
+      "address": "Babilonia, Leme, Rio de Janeiro - RJ, 22010-060, Brasil",
+      "neighborhood": "LEME",
+      "subNeighborhood": "",
+      "locality": "BABILONIA",
+      "latitude": -22.960443,
+      "longitude": -43.170702,
+      "reason": "Ação policial",
+      "policeAction": true,
+      "agentPresence": true,
+      "victims": []
+    },
+    {
+      "id": "61c09f76-5bb8-4d7f-bbd4-f2c6ca89f2a3",
+      "documentNumber": 80313,
+      "date": "2026-12-23T07:00:00.000Z",
+      "address": "Chapéu Mangueira -Leme, Rio de Janeiro - RJ, Brasil",
+      "neighborhood": "LEME",
+      "subNeighborhood": "",
+      "locality": "CHAPEU-MANGUEIRA",
+      "latitude": -22.9606502,
+      "longitude": -43.16945,
+      "reason": "Ação policial",
+      "policeAction": true,
+      "agentPresence": true,
+      "victims": []
+    },
     {
       "id": "e5d87e1f-490f-43aa-a337-a23d40b5a26e",
       "documentNumber": 80309,
@@ -197,12 +227,12 @@
       "id": "d727721e-8316-4645-8a7d-6c0b3c6b75c1",
       "documentNumber": 80294,
       "date": "2026-12-21T18:00:00.000Z",
-      "address": "Comunidade do Cação - Brisa Mar, Itaguaí - RJ, 23826-234, Brasil",
+      "address": "Comunidade do Cação - Brisa Mar, Itaguaí - RJ, 23825-590, Brasil",
       "neighborhood": "BRISA MAR",
       "subNeighborhood": "",
       "locality": "COMUNIDADE DO CACAO",
-      "latitude": -22.873023281354115,
-      "longitude": -43.80480077811376,
+      "latitude": -22.883551415347565,
+      "longitude": -43.818262905081816,
       "reason": "Ação policial",
       "policeAction": true,
       "agentPresence": true,
@@ -286,7 +316,7 @@
       "id": "18c78b31-2189-47b6-9a67-f64552333f80",
       "documentNumber": 80293,
       "date": "2026-12-21T02:30:00.000Z",
-      "address": "Estr. de Madureira - Jardim Nova Era, Nova Iguaçu - RJ, 26265-090, Brasil",
+      "address": "Estr. de Madureira - Jardim Nova Era, Nova Era - Nova Iguaçu - RJ, 26265-090, Brasil",
       "neighborhood": "NOVA ERA",
       "subNeighborhood": "JARDIM NOVA ERA",
       "locality": "",
@@ -448,6 +478,21 @@
           "personType": "Civilian"
         }
       ]
+    },
+    {
+      "id": "afe0d40a-b6ff-416d-a361-1b4a06db90a1",
+      "documentNumber": 80320,
+      "date": "2026-12-20T03:50:00.000Z",
+      "address": "Comunidade Massapê - Santa Cruz da Serra, Duque de Caxias - RJ, 25260-045, Brasil",
+      "neighborhood": "SANTA CRUZ DA SERRA",
+      "subNeighborhood": "",
+      "locality": "Comunidade MASSAPE",
+      "latitude": -22.6462544,
+      "longitude": -43.2730222,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
     },
     {
       "id": "b002a299-431d-412e-bc04-ea2ccf58c5af",
