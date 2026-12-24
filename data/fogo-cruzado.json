@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T22:06:30.301Z",
+  "generatedAt": "2026-12-24T02:28:30.150Z",
   "source": {
     "name": "Instituto Fogo Cruzado",
     "url": "https://fogocruzado.org.br/",
@@ -10,9 +10,24 @@
     "coverage": "Municípios atendidos pelo Instituto Fogo Cruzado no estado",
     "days": 7
   },
-  "count": 64,
-  "lastUpdate": "2026-12-23T15:10:21-03:00",
+  "count": 58,
+  "lastUpdate": "2026-12-23T21:36:37-03:00",
   "occurrences": [
+    {
+      "id": "6b280245-265e-4439-8d47-094b786c37fd",
+      "documentNumber": 80324,
+      "date": "2026-12-23T15:00:00.000Z",
+      "address": "Comunidade Parque Dois Irmãos  - Curicica, Rio de Janeiro - RJ, 22780-190, Brasil",
+      "neighborhood": "CURICICA",
+      "subNeighborhood": "",
+      "locality": "Comunidade PARQUE DOIS IRMAOS (CURICICA)",
+      "latitude": -22.95105015,
+      "longitude": -43.39378358,
+      "reason": "Ação policial",
+      "policeAction": true,
+      "agentPresence": true,
+      "victims": []
+    },
     {
       "id": "b9bc19a5-d27f-4384-8563-042b9e730063",
       "documentNumber": 80314,
@@ -32,12 +47,12 @@
       "id": "61c09f76-5bb8-4d7f-bbd4-f2c6ca89f2a3",
       "documentNumber": 80313,
       "date": "2026-12-23T07:00:00.000Z",
-      "address": "Chapéu Mangueira -Leme, Rio de Janeiro - RJ, Brasil",
+      "address": "Chapeu-Mangueira - Leme, Rio de Janeiro - RJ, 22010-060, Brasil",
       "neighborhood": "LEME",
       "subNeighborhood": "",
       "locality": "CHAPEU-MANGUEIRA",
-      "latitude": -22.9606502,
-      "longitude": -43.16945,
+      "latitude": -22.960483494633095,
+      "longitude": -43.16815060750853,
       "reason": "Ação policial",
       "policeAction": true,
       "agentPresence": true,
@@ -112,10 +127,10 @@
       "id": "19b21ea5-1ce9-443b-8b96-cd26b793218f",
       "documentNumber": 80306,
       "date": "2026-12-22T12:00:00.000Z",
-      "address": "Estrada de Botafogo - Costa Barros, Rio de Janeiro - RJ, Brasil",
+      "address": "Estrada de Botafogo, Complexo da Pedreira - Costa Barros, Rio de Janeiro - RJ, Brasil",
       "neighborhood": "COSTA BARROS",
       "subNeighborhood": "",
-      "locality": "",
+      "locality": "COMPLEXO DA PEDREIRA",
       "latitude": -22.8213538,
       "longitude": -43.366417,
       "reason": "Ação policial",
@@ -333,6 +348,21 @@
       "victims": []
     },
     {
+      "id": "d30b8446-1010-47b6-951f-8a113b20c88d",
+      "documentNumber": 80322,
+      "date": "2026-12-21T06:32:00.000Z",
+      "address": "Pavuna, Rio de Janeiro - RJ, Brasil",
+      "neighborhood": "PAVUNA",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.8112771,
+      "longitude": -43.36253320000001,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
+    {
       "id": "18c78b31-2189-47b6-9a67-f64552333f80",
       "documentNumber": 80293,
       "date": "2026-12-21T02:30:00.000Z",
@@ -537,6 +567,21 @@
           "personType": "Agent"
         }
       ]
+    },
+    {
+      "id": "a8321264-d7ad-491e-a3f1-8dfc4135fe02",
+      "documentNumber": 80323,
+      "date": "2026-12-19T15:00:00.000Z",
+      "address": "Ilha da Madeira, Itaguaí - RJ, Brasil",
+      "neighborhood": "ILHA DA MADEIRA",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.8906702,
+      "longitude": -43.8299961,
+      "reason": "Homicidio/Tentativa",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
     },
     {
       "id": "e56ecc35-d71f-4802-a0fd-39b85d769af2",
@@ -972,165 +1017,6 @@
           "personType": "Civilian"
         }
       ]
-    },
-    {
-      "id": "fbac1bf6-7bda-4ae3-8023-fbfdc3516af6",
-      "documentNumber": 80242,
-      "date": "2026-12-16T22:00:00.000Z",
-      "address": "AV Brasil, Guadalupe, Rio de Janeiro - RJ, 21660-000, Brasil",
-      "neighborhood": "GUADALUPE",
-      "subNeighborhood": "",
-      "locality": "",
-      "latitude": -22.8429818,
-      "longitude": -43.3740549,
-      "reason": "Tentativa/Roubo",
-      "policeAction": false,
-      "agentPresence": false,
-      "victims": [
-        {
-          "situation": "Dead",
-          "personType": "Civilian"
-        }
-      ]
-    },
-    {
-      "id": "5cbf12d5-e9ba-409f-baa4-d14047951235",
-      "documentNumber": 80241,
-      "date": "2026-12-16T20:50:00.000Z",
-      "address": "Avenida Antares - Santa Cruz, Rio de Janeiro - RJ, Brasil",
-      "neighborhood": "SANTA CRUZ",
-      "subNeighborhood": "",
-      "locality": "",
-      "latitude": -22.9217617,
-      "longitude": -43.6637108,
-      "reason": "Não identificado",
-      "policeAction": false,
-      "agentPresence": false,
-      "victims": []
-    },
-    {
-      "id": "8935a9db-614b-46d7-9e8e-4404744bcda0",
-      "documentNumber": 80238,
-      "date": "2026-12-16T15:00:00.000Z",
-      "address": "Comunidade 5 Bocas (Complexo de Israel) -  Brás de Pina, Rio de Janeiro - RJ, 21070-030, Brasil",
-      "neighborhood": "BRAS DE PINA",
-      "subNeighborhood": "",
-      "locality": "Comunidade 5 BOCAS (COMPLEXO DE ISRAEL)",
-      "latitude": -22.8220738,
-      "longitude": -43.2854462,
-      "reason": "Ação policial",
-      "policeAction": true,
-      "agentPresence": true,
-      "victims": [
-        {
-          "situation": "Wounded",
-          "personType": "Civilian"
-        },
-        {
-          "situation": "Dead",
-          "personType": "Civilian"
-        }
-      ]
-    },
-    {
-      "id": "76fc3c39-cdad-436a-8ee7-b947b6484be5",
-      "documentNumber": 80237,
-      "date": "2026-12-16T14:20:00.000Z",
-      "address": "Tv. Joaquim de Almeida, Mangueira, São Gonçalo - RJ, 24435-473, Brasil",
-      "neighborhood": "MANGUEIRA",
-      "subNeighborhood": "",
-      "locality": "",
-      "latitude": -22.8275295,
-      "longitude": -43.0711126,
-      "reason": "Briga",
-      "policeAction": false,
-      "agentPresence": false,
-      "victims": [
-        {
-          "situation": "Wounded",
-          "personType": "Civilian"
-        }
-      ]
-    },
-    {
-      "id": "b5d2f0ac-03e9-418a-9626-31d5c9686898",
-      "documentNumber": 80233,
-      "date": "2026-12-16T12:00:00.000Z",
-      "address": "Vila Kennedy, Vila Kennedy, Rio de Janeiro - RJ, 21850-480, Brasil",
-      "neighborhood": "VILA KENNEDY",
-      "subNeighborhood": "",
-      "locality": "VILA KENNEDY",
-      "latitude": -22.8572405,
-      "longitude": -43.4892386,
-      "reason": "Não identificado",
-      "policeAction": false,
-      "agentPresence": false,
-      "victims": []
-    },
-    {
-      "id": "a2e29c11-187b-4013-bf44-d1c6b9efe54a",
-      "documentNumber": 80235,
-      "date": "2026-12-16T11:45:00.000Z",
-      "address": "Av. Brasil - Vila Kennedy, Rio de Janeiro - RJ, 23095-700, Brasil",
-      "neighborhood": "VILA KENNEDY",
-      "subNeighborhood": "",
-      "locality": "",
-      "latitude": -22.854792000779675,
-      "longitude": -43.486604308941686,
-      "reason": "Ação policial",
-      "policeAction": true,
-      "agentPresence": true,
-      "victims": []
-    },
-    {
-      "id": "dba9889b-e27b-4909-96b5-2fedbe5dcb26",
-      "documentNumber": 80234,
-      "date": "2026-12-16T11:00:00.000Z",
-      "address": "Conjunto Fazenda Botafogo (Complexo da Pedreira) - Barros Filho, Rio de Janeiro - RJ, 21530-220, Brasil",
-      "neighborhood": "BARROS FILHO",
-      "subNeighborhood": "",
-      "locality": "CONJUNTO FAZENDA BOTAFOGO (COMPLEXO DA PEDREIRA)",
-      "latitude": -22.828649508986118,
-      "longitude": -43.35880948950254,
-      "reason": "Tentativa/Roubo de cargas",
-      "policeAction": true,
-      "agentPresence": true,
-      "victims": []
-    },
-    {
-      "id": "400cc54e-9f04-4cc5-aff9-51925920f74b",
-      "documentNumber": 80229,
-      "date": "2026-12-16T10:00:00.000Z",
-      "address": "Comunidade do JJ, Tomás Coelho, Rio de Janeiro - RJ, 21370-460, Brasil",
-      "neighborhood": "TOMAS COELHO",
-      "subNeighborhood": "",
-      "locality": "COMUNIDADE DO JJ",
-      "latitude": -22.8651859,
-      "longitude": -43.3106501,
-      "reason": "Operação policial",
-      "policeAction": true,
-      "agentPresence": true,
-      "victims": [
-        {
-          "situation": "Wounded",
-          "personType": "Civilian"
-        }
-      ]
-    },
-    {
-      "id": "e4a89861-e2e5-4028-b0f2-a836523ad2a8",
-      "documentNumber": 80240,
-      "date": "2026-12-16T10:00:00.000Z",
-      "address": "Comunidade Parque Dois Irmãos - Curicica, Rio de Janeiro - RJ, 22780-190, Brasil",
-      "neighborhood": "CURICICA",
-      "subNeighborhood": "",
-      "locality": "Comunidade PARQUE DOIS IRMAOS (CURICICA)",
-      "latitude": -22.95105015,
-      "longitude": -43.39378358,
-      "reason": "Ação policial",
-      "policeAction": true,
-      "agentPresence": true,
-      "victims": []
     }
   ]
 }
