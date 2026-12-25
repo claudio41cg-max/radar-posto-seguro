@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T21:27:14.368Z",
+  "generatedAt": "2026-12-25T01:41:22.464Z",
   "source": {
     "name": "Instituto Fogo Cruzado",
     "url": "https://fogocruzado.org.br/",
@@ -10,8 +10,38 @@
     "state": "Rio de Janeiro",
     "retention": "Histórico acumulado desde a ativação"
   },
-  "count": 881,
+  "count": 884,
   "occurrences": [
+    {
+      "id": "4f74e9e5-9a9d-4b88-be25-60a984e167b4",
+      "documentNumber": 80338,
+      "date": "2026-12-24T21:10:00.000Z",
+      "address": "Comunidade Águia de Ouro - Inhaúma, Rio de Janeiro - RJ, 20765-523, Brasil",
+      "neighborhood": "INHAUMA",
+      "subNeighborhood": "",
+      "locality": "Comunidade AGUIA DE OURO",
+      "latitude": -22.87972706,
+      "longitude": -43.28136988,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
+    {
+      "id": "ba2dbf77-2773-4b2e-9063-4e4937d6ae53",
+      "documentNumber": 80337,
+      "date": "2026-12-24T19:50:00.000Z",
+      "address": "Quitungo-Guaporé - Brás de Pina, Rio de Janeiro - RJ, 21215-510, Brasil",
+      "neighborhood": "BRAS DE PINA",
+      "subNeighborhood": "",
+      "locality": "QUITUNGO-GUAPORE",
+      "latitude": -22.835,
+      "longitude": -43.300278,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
     {
       "id": "8b6c7fbf-ad05-4e95-819f-d8687051025e",
       "documentNumber": 80333,
@@ -456,6 +486,26 @@
         },
         {
           "situation": "Dead",
+          "personType": "Civilian"
+        }
+      ]
+    },
+    {
+      "id": "b82f694c-91b7-45eb-9953-ce21f28d94ad",
+      "documentNumber": 80335,
+      "date": "2026-12-21T02:00:00.000Z",
+      "address": "R. Haddock Lobo - Tijuca, Rio de Janeiro - RJ, 20260-141, Brasil",
+      "neighborhood": "TIJUCA",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.920650801853952,
+      "longitude": -43.217110047885136,
+      "reason": "Tentativa/Roubo",
+      "policeAction": false,
+      "agentPresence": true,
+      "victims": [
+        {
+          "situation": "Wounded",
           "personType": "Civilian"
         }
       ]

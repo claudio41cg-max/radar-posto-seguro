@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T21:27:14.365Z",
+  "generatedAt": "2026-12-25T01:41:22.462Z",
   "source": {
     "name": "Instituto Fogo Cruzado",
     "url": "https://fogocruzado.org.br/",
@@ -10,9 +10,39 @@
     "coverage": "Municípios atendidos pelo Instituto Fogo Cruzado no estado",
     "days": 7
   },
-  "count": 63,
-  "lastUpdate": "2026-12-24T17:35:54-03:00",
+  "count": 58,
+  "lastUpdate": "2026-12-24T21:32:59-03:00",
   "occurrences": [
+    {
+      "id": "4f74e9e5-9a9d-4b88-be25-60a984e167b4",
+      "documentNumber": 80338,
+      "date": "2026-12-24T21:10:00.000Z",
+      "address": "Comunidade Águia de Ouro - Inhaúma, Rio de Janeiro - RJ, 20765-523, Brasil",
+      "neighborhood": "INHAUMA",
+      "subNeighborhood": "",
+      "locality": "Comunidade AGUIA DE OURO",
+      "latitude": -22.87972706,
+      "longitude": -43.28136988,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
+    {
+      "id": "ba2dbf77-2773-4b2e-9063-4e4937d6ae53",
+      "documentNumber": 80337,
+      "date": "2026-12-24T19:50:00.000Z",
+      "address": "Quitungo-Guaporé - Brás de Pina, Rio de Janeiro - RJ, 21215-510, Brasil",
+      "neighborhood": "BRAS DE PINA",
+      "subNeighborhood": "",
+      "locality": "QUITUNGO-GUAPORE",
+      "latitude": -22.835,
+      "longitude": -43.300278,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
     {
       "id": "8b6c7fbf-ad05-4e95-819f-d8687051025e",
       "documentNumber": 80333,
@@ -457,6 +487,26 @@
         },
         {
           "situation": "Dead",
+          "personType": "Civilian"
+        }
+      ]
+    },
+    {
+      "id": "b82f694c-91b7-45eb-9953-ce21f28d94ad",
+      "documentNumber": 80335,
+      "date": "2026-12-21T02:00:00.000Z",
+      "address": "R. Haddock Lobo - Tijuca, Rio de Janeiro - RJ, 20260-141, Brasil",
+      "neighborhood": "TIJUCA",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.920650801853952,
+      "longitude": -43.217110047885136,
+      "reason": "Tentativa/Roubo",
+      "policeAction": false,
+      "agentPresence": true,
+      "victims": [
+        {
+          "situation": "Wounded",
           "personType": "Civilian"
         }
       ]
@@ -953,145 +1003,6 @@
       "policeAction": false,
       "agentPresence": false,
       "victims": []
-    },
-    {
-      "id": "75f8b403-3476-4357-b083-a26eb85c3089",
-      "documentNumber": 80251,
-      "date": "2026-12-17T22:15:00.000Z",
-      "address": "Vilar dos Teles, São João de Meriti - RJ, 25561-161, Brasil",
-      "neighborhood": "VILAR DOS TELES",
-      "subNeighborhood": "",
-      "locality": "",
-      "latitude": -22.77556049512132,
-      "longitude": -43.36211654337769,
-      "reason": "Não identificado",
-      "policeAction": false,
-      "agentPresence": false,
-      "victims": []
-    },
-    {
-      "id": "af327032-b550-4273-8559-59a4df9d1dc9",
-      "documentNumber": 80291,
-      "date": "2026-12-17T22:00:00.000Z",
-      "address": "Suruí (Centro), Magé - RJ, 25922-380, Brasil",
-      "neighborhood": "SURUI (CENTRO)",
-      "subNeighborhood": "",
-      "locality": "",
-      "latitude": -22.66750853356542,
-      "longitude": -43.13491096900329,
-      "reason": "Homicidio/Tentativa",
-      "policeAction": false,
-      "agentPresence": false,
-      "victims": [
-        {
-          "situation": "Dead",
-          "personType": "Civilian"
-        }
-      ]
-    },
-    {
-      "id": "725b5f26-dafb-4634-9c71-92c054afefe0",
-      "documentNumber": 80250,
-      "date": "2026-12-17T19:45:00.000Z",
-      "address": "Rua do Monjolo - Pitangueiras, Rio de Janeiro - RJ, Brasil",
-      "neighborhood": "PITANGUEIRAS",
-      "subNeighborhood": "",
-      "locality": "",
-      "latitude": -22.816863,
-      "longitude": -43.1799851,
-      "reason": "Não identificado",
-      "policeAction": false,
-      "agentPresence": false,
-      "victims": []
-    },
-    {
-      "id": "1f0f62b8-4d32-482a-b82f-cad88c98f26c",
-      "documentNumber": 80249,
-      "date": "2026-12-17T17:35:00.000Z",
-      "address": "R. do Arquiteto, Comunidade do Terreirão - Recreio dos Bandeirantes, Rio de Janeiro - RJ, 22795-565, Brasil",
-      "neighborhood": "RECREIO DOS BANDEIRANTES",
-      "subNeighborhood": "",
-      "locality": "Comunidade DO TERREIRAO",
-      "latitude": -23.023972108970035,
-      "longitude": -43.47774894970703,
-      "reason": "Ação policial",
-      "policeAction": true,
-      "agentPresence": true,
-      "victims": []
-    },
-    {
-      "id": "cbe79c5d-da4b-4ac9-8d2e-9d74b9ae0a1c",
-      "documentNumber": 80262,
-      "date": "2026-12-17T15:00:00.000Z",
-      "address": "Citrolândia, Magé - RJ, 25902-730, Brasil",
-      "neighborhood": "CITROLANDIA",
-      "subNeighborhood": "",
-      "locality": "",
-      "latitude": -22.5886544,
-      "longitude": -43.0162811,
-      "reason": "Homicidio/Tentativa",
-      "policeAction": false,
-      "agentPresence": false,
-      "victims": [
-        {
-          "situation": "Dead",
-          "personType": "Civilian"
-        }
-      ]
-    },
-    {
-      "id": "43f035dc-f512-47b5-8f34-ecedb1f6783b",
-      "documentNumber": 80246,
-      "date": "2026-12-17T14:05:00.000Z",
-      "address": "Cidade de Deus, Rio de Janeiro - RJ, 22770-360, Brasil",
-      "neighborhood": "CIDADE DE DEUS",
-      "subNeighborhood": "",
-      "locality": "",
-      "latitude": -22.9416375,
-      "longitude": -43.3604622,
-      "reason": "Não identificado",
-      "policeAction": false,
-      "agentPresence": false,
-      "victims": []
-    },
-    {
-      "id": "aa838548-ffa7-45ff-ad2b-9f0d9213ecd6",
-      "documentNumber": 80245,
-      "date": "2026-12-17T13:55:00.000Z",
-      "address": "Morro do Sereno (Complexo da Penha) - Penha Circular, Rio de Janeiro - RJ, 21210-380, Brasil",
-      "neighborhood": "PENHA CIRCULAR",
-      "subNeighborhood": "",
-      "locality": "MORRO DO SERENO (COMPLEXO DA PENHA)",
-      "latitude": -22.8421666,
-      "longitude": -43.2937717,
-      "reason": "Ação policial",
-      "policeAction": true,
-      "agentPresence": true,
-      "victims": []
-    },
-    {
-      "id": "9e52ffe9-d580-43d6-be48-49e39406953a",
-      "documentNumber": 80248,
-      "date": "2026-12-17T02:00:00.000Z",
-      "address": "Estrada Três Irmãos - Geneciano, Nova Iguaçu - RJ, 26061-680, Brasil",
-      "neighborhood": "GENECIANO",
-      "subNeighborhood": "",
-      "locality": "",
-      "latitude": -22.686302645705155,
-      "longitude": -43.41324778187327,
-      "reason": "Homicidio/Tentativa",
-      "policeAction": false,
-      "agentPresence": false,
-      "victims": [
-        {
-          "situation": "Dead",
-          "personType": "Civilian"
-        },
-        {
-          "situation": "Dead",
-          "personType": "Civilian"
-        }
-      ]
     }
   ]
 }
