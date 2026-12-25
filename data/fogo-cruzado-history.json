@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T15:47:08.085Z",
+  "generatedAt": "2026-12-25T20:55:13.328Z",
   "source": {
     "name": "Instituto Fogo Cruzado",
     "url": "https://fogocruzado.org.br/",
@@ -10,8 +10,73 @@
     "state": "Rio de Janeiro",
     "retention": "Histórico acumulado desde a ativação"
   },
-  "count": 885,
+  "count": 889,
   "occurrences": [
+    {
+      "id": "17181f49-10a1-4ac7-b129-e038d62e845a",
+      "documentNumber": 80344,
+      "date": "2026-12-25T13:10:00.000Z",
+      "address": "Rua Chile, Vila Aliança - Bangu, Rio de Janeiro - RJ, 21842-420, Brasil",
+      "neighborhood": "BANGU",
+      "subNeighborhood": "",
+      "locality": "VILA ALIANCA",
+      "latitude": -22.872247661317765,
+      "longitude": -43.47332033194769,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
+    {
+      "id": "f17a519c-3de5-40ee-9736-ee697e7a0c53",
+      "documentNumber": 80343,
+      "date": "2026-12-25T10:00:00.000Z",
+      "address": "Comunidade do Guarda (Parque União) - Del Castilho, Rio de Janeiro - RJ, 20760-070, Brasil",
+      "neighborhood": "DEL CASTILHO",
+      "subNeighborhood": "",
+      "locality": "Comunidade DO GUARDA (OU PARQUE UNIAO DE DEL CASTILHO)",
+      "latitude": -22.8807534,
+      "longitude": -43.2786469,
+      "reason": "Ação policial",
+      "policeAction": true,
+      "agentPresence": true,
+      "victims": []
+    },
+    {
+      "id": "3ba76ea9-56d3-4638-93f9-1517f378b754",
+      "documentNumber": 80345,
+      "date": "2026-12-25T02:00:00.000Z",
+      "address": "Estr. Ari Schiavo - Japeri - RJ, 26445-325, Brasil",
+      "neighborhood": "NI",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.64346694615855,
+      "longitude": -43.63258527143305,
+      "reason": "Homicidio/Tentativa",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": [
+        {
+          "situation": "Dead",
+          "personType": "Civilian"
+        }
+      ]
+    },
+    {
+      "id": "9ce7669a-315f-4f1c-8841-ef8cefc2ffea",
+      "documentNumber": 80342,
+      "date": "2026-12-25T00:58:00.000Z",
+      "address": "Comunidade do Guarda (Parque União) - Del Castilho, Rio de Janeiro - RJ, 20760-070, Brasil",
+      "neighborhood": "DEL CASTILHO",
+      "subNeighborhood": "",
+      "locality": "Comunidade DO GUARDA (OU PARQUE UNIAO DE DEL CASTILHO)",
+      "latitude": -22.8807534,
+      "longitude": -43.2786469,
+      "reason": "Disputa",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
     {
       "id": "f402087b-529f-4d02-aad6-db24d542c028",
       "documentNumber": 80339,
@@ -37,7 +102,7 @@
       "locality": "Comunidade AGUIA DE OURO",
       "latitude": -22.87972706,
       "longitude": -43.28136988,
-      "reason": "Não identificado",
+      "reason": "Disputa",
       "policeAction": false,
       "agentPresence": false,
       "victims": []
@@ -67,7 +132,7 @@
       "locality": "Comunidade AGUIA DE OURO",
       "latitude": -22.8809382436465,
       "longitude": -43.28263252434704,
-      "reason": "Não identificado",
+      "reason": "Disputa",
       "policeAction": false,
       "agentPresence": false,
       "victims": []
@@ -82,7 +147,7 @@
       "locality": "Comunidade FERNAO CARDIM",
       "latitude": -22.88555202,
       "longitude": -43.28747901,
-      "reason": "Não identificado",
+      "reason": "Disputa",
       "policeAction": false,
       "agentPresence": false,
       "victims": []
