@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T08:09:27.177Z",
+  "generatedAt": "2026-12-25T15:47:08.082Z",
   "source": {
     "name": "Instituto Fogo Cruzado",
     "url": "https://fogocruzado.org.br/",
@@ -10,9 +10,24 @@
     "coverage": "Municípios atendidos pelo Instituto Fogo Cruzado no estado",
     "days": 7
   },
-  "count": 58,
-  "lastUpdate": "2026-12-24T21:32:59-03:00",
+  "count": 59,
+  "lastUpdate": "2026-12-25T08:33:50-03:00",
   "occurrences": [
+    {
+      "id": "f402087b-529f-4d02-aad6-db24d542c028",
+      "documentNumber": 80339,
+      "date": "2026-12-25T00:01:00.000Z",
+      "address": "Vila Do Pinheiro - Maré, Rio de Janeiro - RJ, Brasil",
+      "neighborhood": "MARE",
+      "subNeighborhood": "",
+      "locality": "VILA DO PINHEIRO (COMPLEXO DA MARE)",
+      "latitude": -22.868292,
+      "longitude": -43.2376563,
+      "reason": "Tiros a esmo",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
     {
       "id": "4f74e9e5-9a9d-4b88-be25-60a984e167b4",
       "documentNumber": 80338,
