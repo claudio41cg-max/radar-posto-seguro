@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T18:55:25.861Z",
+  "generatedAt": "2026-12-26T22:41:35.790Z",
   "source": {
     "name": "Instituto Fogo Cruzado",
     "url": "https://fogocruzado.org.br/",
@@ -10,9 +10,24 @@
     "coverage": "Municípios atendidos pelo Instituto Fogo Cruzado no estado",
     "days": 7
   },
-  "count": 55,
-  "lastUpdate": "2026-12-26T11:17:54-03:00",
+  "count": 56,
+  "lastUpdate": "2026-12-26T16:05:51-03:00",
   "occurrences": [
+    {
+      "id": "ff886a6e-51b4-4513-9e21-8eac9434c85a",
+      "documentNumber": 80351,
+      "date": "2026-12-26T10:15:00.000Z",
+      "address": "Comunidade Fernão Cardim - Engenho de Dentro, Rio de Janeiro - RJ, 20771-020, Brasil",
+      "neighborhood": "ENGENHO DE DENTRO",
+      "subNeighborhood": "",
+      "locality": "Comunidade FERNAO CARDIM",
+      "latitude": -22.88555202,
+      "longitude": -43.28747901,
+      "reason": "Disputa",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
     {
       "id": "84f099d0-118d-4f82-8d5a-548ee6c7bfff",
       "documentNumber": 80349,
