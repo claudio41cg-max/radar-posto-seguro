@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T01:02:05.780Z",
+  "generatedAt": "2026-12-26T07:08:32.624Z",
   "source": {
     "name": "Instituto Fogo Cruzado",
     "url": "https://fogocruzado.org.br/",
@@ -10,8 +10,53 @@
     "state": "Rio de Janeiro",
     "retention": "Histórico acumulado desde a ativação"
   },
-  "count": 889,
+  "count": 892,
   "occurrences": [
+    {
+      "id": "5a23025c-d302-4549-b825-33c42cf77d39",
+      "documentNumber": 80347,
+      "date": "2026-12-25T23:00:00.000Z",
+      "address": "Comunidade Águia de Ouro - Inhaúma, Rio de Janeiro - RJ, 20765-523, Brasil",
+      "neighborhood": "INHAUMA",
+      "subNeighborhood": "",
+      "locality": "Comunidade AGUIA DE OURO",
+      "latitude": -22.87972706,
+      "longitude": -43.28136988,
+      "reason": "Disputa",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
+    {
+      "id": "cc83e1d3-2970-4724-b511-401bee1d3e19",
+      "documentNumber": 80346,
+      "date": "2026-12-25T21:00:00.000Z",
+      "address": "Comunidade Bandeira 2 - Del Castilho, Rio de Janeiro - RJ, 20785-330, Brasil",
+      "neighborhood": "DEL CASTILHO",
+      "subNeighborhood": "",
+      "locality": "Comunidade BANDEIRA 2",
+      "latitude": -22.88224012,
+      "longitude": -43.26958745,
+      "reason": "Disputa",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
+    {
+      "id": "d545135e-1e24-4897-9bee-6777363f2a5f",
+      "documentNumber": 80348,
+      "date": "2026-12-25T20:00:00.000Z",
+      "address": "Taquara, Rio de Janeiro - RJ, Brasil",
+      "neighborhood": "TAQUARA",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.9229954,
+      "longitude": -43.3742313,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
     {
       "id": "17181f49-10a1-4ac7-b129-e038d62e845a",
       "documentNumber": 80344,
