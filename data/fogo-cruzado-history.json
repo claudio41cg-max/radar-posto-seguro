@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T08:37:45.716Z",
+  "generatedAt": "2026-12-27T15:42:29.639Z",
   "source": {
     "name": "Instituto Fogo Cruzado",
     "url": "https://fogocruzado.org.br/",
@@ -10,8 +10,83 @@
     "state": "Rio de Janeiro",
     "retention": "Histórico acumulado desde a ativação"
   },
-  "count": 897,
+  "count": 904,
   "occurrences": [
+    {
+      "id": "464c26ee-a364-4eff-be76-d7e7be89b4b7",
+      "documentNumber": 80359,
+      "date": "2026-12-27T06:04:00.000Z",
+      "address": "Comunidade Fernão Cardim - Engenho de Dentro, Rio de Janeiro - RJ, 20771-020, Brasil",
+      "neighborhood": "ENGENHO DE DENTRO",
+      "subNeighborhood": "",
+      "locality": "Comunidade FERNAO CARDIM",
+      "latitude": -22.88555202,
+      "longitude": -43.28747901,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
+    {
+      "id": "31bcffe8-54f0-4d47-963c-6de5564c2eeb",
+      "documentNumber": 80365,
+      "date": "2026-12-27T04:00:00.000Z",
+      "address": "Complexo da Serrinha - Madureira, Rio de Janeiro - RJ, 21360-370, Brasil",
+      "neighborhood": "MADUREIRA",
+      "subNeighborhood": "",
+      "locality": "COMPLEXO DA SERRINHA",
+      "latitude": -22.865234368280305,
+      "longitude": -43.32736504288331,
+      "reason": "Tiros a esmo",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
+    {
+      "id": "ae8f9e78-0407-4993-9eb7-d8cc79dcb005",
+      "documentNumber": 80358,
+      "date": "2026-12-27T03:05:00.000Z",
+      "address": "Comunidade do Guarda (Parque União) - Del Castilho, Rio de Janeiro - RJ, 20760-070, Brasil",
+      "neighborhood": "DEL CASTILHO",
+      "subNeighborhood": "",
+      "locality": "Comunidade DO GUARDA (OU PARQUE UNIAO DE DEL CASTILHO)",
+      "latitude": -22.8807534,
+      "longitude": -43.2786469,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
+    {
+      "id": "0fba72cb-be20-498c-a6e4-929ad9181c93",
+      "documentNumber": 80362,
+      "date": "2026-12-26T23:31:00.000Z",
+      "address": "Quitungo-Guaporé - Brás de Pina, Rio de Janeiro - RJ, 21215-510, Brasil",
+      "neighborhood": "BRAS DE PINA",
+      "subNeighborhood": "",
+      "locality": "QUITUNGO-GUAPORE",
+      "latitude": -22.835,
+      "longitude": -43.300278,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
+    {
+      "id": "937e8ba8-45d3-40f8-a508-2e0cf4c283b7",
+      "documentNumber": 80363,
+      "date": "2026-12-26T23:00:00.000Z",
+      "address": "Av. Ernani Cardoso, Morro do Campinho (Complexo do Fubá) - Cascadura, Rio de Janeiro - RJ, 21310-310, Brasil",
+      "neighborhood": "CASCADURA",
+      "subNeighborhood": "",
+      "locality": "MORRO DO CAMPINHO (COMPLEXO DO FUBA)",
+      "latitude": -22.882604312725476,
+      "longitude": -43.33787463016671,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
     {
       "id": "dac6ccae-0c51-4322-a65b-5b6eb1f872a7",
       "documentNumber": 80354,
@@ -82,6 +157,46 @@
       "locality": "CIDADE DE DEUS",
       "latitude": -22.9465337,
       "longitude": -43.3697151,
+      "reason": "Ação policial",
+      "policeAction": true,
+      "agentPresence": true,
+      "victims": [
+        {
+          "situation": "Dead",
+          "personType": "Civilian"
+        }
+      ]
+    },
+    {
+      "id": "632bada4-9871-4f1b-81b7-6aca8a3a16d2",
+      "documentNumber": 80360,
+      "date": "2026-12-26T00:00:00.000Z",
+      "address": "R. Latino Coelho Ac Automovel Club, 51 - Parque Paulista, Duque de Caxias - RJ, 25250-000, Brasil",
+      "neighborhood": "IMBARIE",
+      "subNeighborhood": "PARQUE EQUITATIVA",
+      "locality": "",
+      "latitude": -22.6334594,
+      "longitude": -43.2631816,
+      "reason": "Tentativa/Roubo",
+      "policeAction": false,
+      "agentPresence": true,
+      "victims": [
+        {
+          "situation": "Dead",
+          "personType": "Civilian"
+        }
+      ]
+    },
+    {
+      "id": "79a96ffb-456d-4a16-b60f-4217e899cff0",
+      "documentNumber": 80361,
+      "date": "2026-12-26T00:00:00.000Z",
+      "address": "Comunidade Águia de Ouro - Inhaúma, Rio de Janeiro - RJ, 20765-630, Brasil",
+      "neighborhood": "INHAUMA",
+      "subNeighborhood": "",
+      "locality": "Comunidade AGUIA DE OURO",
+      "latitude": -22.8806036,
+      "longitude": -43.2818413,
       "reason": "Ação policial",
       "policeAction": true,
       "agentPresence": true,
