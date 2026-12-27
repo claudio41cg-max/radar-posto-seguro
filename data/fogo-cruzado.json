@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T22:41:35.790Z",
+  "generatedAt": "2026-12-27T01:57:42.787Z",
   "source": {
     "name": "Instituto Fogo Cruzado",
     "url": "https://fogocruzado.org.br/",
@@ -10,9 +10,54 @@
     "coverage": "Municípios atendidos pelo Instituto Fogo Cruzado no estado",
     "days": 7
   },
-  "count": 56,
-  "lastUpdate": "2026-12-26T16:05:51-03:00",
+  "count": 52,
+  "lastUpdate": "2026-12-26T22:06:52-03:00",
   "occurrences": [
+    {
+      "id": "dac6ccae-0c51-4322-a65b-5b6eb1f872a7",
+      "documentNumber": 80354,
+      "date": "2026-12-26T20:07:00.000Z",
+      "address": "Comunidade do Guarda (Parque União) - Del Castilho, Rio de Janeiro - RJ, 20760-070, Brasil",
+      "neighborhood": "DEL CASTILHO",
+      "subNeighborhood": "",
+      "locality": "Comunidade DO GUARDA (OU PARQUE UNIAO DE DEL CASTILHO)",
+      "latitude": -22.8807534,
+      "longitude": -43.2786469,
+      "reason": "Disputa",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
+    {
+      "id": "2190b5dc-0a05-4912-bd8e-af660101bedc",
+      "documentNumber": 80355,
+      "date": "2026-12-26T19:30:00.000Z",
+      "address": "Comunidade de Acari - Acari, Rio de Janeiro - RJ, 21531-060, Brasil",
+      "neighborhood": "ACARI",
+      "subNeighborhood": "",
+      "locality": "Comunidade DE ACARI",
+      "latitude": -22.82529478,
+      "longitude": -43.34453914,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
+    {
+      "id": "f23e22e7-b821-45bd-a081-ae87ed7e0d55",
+      "documentNumber": 80353,
+      "date": "2026-12-26T17:00:00.000Z",
+      "address": "Batan - Realengo, Rio de Janeiro - RJ, 21730-410, Brasil",
+      "neighborhood": "REALENGO",
+      "subNeighborhood": "",
+      "locality": "BATAN",
+      "latitude": -22.86244519,
+      "longitude": -43.42516286,
+      "reason": "Operação policial",
+      "policeAction": true,
+      "agentPresence": true,
+      "victims": []
+    },
     {
       "id": "ff886a6e-51b4-4513-9e21-8eac9434c85a",
       "documentNumber": 80351,
@@ -824,147 +869,6 @@
       "locality": "Comunidade MASSAPE",
       "latitude": -22.6462544,
       "longitude": -43.2730222,
-      "reason": "Não identificado",
-      "policeAction": false,
-      "agentPresence": false,
-      "victims": []
-    },
-    {
-      "id": "b002a299-431d-412e-bc04-ea2ccf58c5af",
-      "documentNumber": 80295,
-      "date": "2026-12-19T20:00:00.000Z",
-      "address": "Tinguazinho, Nova Iguaçu - RJ, 26087-050, Brasil",
-      "neighborhood": "TINGUAZINHO",
-      "subNeighborhood": "",
-      "locality": "",
-      "latitude": -22.724388284204455,
-      "longitude": -43.5140874209015,
-      "reason": "Homicidio/Tentativa",
-      "policeAction": false,
-      "agentPresence": true,
-      "victims": [
-        {
-          "situation": "Dead",
-          "personType": "Civilian"
-        },
-        {
-          "situation": "Dead",
-          "personType": "Agent"
-        }
-      ]
-    },
-    {
-      "id": "a8321264-d7ad-491e-a3f1-8dfc4135fe02",
-      "documentNumber": 80323,
-      "date": "2026-12-19T15:00:00.000Z",
-      "address": "Ilha da Madeira, Itaguaí - RJ, Brasil",
-      "neighborhood": "ILHA DA MADEIRA",
-      "subNeighborhood": "",
-      "locality": "",
-      "latitude": -22.8906702,
-      "longitude": -43.8299961,
-      "reason": "Homicidio/Tentativa",
-      "policeAction": false,
-      "agentPresence": false,
-      "victims": []
-    },
-    {
-      "id": "e56ecc35-d71f-4802-a0fd-39b85d769af2",
-      "documentNumber": 80271,
-      "date": "2026-12-19T10:00:00.000Z",
-      "address": "Av. Dep. Octávio Cabral, 1500, Ecologia - Jardim America, Itaguaí - RJ, 23810-305, Brasil",
-      "neighborhood": "JARDIM AMERICA",
-      "subNeighborhood": "",
-      "locality": "",
-      "latitude": -22.866552895814632,
-      "longitude": -43.7620163292323,
-      "reason": "Homicidio/Tentativa",
-      "policeAction": false,
-      "agentPresence": false,
-      "victims": [
-        {
-          "situation": "Dead",
-          "personType": "Civilian"
-        }
-      ]
-    },
-    {
-      "id": "c6d5902a-83bb-4f31-9a8a-47b0d69f6f70",
-      "documentNumber": 80267,
-      "date": "2026-12-19T06:00:00.000Z",
-      "address": "Comunidade Parque Dois Irmãos - Curicica, Rio de Janeiro - RJ, 22780-190, Brasil",
-      "neighborhood": "CURICICA",
-      "subNeighborhood": "",
-      "locality": "Comunidade PARQUE DOIS IRMAOS (CURICICA)",
-      "latitude": -22.95105015,
-      "longitude": -43.39378358,
-      "reason": "Ação policial",
-      "policeAction": true,
-      "agentPresence": true,
-      "victims": [
-        {
-          "situation": "Wounded",
-          "personType": "Civilian"
-        }
-      ]
-    },
-    {
-      "id": "1cd226bb-5d44-4136-acff-c2b716b04e60",
-      "documentNumber": 80270,
-      "date": "2026-12-19T03:00:00.000Z",
-      "address": "Rua Cirene Moraes Costa - Nova Belém, Japeri - RJ, 26433-205, Brasil",
-      "neighborhood": "NOVA BELEM",
-      "subNeighborhood": "",
-      "locality": "",
-      "latitude": -22.650197783347533,
-      "longitude": -43.65101346679903,
-      "reason": "Homicidio/Tentativa",
-      "policeAction": false,
-      "agentPresence": false,
-      "victims": [
-        {
-          "situation": "Dead",
-          "personType": "Civilian"
-        },
-        {
-          "situation": "Dead",
-          "personType": "Civilian"
-        },
-        {
-          "situation": "Dead",
-          "personType": "Civilian"
-        },
-        {
-          "situation": "Wounded",
-          "personType": "Civilian"
-        }
-      ]
-    },
-    {
-      "id": "09746b6d-9fcb-4f0a-bb36-d7ac015ce46d",
-      "documentNumber": 80272,
-      "date": "2026-12-19T00:30:00.000Z",
-      "address": "São Bento, Duque de Caxias - RJ, 25045-067, Brasil",
-      "neighborhood": "SAO BENTO",
-      "subNeighborhood": "",
-      "locality": "",
-      "latitude": -22.72865675807352,
-      "longitude": -43.304122353309225,
-      "reason": "Não identificado",
-      "policeAction": false,
-      "agentPresence": false,
-      "victims": []
-    },
-    {
-      "id": "c177db73-4373-4b0f-9dbf-287727cbcf33",
-      "documentNumber": 80269,
-      "date": "2026-12-19T00:04:00.000Z",
-      "address": "Morro do Andaraí - Andaraí, Rio de Janeiro - RJ, 20541-250, Brasil",
-      "neighborhood": "ANDARAI",
-      "subNeighborhood": "",
-      "locality": "MORRO DO ANDARAI",
-      "latitude": -22.9325474,
-      "longitude": -43.2572079,
       "reason": "Não identificado",
       "policeAction": false,
       "agentPresence": false,

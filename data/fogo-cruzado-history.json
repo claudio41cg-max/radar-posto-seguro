@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T22:41:35.791Z",
+  "generatedAt": "2026-12-27T01:57:42.790Z",
   "source": {
     "name": "Instituto Fogo Cruzado",
     "url": "https://fogocruzado.org.br/",
@@ -10,8 +10,53 @@
     "state": "Rio de Janeiro",
     "retention": "Histórico acumulado desde a ativação"
   },
-  "count": 894,
+  "count": 897,
   "occurrences": [
+    {
+      "id": "dac6ccae-0c51-4322-a65b-5b6eb1f872a7",
+      "documentNumber": 80354,
+      "date": "2026-12-26T20:07:00.000Z",
+      "address": "Comunidade do Guarda (Parque União) - Del Castilho, Rio de Janeiro - RJ, 20760-070, Brasil",
+      "neighborhood": "DEL CASTILHO",
+      "subNeighborhood": "",
+      "locality": "Comunidade DO GUARDA (OU PARQUE UNIAO DE DEL CASTILHO)",
+      "latitude": -22.8807534,
+      "longitude": -43.2786469,
+      "reason": "Disputa",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
+    {
+      "id": "2190b5dc-0a05-4912-bd8e-af660101bedc",
+      "documentNumber": 80355,
+      "date": "2026-12-26T19:30:00.000Z",
+      "address": "Comunidade de Acari - Acari, Rio de Janeiro - RJ, 21531-060, Brasil",
+      "neighborhood": "ACARI",
+      "subNeighborhood": "",
+      "locality": "Comunidade DE ACARI",
+      "latitude": -22.82529478,
+      "longitude": -43.34453914,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
+    {
+      "id": "f23e22e7-b821-45bd-a081-ae87ed7e0d55",
+      "documentNumber": 80353,
+      "date": "2026-12-26T17:00:00.000Z",
+      "address": "Batan - Realengo, Rio de Janeiro - RJ, 21730-410, Brasil",
+      "neighborhood": "REALENGO",
+      "subNeighborhood": "",
+      "locality": "BATAN",
+      "latitude": -22.86244519,
+      "longitude": -43.42516286,
+      "reason": "Operação policial",
+      "policeAction": true,
+      "agentPresence": true,
+      "victims": []
+    },
     {
       "id": "ff886a6e-51b4-4513-9e21-8eac9434c85a",
       "documentNumber": 80351,
