@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T15:42:29.639Z",
+  "generatedAt": "2026-12-27T20:08:17.183Z",
   "source": {
     "name": "Instituto Fogo Cruzado",
     "url": "https://fogocruzado.org.br/",
@@ -10,8 +10,38 @@
     "state": "Rio de Janeiro",
     "retention": "Histórico acumulado desde a ativação"
   },
-  "count": 904,
+  "count": 906,
   "occurrences": [
+    {
+      "id": "f4ed425d-dcce-4bba-99aa-b7f89ce24088",
+      "documentNumber": 80368,
+      "date": "2026-12-27T15:36:00.000Z",
+      "address": "Comunidade Fernão Cardim - Engenho de Dentro, Rio de Janeiro - RJ, 20771-020, Brasil",
+      "neighborhood": "ENGENHO DE DENTRO",
+      "subNeighborhood": "",
+      "locality": "Comunidade FERNAO CARDIM",
+      "latitude": -22.88555202,
+      "longitude": -43.28747901,
+      "reason": "Disputa",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
+    {
+      "id": "5c5ab8b9-cd83-4a49-ae7f-b88db8a68cc7",
+      "documentNumber": 80367,
+      "date": "2026-12-27T10:00:00.000Z",
+      "address": "Comunidade do Kelsons - Penha Circular, Rio de Janeiro - RJ, 21011-060, Brasil",
+      "neighborhood": "PENHA CIRCULAR",
+      "subNeighborhood": "",
+      "locality": "Comunidade DA KELSONS",
+      "latitude": -22.8226253,
+      "longitude": -43.27368751,
+      "reason": "Disputa",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
     {
       "id": "464c26ee-a364-4eff-be76-d7e7be89b4b7",
       "documentNumber": 80359,
@@ -67,16 +97,21 @@
       "locality": "QUITUNGO-GUAPORE",
       "latitude": -22.835,
       "longitude": -43.300278,
-      "reason": "Não identificado",
+      "reason": "Disputa",
       "policeAction": false,
       "agentPresence": false,
-      "victims": []
+      "victims": [
+        {
+          "situation": "Dead",
+          "personType": "Civilian"
+        }
+      ]
     },
     {
       "id": "937e8ba8-45d3-40f8-a508-2e0cf4c283b7",
       "documentNumber": 80363,
       "date": "2026-12-26T23:00:00.000Z",
-      "address": "Av. Ernani Cardoso, Morro do Campinho (Complexo do Fubá) - Cascadura, Rio de Janeiro - RJ, 21310-310, Brasil",
+      "address": "Morro do Campinho (Complexo do Fubá) - Cascadura, Rio de Janeiro - RJ, 21310-310, Brasil",
       "neighborhood": "CASCADURA",
       "subNeighborhood": "",
       "locality": "MORRO DO CAMPINHO (COMPLEXO DO FUBA)",
@@ -127,7 +162,7 @@
       "locality": "BATAN",
       "latitude": -22.86244519,
       "longitude": -43.42516286,
-      "reason": "Operação policial",
+      "reason": "Ação policial",
       "policeAction": true,
       "agentPresence": true,
       "victims": []
@@ -151,7 +186,7 @@
       "id": "84f099d0-118d-4f82-8d5a-548ee6c7bfff",
       "documentNumber": 80349,
       "date": "2026-12-26T03:00:00.000Z",
-      "address": "Cidade de Deus, Rio de Janeiro - RJ, Brasil",
+      "address": "Cidade de Deus, Cidade de Deus - Rio de Janeiro - RJ, Brasil",
       "neighborhood": "CIDADE DE DEUS",
       "subNeighborhood": "",
       "locality": "CIDADE DE DEUS",
@@ -171,12 +206,12 @@
       "id": "632bada4-9871-4f1b-81b7-6aca8a3a16d2",
       "documentNumber": 80360,
       "date": "2026-12-26T00:00:00.000Z",
-      "address": "R. Latino Coelho Ac Automovel Club, 51 - Parque Paulista, Duque de Caxias - RJ, 25250-000, Brasil",
+      "address": "Av. Automóvel Clube, Parque Equitativa - Imbariê - Duque de Caxias - RJ, Brasil",
       "neighborhood": "IMBARIE",
       "subNeighborhood": "PARQUE EQUITATIVA",
       "locality": "",
-      "latitude": -22.6334594,
-      "longitude": -43.2631816,
+      "latitude": -22.633353433435705,
+      "longitude": -43.26103430950199,
       "reason": "Tentativa/Roubo",
       "policeAction": false,
       "agentPresence": true,
@@ -184,6 +219,10 @@
         {
           "situation": "Dead",
           "personType": "Civilian"
+        },
+        {
+          "situation": "Wounded",
+          "personType": "Agent"
         }
       ]
     },
@@ -277,7 +316,7 @@
       "locality": "Comunidade DO GUARDA (OU PARQUE UNIAO DE DEL CASTILHO)",
       "latitude": -22.8807534,
       "longitude": -43.2786469,
-      "reason": "Ação policial",
+      "reason": "Disputa",
       "policeAction": true,
       "agentPresence": true,
       "victims": []
@@ -286,8 +325,8 @@
       "id": "3ba76ea9-56d3-4638-93f9-1517f378b754",
       "documentNumber": 80345,
       "date": "2026-12-25T02:00:00.000Z",
-      "address": "Estr. Ari Schiavo - Japeri - RJ, 26445-325, Brasil",
-      "neighborhood": "NI",
+      "address": "Centro de Japeri - Japeri - RJ, 26445-325, Brasil",
+      "neighborhood": "CENTRO DE JAPERI",
       "subNeighborhood": "",
       "locality": "",
       "latitude": -22.64346694615855,
