@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T20:08:17.183Z",
+  "generatedAt": "2026-12-27T23:59:12.445Z",
   "source": {
     "name": "Instituto Fogo Cruzado",
     "url": "https://fogocruzado.org.br/",
@@ -10,8 +10,23 @@
     "state": "Rio de Janeiro",
     "retention": "Histórico acumulado desde a ativação"
   },
-  "count": 906,
+  "count": 908,
   "occurrences": [
+    {
+      "id": "88e92332-44b6-48a9-bc68-a25b293ca12b",
+      "documentNumber": 80369,
+      "date": "2026-12-27T17:37:00.000Z",
+      "address": "Morro da Congonha (Complexo do Cajueiro) - Madureira, Rio de Janeiro - RJ, 21360-201, Brasil",
+      "neighborhood": "MADUREIRA",
+      "subNeighborhood": "",
+      "locality": "MORRO DA CONGONHA (COMPLEXO DO CAJUEIRO)",
+      "latitude": -22.86285092,
+      "longitude": -43.33422047,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
     {
       "id": "f4ed425d-dcce-4bba-99aa-b7f89ce24088",
       "documentNumber": 80368,
@@ -82,7 +97,7 @@
       "locality": "Comunidade DO GUARDA (OU PARQUE UNIAO DE DEL CASTILHO)",
       "latitude": -22.8807534,
       "longitude": -43.2786469,
-      "reason": "Não identificado",
+      "reason": "Disputa",
       "policeAction": false,
       "agentPresence": false,
       "victims": []
@@ -360,7 +375,7 @@
       "id": "f402087b-529f-4d02-aad6-db24d542c028",
       "documentNumber": 80339,
       "date": "2026-12-25T00:01:00.000Z",
-      "address": "Vila Do Pinheiro - Maré, Rio de Janeiro - RJ, Brasil",
+      "address": "Vila Do Pinheiro (Complexo da Maré) - Maré, Rio de Janeiro - RJ, Brasil",
       "neighborhood": "MARE",
       "subNeighborhood": "",
       "locality": "VILA DO PINHEIRO (COMPLEXO DA MARE)",
@@ -475,6 +490,26 @@
       "policeAction": false,
       "agentPresence": false,
       "victims": []
+    },
+    {
+      "id": "4e557367-7bd5-4a2c-a7d8-b83f0119550d",
+      "documentNumber": 80336,
+      "date": "2026-12-24T00:10:00.000Z",
+      "address": "R. Solimões, Loteamento da Maré - Inoã, Maricá - RJ, 24943-610, Brasil",
+      "neighborhood": "INOA",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.90442030326384,
+      "longitude": -42.92674264268722,
+      "reason": "Disputa",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": [
+        {
+          "situation": "Dead",
+          "personType": "Civilian"
+        }
+      ]
     },
     {
       "id": "6b280245-265e-4439-8d47-094b786c37fd",
