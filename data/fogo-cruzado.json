@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T23:59:12.442Z",
+  "generatedAt": "2026-12-28T05:57:28.111Z",
   "source": {
     "name": "Instituto Fogo Cruzado",
     "url": "https://fogocruzado.org.br/",
@@ -10,7 +10,7 @@
     "coverage": "Municípios atendidos pelo Instituto Fogo Cruzado no estado",
     "days": 7
   },
-  "count": 63,
+  "count": 54,
   "lastUpdate": "2026-12-27T18:38:50-03:00",
   "occurrences": [
     {
@@ -904,164 +904,6 @@
           "personType": "Civilian"
         }
       ]
-    },
-    {
-      "id": "8c30bb40-1d2e-4495-aa43-cc4cd25036f3",
-      "documentNumber": 80283,
-      "date": "2026-12-20T22:00:00.000Z",
-      "address": "Morro do Chaves - Barros Filho, Rio de Janeiro - RJ, 21515-000, Brasil",
-      "neighborhood": "BARROS FILHO",
-      "subNeighborhood": "",
-      "locality": "MORRO DO CHAVES (COMPLEXO DA PEDREIRA)",
-      "latitude": -22.8336836,
-      "longitude": -43.3629504,
-      "reason": "Não identificado",
-      "policeAction": false,
-      "agentPresence": false,
-      "victims": []
-    },
-    {
-      "id": "b6cd02bf-10c9-4797-abba-5d2ae1b97d72",
-      "documentNumber": 80284,
-      "date": "2026-12-20T22:00:00.000Z",
-      "address": "Morro do Juramento - Vicente de Carvalho, Rio de Janeiro - RJ, Brasil",
-      "neighborhood": "VICENTE DE CARVALHO",
-      "subNeighborhood": "",
-      "locality": "MORRO DO JURAMENTO (COMPLEXO DO JURAMENTO)",
-      "latitude": -22.8627778,
-      "longitude": -43.3152778,
-      "reason": "Não identificado",
-      "policeAction": false,
-      "agentPresence": false,
-      "victims": []
-    },
-    {
-      "id": "a25bbd8a-5dd2-403f-ab41-c0c25700fc2b",
-      "documentNumber": 80282,
-      "date": "2026-12-20T21:00:00.000Z",
-      "address": "Estr. da Boiúna, Boiúna - Taquara, Rio de Janeiro - RJ, 22723-018, Brasil",
-      "neighborhood": "TAQUARA",
-      "subNeighborhood": "",
-      "locality": "BOIUNA",
-      "latitude": -22.909553628325206,
-      "longitude": -43.40716176403198,
-      "reason": "Não identificado",
-      "policeAction": false,
-      "agentPresence": false,
-      "victims": []
-    },
-    {
-      "id": "bf7324eb-1009-4183-ad4b-62d32c776617",
-      "documentNumber": 80279,
-      "date": "2026-12-20T15:50:00.000Z",
-      "address": "Cidade de Deus, Cidade de Deus, Rio de Janeiro - RJ, 22773-200, Brasil",
-      "neighborhood": "CIDADE DE DEUS",
-      "subNeighborhood": "",
-      "locality": "CIDADE DE DEUS",
-      "latitude": -22.95012991880426,
-      "longitude": -43.365573769281006,
-      "reason": "Não identificado",
-      "policeAction": false,
-      "agentPresence": false,
-      "victims": []
-    },
-    {
-      "id": "9b7e40d1-5cf5-4f74-8ec4-ad67719501f7",
-      "documentNumber": 80296,
-      "date": "2026-12-20T15:00:00.000Z",
-      "address": "Austin, Nova Iguaçu - RJ, Brasil",
-      "neighborhood": "AUSTIN",
-      "subNeighborhood": "",
-      "locality": "",
-      "latitude": -22.7212223,
-      "longitude": -43.5244344,
-      "reason": "Briga",
-      "policeAction": false,
-      "agentPresence": false,
-      "victims": [
-        {
-          "situation": "Dead",
-          "personType": "Civilian"
-        }
-      ]
-    },
-    {
-      "id": "0e4aeaeb-582d-4544-b27b-6c40930dbd52",
-      "documentNumber": 80277,
-      "date": "2026-12-20T12:30:00.000Z",
-      "address": "Comunidade da Guarda (Parque União) - Del Castilho, Rio de Janeiro - RJ, 20760-070, Brasil",
-      "neighborhood": "DEL CASTILHO",
-      "subNeighborhood": "",
-      "locality": "Comunidade DO GUARDA (OU PARQUE UNIAO DE DEL CASTILHO)",
-      "latitude": -22.8807534,
-      "longitude": -43.2786469,
-      "reason": "Não identificado",
-      "policeAction": false,
-      "agentPresence": false,
-      "victims": []
-    },
-    {
-      "id": "158128d9-0b59-4b45-8145-8eadc36b8313",
-      "documentNumber": 80275,
-      "date": "2026-12-20T07:00:00.000Z",
-      "address": "Avenida Governador Leonel de Moura Brizola, Corte 8 (Complexo da Mangueirinha) - Centenário, Duque de Caxias - RJ, Brasil",
-      "neighborhood": "CENTENARIO",
-      "subNeighborhood": "",
-      "locality": "CORTE 8 (COMPLEXO DA MANGUEIRINHA)",
-      "latitude": -22.7715553,
-      "longitude": -43.3067364,
-      "reason": "Ação policial",
-      "policeAction": true,
-      "agentPresence": true,
-      "victims": [
-        {
-          "situation": "Wounded",
-          "personType": "Agent"
-        },
-        {
-          "situation": "Dead",
-          "personType": "Civilian"
-        }
-      ]
-    },
-    {
-      "id": "99439722-7013-45fc-b67a-387759ac582e",
-      "documentNumber": 80274,
-      "date": "2026-12-20T05:20:00.000Z",
-      "address": "Comunidade Dourados - Cordovil, Rio de Janeiro - RJ, 21250-150, Brasil",
-      "neighborhood": "CORDOVIL",
-      "subNeighborhood": "",
-      "locality": "Comunidade DOURADOS",
-      "latitude": -22.82650326,
-      "longitude": -43.29951507,
-      "reason": "Disputa",
-      "policeAction": false,
-      "agentPresence": false,
-      "victims": [
-        {
-          "situation": "Dead",
-          "personType": "Civilian"
-        },
-        {
-          "situation": "Dead",
-          "personType": "Civilian"
-        }
-      ]
-    },
-    {
-      "id": "afe0d40a-b6ff-416d-a361-1b4a06db90a1",
-      "documentNumber": 80320,
-      "date": "2026-12-20T03:50:00.000Z",
-      "address": "Comunidade Massapê - Santa Cruz da Serra, Duque de Caxias - RJ, 25260-045, Brasil",
-      "neighborhood": "SANTA CRUZ DA SERRA",
-      "subNeighborhood": "",
-      "locality": "Comunidade MASSAPE",
-      "latitude": -22.6462544,
-      "longitude": -43.2730222,
-      "reason": "Não identificado",
-      "policeAction": false,
-      "agentPresence": false,
-      "victims": []
     }
   ]
 }
