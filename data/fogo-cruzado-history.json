@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T07:43:04.405Z",
+  "generatedAt": "2026-12-29T15:58:54.546Z",
   "source": {
     "name": "Instituto Fogo Cruzado",
     "url": "https://fogocruzado.org.br/",
@@ -10,8 +10,53 @@
     "state": "Rio de Janeiro",
     "retention": "Histórico acumulado desde a ativação"
   },
-  "count": 922,
+  "count": 926,
   "occurrences": [
+    {
+      "id": "1c0a3fb9-04ec-46b5-b89f-2e076ecca391",
+      "documentNumber": 80392,
+      "date": "2026-12-29T09:44:00.000Z",
+      "address": "Comunidade Fernao Cardim- Engenho de Dentro, Rio de Janeiro - RJ, 20771-020, Brasil",
+      "neighborhood": "ENGENHO DE DENTRO",
+      "subNeighborhood": "",
+      "locality": "Comunidade FERNAO CARDIM",
+      "latitude": -22.88555202,
+      "longitude": -43.28747901,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
+    {
+      "id": "505aa69b-cee4-487f-8fa1-295827f75e30",
+      "documentNumber": 80389,
+      "date": "2026-12-29T04:00:00.000Z",
+      "address": "Favelinha da Renascer (Chácara do Tanque) -R. da Chácara, Tanque, Rio de Janeiro - RJ, 22733-240, Brasil",
+      "neighborhood": "TANQUE",
+      "subNeighborhood": "",
+      "locality": "FAVELINHA DA RENASCER (OU CHACARA DO TANQUE)",
+      "latitude": -22.915481884129616,
+      "longitude": -43.36238198280335,
+      "reason": "Ação policial",
+      "policeAction": true,
+      "agentPresence": true,
+      "victims": []
+    },
+    {
+      "id": "44e28a2a-eab7-4766-8465-e5be459cd54e",
+      "documentNumber": 80390,
+      "date": "2026-12-28T22:00:00.000Z",
+      "address": "Jardim Olavo Bilac, Duque de Caxias - RJ, 25035-755, Brasil",
+      "neighborhood": "OLAVO BILAC",
+      "subNeighborhood": "JARDIM OLAVO BILAC",
+      "locality": "",
+      "latitude": -22.761236,
+      "longitude": -43.3222553,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
     {
       "id": "7cd51d83-2f1f-4f11-ba34-65c77c494b2e",
       "documentNumber": 80387,
@@ -141,6 +186,26 @@
       "policeAction": false,
       "agentPresence": false,
       "victims": []
+    },
+    {
+      "id": "00a2e271-2a90-4e15-b3db-480c03f7cc19",
+      "documentNumber": 80393,
+      "date": "2026-12-28T00:00:00.000Z",
+      "address": "Cidade de Deus - Cidade de Deus, Rio de Janeiro - RJ, 22775-740, Brasil",
+      "neighborhood": "CIDADE DE DEUS",
+      "subNeighborhood": "",
+      "locality": "CIDADE DE DEUS",
+      "latitude": -22.9465337,
+      "longitude": -43.3697151,
+      "reason": "Ação policial",
+      "policeAction": true,
+      "agentPresence": true,
+      "victims": [
+        {
+          "situation": "Dead",
+          "personType": "Civilian"
+        }
+      ]
     },
     {
       "id": "ff3cbfe2-1fa5-4ff8-bf54-bbc6ab592d38",
