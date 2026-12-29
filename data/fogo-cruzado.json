@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T15:58:54.544Z",
+  "generatedAt": "2026-12-29T22:07:10.225Z",
   "source": {
     "name": "Instituto Fogo Cruzado",
     "url": "https://fogocruzado.org.br/",
@@ -10,9 +10,69 @@
     "coverage": "Municípios atendidos pelo Instituto Fogo Cruzado no estado",
     "days": 7
   },
-  "count": 61,
-  "lastUpdate": "2026-12-29T12:54:57-03:00",
+  "count": 66,
+  "lastUpdate": "2026-12-29T19:04:34-03:00",
   "occurrences": [
+    {
+      "id": "6e1eeb02-7049-4088-8c76-5d5abb467af0",
+      "documentNumber": 80400,
+      "date": "2026-12-29T17:50:00.000Z",
+      "address": "Quitungo-Guaporé - Brás de Pina, Rio de Janeiro - RJ, 21215-510, Brasil",
+      "neighborhood": "BRAS DE PINA",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.835,
+      "longitude": -43.300278,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
+    {
+      "id": "4ff8bd7e-1815-4ef2-94ce-6ca55c0115cd",
+      "documentNumber": 80399,
+      "date": "2026-12-29T16:00:00.000Z",
+      "address": "Quitungo-Guaporé - Brás de Pina, Rio de Janeiro - RJ, 21215-510, Brasil",
+      "neighborhood": "BRAS DE PINA",
+      "subNeighborhood": "",
+      "locality": "QUITUNGO-GUAPORE",
+      "latitude": -22.835,
+      "longitude": -43.300278,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
+    {
+      "id": "7593a640-e5fe-41f0-bb37-1d2168ae8578",
+      "documentNumber": 80396,
+      "date": "2026-12-29T13:15:00.000Z",
+      "address": "Gardênia Azul, Rio de Janeiro - RJ, Brasil",
+      "neighborhood": "GARDENIA AZUL",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.9582037,
+      "longitude": -43.3529536,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
+    {
+      "id": "15871b42-649a-44df-bf90-6c5bd55c763b",
+      "documentNumber": 80398,
+      "date": "2026-12-29T11:30:00.000Z",
+      "address": "Águia de Ouro - Inhaúma, Rio de Janeiro - RJ, 20765-523, Brasil",
+      "neighborhood": "INHAUMA",
+      "subNeighborhood": "",
+      "locality": "Comunidade AGUIA DE OURO",
+      "latitude": -22.87972706,
+      "longitude": -43.28136988,
+      "reason": "Disputa",
+      "policeAction": true,
+      "agentPresence": true,
+      "victims": []
+    },
     {
       "id": "1c0a3fb9-04ec-46b5-b89f-2e076ecca391",
       "documentNumber": 80392,
@@ -41,6 +101,21 @@
       "reason": "Ação policial",
       "policeAction": true,
       "agentPresence": true,
+      "victims": []
+    },
+    {
+      "id": "fbfdfbcf-6f84-468c-9134-cbea5db98d5c",
+      "documentNumber": 80397,
+      "date": "2026-12-29T03:00:00.000Z",
+      "address": "Avenida Prefeito Ivan Mundim - Maricá, RJ, Brasil",
+      "neighborhood": "CENTRO",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.9381197,
+      "longitude": -42.8292211,
+      "reason": "Tentativa/Roubo",
+      "policeAction": false,
+      "agentPresence": false,
       "victims": []
     },
     {
