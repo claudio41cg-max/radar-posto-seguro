@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T00:38:33.077Z",
+  "generatedAt": "2026-12-29T07:43:04.405Z",
   "source": {
     "name": "Instituto Fogo Cruzado",
     "url": "https://fogocruzado.org.br/",
@@ -10,8 +10,23 @@
     "state": "Rio de Janeiro",
     "retention": "Histórico acumulado desde a ativação"
   },
-  "count": 920,
+  "count": 922,
   "occurrences": [
+    {
+      "id": "7cd51d83-2f1f-4f11-ba34-65c77c494b2e",
+      "documentNumber": 80387,
+      "date": "2026-12-28T21:15:00.000Z",
+      "address": "Comunidade do Muquiço - Guadalupe, Rio de Janeiro - RJ, 21670-220, Brasil",
+      "neighborhood": "GUADALUPE",
+      "subNeighborhood": "",
+      "locality": "Comunidade DO MUQUICO",
+      "latitude": -22.84999622,
+      "longitude": -43.37689349,
+      "reason": "Disputa",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
     {
       "id": "fa8a6a4f-33fc-4ca4-84ac-60b50c60459e",
       "documentNumber": 80386,
@@ -26,6 +41,26 @@
       "policeAction": false,
       "agentPresence": false,
       "victims": []
+    },
+    {
+      "id": "28fad7a8-971a-4fa7-9d91-34877f55cb53",
+      "documentNumber": 80388,
+      "date": "2026-12-28T18:00:00.000Z",
+      "address": "Comunidade Fernão Cardim - Engenho de Dentro, Rio de Janeiro - RJ, 20771-020, Brasil",
+      "neighborhood": "ENGENHO DE DENTRO",
+      "subNeighborhood": "",
+      "locality": "Comunidade FERNAO CARDIM",
+      "latitude": -22.88555202,
+      "longitude": -43.28747901,
+      "reason": "Ação policial",
+      "policeAction": true,
+      "agentPresence": true,
+      "victims": [
+        {
+          "situation": "Dead",
+          "personType": "Civilian"
+        }
+      ]
     },
     {
       "id": "18248a76-e813-4777-a63f-20b9f947833b",
