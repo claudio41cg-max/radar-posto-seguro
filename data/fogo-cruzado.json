@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T16:15:42.579Z",
+  "generatedAt": "2026-12-29T00:38:33.075Z",
   "source": {
     "name": "Instituto Fogo Cruzado",
     "url": "https://fogocruzado.org.br/",
@@ -10,9 +10,89 @@
     "coverage": "Municípios atendidos pelo Instituto Fogo Cruzado no estado",
     "days": 7
   },
-  "count": 59,
-  "lastUpdate": "2026-12-28T08:18:48-03:00",
+  "count": 55,
+  "lastUpdate": "2026-12-28T20:24:15-03:00",
   "occurrences": [
+    {
+      "id": "fa8a6a4f-33fc-4ca4-84ac-60b50c60459e",
+      "documentNumber": 80386,
+      "date": "2026-12-28T19:00:00.000Z",
+      "address": "Quitungo-Guaporé - Brás de Pina, Rio de Janeiro - RJ, 21215-510, Brasil",
+      "neighborhood": "BRAS DE PINA",
+      "subNeighborhood": "",
+      "locality": "QUITUNGO-GUAPORE",
+      "latitude": -22.835,
+      "longitude": -43.300278,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
+    {
+      "id": "18248a76-e813-4777-a63f-20b9f947833b",
+      "documentNumber": 80384,
+      "date": "2026-12-28T17:22:00.000Z",
+      "address": "Rua do Arquiteto - Recreio dos Bandeirantes, Rio de Janeiro - RJ, 22795-565, Brasil",
+      "neighborhood": "RECREIO DOS BANDEIRANTES",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -23.025481621778834,
+      "longitude": -43.484056944774785,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
+    {
+      "id": "3fbf100a-1f4f-4719-8ed9-bfb3d0b17111",
+      "documentNumber": 80383,
+      "date": "2026-12-28T16:00:00.000Z",
+      "address": "Estrada Marechal Miguel Salazar Mendes de Moraes - Cidade de Deus, Rio de Janeiro - RJ, 22770-334, Brasil",
+      "neighborhood": "CIDADE DE DEUS",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.9453722,
+      "longitude": -43.3636165,
+      "reason": "Ação policial",
+      "policeAction": true,
+      "agentPresence": true,
+      "victims": [
+        {
+          "situation": "Dead",
+          "personType": "Civilian"
+        }
+      ]
+    },
+    {
+      "id": "405f3e21-2d0e-4319-bc2b-4942e409b7d5",
+      "documentNumber": 80380,
+      "date": "2026-12-28T15:23:00.000Z",
+      "address": "Comunidade Fernão Cardim - Engenho de Dentro, Rio de Janeiro - RJ, 20771-020, Brasil",
+      "neighborhood": "ENGENHO DE DENTRO",
+      "subNeighborhood": "",
+      "locality": "Comunidade FERNAO CARDIM",
+      "latitude": -22.88555202,
+      "longitude": -43.28747901,
+      "reason": "Disputa",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
+    {
+      "id": "c0fb7979-6074-4ae3-b74f-7227f963452d",
+      "documentNumber": 80382,
+      "date": "2026-12-28T09:00:00.000Z",
+      "address": "Comunidade do Muquiço - Deodoro, Rio de Janeiro - RJ, 21670-220, Brasil",
+      "neighborhood": "DEODORO",
+      "subNeighborhood": "",
+      "locality": "Comunidade DO MUQUICO",
+      "latitude": -22.8505389,
+      "longitude": -43.3800135,
+      "reason": "Ação policial",
+      "policeAction": true,
+      "agentPresence": true,
+      "victims": []
+    },
     {
       "id": "7a242390-bd3c-482b-b317-28bf70309062",
       "documentNumber": 80373,
@@ -83,10 +163,30 @@
       "locality": "Comunidade DO MUQUICO",
       "latitude": -22.8505389,
       "longitude": -43.3800135,
-      "reason": "Não identificado",
+      "reason": "Disputa",
       "policeAction": false,
       "agentPresence": false,
       "victims": []
+    },
+    {
+      "id": "fb7dfbb2-8100-45bb-8172-82249d4e2a0d",
+      "documentNumber": 80385,
+      "date": "2026-12-27T20:00:00.000Z",
+      "address": "Jacutinga, Mesquita - RJ, Brasil",
+      "neighborhood": "JACUTINGA",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.7718503,
+      "longitude": -43.4175078,
+      "reason": "Homicidio/Tentativa",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": [
+        {
+          "situation": "Dead",
+          "personType": "Civilian"
+        }
+      ]
     },
     {
       "id": "88e92332-44b6-48a9-bc68-a25b293ca12b",
@@ -117,6 +217,26 @@
       "policeAction": false,
       "agentPresence": false,
       "victims": []
+    },
+    {
+      "id": "d31a65e7-c7c9-494c-95af-40f3b9582f9c",
+      "documentNumber": 80381,
+      "date": "2026-12-27T12:00:00.000Z",
+      "address": "Praia Itaipu - Itaipu, Niterói - RJ, 24340-005, Brasil",
+      "neighborhood": "ITAIPU",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.970861152010862,
+      "longitude": -43.04586707250184,
+      "reason": "Ação policial",
+      "policeAction": true,
+      "agentPresence": true,
+      "victims": [
+        {
+          "situation": "Wounded",
+          "personType": "Civilian"
+        }
+      ]
     },
     {
       "id": "5c5ab8b9-cd83-4a49-ae7f-b88db8a68cc7",
@@ -783,199 +903,6 @@
       "victims": [
         {
           "situation": "Dead",
-          "personType": "Civilian"
-        }
-      ]
-    },
-    {
-      "id": "760bbac4-418f-4fff-9fe1-c6cdeae4f93f",
-      "documentNumber": 80298,
-      "date": "2026-12-21T22:45:00.000Z",
-      "address": "Comunidade do Guandu - Santa Terezinha - Guandu, Japeri - RJ, 26420-130, Brasil",
-      "neighborhood": "GUANDU",
-      "subNeighborhood": "SANTA TEREZINHA",
-      "locality": "Comunidade DO GUANDU",
-      "latitude": -22.685739679174677,
-      "longitude": -43.63457797580493,
-      "reason": "Não identificado",
-      "policeAction": false,
-      "agentPresence": false,
-      "victims": []
-    },
-    {
-      "id": "f4300ba4-4121-4322-88d3-10a97591fc79",
-      "documentNumber": 80297,
-      "date": "2026-12-21T19:40:00.000Z",
-      "address": "Comunidade Massapê - Santa Cruz da Serra, Duque de Caxias - RJ, Brasil",
-      "neighborhood": "SANTA CRUZ DA SERRA",
-      "subNeighborhood": "",
-      "locality": "Comunidade MASSAPE",
-      "latitude": -22.64437658848786,
-      "longitude": -43.27378513465577,
-      "reason": "Disputa",
-      "policeAction": false,
-      "agentPresence": false,
-      "victims": []
-    },
-    {
-      "id": "5e3d9a63-8dfe-413b-84c6-d463014cafde",
-      "documentNumber": 80292,
-      "date": "2026-12-21T19:10:00.000Z",
-      "address": "Comunidade Dourados e Tinta - Cordovil, Rio de Janeiro - RJ, 21250-150, Brasil",
-      "neighborhood": "CORDOVIL",
-      "subNeighborhood": "",
-      "locality": "Comunidade DOURADOS",
-      "latitude": -22.82650326,
-      "longitude": -43.29951507,
-      "reason": "Não identificado",
-      "policeAction": false,
-      "agentPresence": false,
-      "victims": []
-    },
-    {
-      "id": "d727721e-8316-4645-8a7d-6c0b3c6b75c1",
-      "documentNumber": 80294,
-      "date": "2026-12-21T18:00:00.000Z",
-      "address": "Comunidade do Cação - Brisa Mar, Itaguaí - RJ, 23825-590, Brasil",
-      "neighborhood": "BRISA MAR",
-      "subNeighborhood": "",
-      "locality": "COMUNIDADE DO CACAO",
-      "latitude": -22.883551415347565,
-      "longitude": -43.818262905081816,
-      "reason": "Ação policial",
-      "policeAction": true,
-      "agentPresence": true,
-      "victims": [
-        {
-          "situation": "Wounded",
-          "personType": "Civilian"
-        }
-      ]
-    },
-    {
-      "id": "296439da-d6cc-4caf-910d-b07556a107c0",
-      "documentNumber": 80290,
-      "date": "2026-12-21T17:30:00.000Z",
-      "address": "Cidade de Deus, Rio de Janeiro - RJ, Brasil",
-      "neighborhood": "CIDADE DE DEUS",
-      "subNeighborhood": "",
-      "locality": "",
-      "latitude": -22.9465337,
-      "longitude": -43.3697151,
-      "reason": "Não identificado",
-      "policeAction": false,
-      "agentPresence": false,
-      "victims": []
-    },
-    {
-      "id": "80b3cf0b-d3c5-49ac-848f-e8b341690005",
-      "documentNumber": 80287,
-      "date": "2026-12-21T10:00:00.000Z",
-      "address": "Praça Seca, Rio de Janeiro - RJ, 21321-801, Brasil",
-      "neighborhood": "PRACA SECA",
-      "subNeighborhood": "",
-      "locality": "",
-      "latitude": -22.900063719826846,
-      "longitude": -43.3538983674591,
-      "reason": "Não identificado",
-      "policeAction": false,
-      "agentPresence": false,
-      "victims": []
-    },
-    {
-      "id": "c0db438d-5408-4ccd-a128-83b125ebd53a",
-      "documentNumber": 80288,
-      "date": "2026-12-21T10:00:00.000Z",
-      "address": "Estrada do Cafundá - Tanque, Rio de Janeiro - RJ, Brasil",
-      "neighborhood": "TANQUE",
-      "subNeighborhood": "",
-      "locality": "",
-      "latitude": -22.9142357,
-      "longitude": -43.3729282,
-      "reason": "Homicidio/Tentativa",
-      "policeAction": false,
-      "agentPresence": false,
-      "victims": [
-        {
-          "situation": "Wounded",
-          "personType": "Civilian"
-        },
-        {
-          "situation": "Wounded",
-          "personType": "Civilian"
-        }
-      ]
-    },
-    {
-      "id": "72022f45-10eb-4989-9e06-a53c64f24efa",
-      "documentNumber": 80286,
-      "date": "2026-12-21T09:00:00.000Z",
-      "address": "Favelinha da Renascer (Ou Chacara do Tanque) - Tanque, Rio de Janeiro - RJ, 22733-240, Brasil",
-      "neighborhood": "TANQUE",
-      "subNeighborhood": "",
-      "locality": "FAVELINHA DA RENASCER (OU CHACARA DO TANQUE)",
-      "latitude": -22.915556,
-      "longitude": -43.3625,
-      "reason": "Não identificado",
-      "policeAction": false,
-      "agentPresence": false,
-      "victims": []
-    },
-    {
-      "id": "d30b8446-1010-47b6-951f-8a113b20c88d",
-      "documentNumber": 80322,
-      "date": "2026-12-21T06:32:00.000Z",
-      "address": "Pavuna, Rio de Janeiro - RJ, Brasil",
-      "neighborhood": "PAVUNA",
-      "subNeighborhood": "",
-      "locality": "",
-      "latitude": -22.8112771,
-      "longitude": -43.36253320000001,
-      "reason": "Não identificado",
-      "policeAction": false,
-      "agentPresence": false,
-      "victims": []
-    },
-    {
-      "id": "18c78b31-2189-47b6-9a67-f64552333f80",
-      "documentNumber": 80293,
-      "date": "2026-12-21T02:30:00.000Z",
-      "address": "Estr. de Madureira - Jardim Nova Era, Nova Era - Nova Iguaçu - RJ, 26265-090, Brasil",
-      "neighborhood": "NOVA ERA",
-      "subNeighborhood": "JARDIM NOVA ERA",
-      "locality": "",
-      "latitude": -22.768008921160522,
-      "longitude": -43.505573908003996,
-      "reason": "Tentativa/Roubo",
-      "policeAction": false,
-      "agentPresence": true,
-      "victims": [
-        {
-          "situation": "Wounded",
-          "personType": "Civilian"
-        },
-        {
-          "situation": "Dead",
-          "personType": "Civilian"
-        }
-      ]
-    },
-    {
-      "id": "b82f694c-91b7-45eb-9953-ce21f28d94ad",
-      "documentNumber": 80335,
-      "date": "2026-12-21T02:00:00.000Z",
-      "address": "R. Haddock Lobo - Tijuca, Rio de Janeiro - RJ, 20260-141, Brasil",
-      "neighborhood": "TIJUCA",
-      "subNeighborhood": "",
-      "locality": "",
-      "latitude": -22.920650801853952,
-      "longitude": -43.217110047885136,
-      "reason": "Tentativa/Roubo",
-      "policeAction": false,
-      "agentPresence": true,
-      "victims": [
-        {
-          "situation": "Wounded",
           "personType": "Civilian"
         }
       ]
