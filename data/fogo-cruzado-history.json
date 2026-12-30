@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T17:34:18.532Z",
+  "generatedAt": "2026-12-30T22:54:49.666Z",
   "source": {
     "name": "Instituto Fogo Cruzado",
     "url": "https://fogocruzado.org.br/",
@@ -10,8 +10,23 @@
     "state": "Rio de Janeiro",
     "retention": "Histórico acumulado desde a ativação"
   },
-  "count": 939,
+  "count": 943,
   "occurrences": [
+    {
+      "id": "5a9fb492-5d4d-44f7-8a78-4c18c67303c3",
+      "documentNumber": 80415,
+      "date": "2026-12-30T18:00:00.000Z",
+      "address": "Comunidade Fernão Cardim - Engenho de Dentro, Rio de Janeiro - RJ, 20771-020, Brasil",
+      "neighborhood": "ENGENHO DE DENTRO",
+      "subNeighborhood": "",
+      "locality": "Comunidade FERNAO CARDIM",
+      "latitude": -22.88555202,
+      "longitude": -43.28747901,
+      "reason": "Disputa",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
     {
       "id": "c8603587-8ff2-4a46-ab0d-1413dcb0144c",
       "documentNumber": 80408,
@@ -106,6 +121,30 @@
       "policeAction": true,
       "agentPresence": true,
       "victims": [
+        {
+          "situation": "Wounded",
+          "personType": "Civilian"
+        }
+      ]
+    },
+    {
+      "id": "998412f3-e143-4acd-9bfb-0f96a3f9d6d0",
+      "documentNumber": 80412,
+      "date": "2026-12-29T16:45:00.000Z",
+      "address": "Rua Profa. Edna Côrte Silveira, Comunidade do Terreirão - Recreio dos Bandeirantes, Rio de Janeiro - RJ, 22795-150, Brasil",
+      "neighborhood": "RECREIO DOS BANDEIRANTES",
+      "subNeighborhood": "",
+      "locality": "Comunidade DO TERREIRAO",
+      "latitude": -23.025771869520675,
+      "longitude": -43.477004245933834,
+      "reason": "Homicidio/Tentativa",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": [
+        {
+          "situation": "Dead",
+          "personType": "Civilian"
+        },
         {
           "situation": "Wounded",
           "personType": "Civilian"
@@ -328,6 +367,21 @@
       "victims": []
     },
     {
+      "id": "ea6b8b1f-59b3-45bf-a64b-700645432950",
+      "documentNumber": 80414,
+      "date": "2026-12-28T16:30:00.000Z",
+      "address": "Catiri - Bangu, Rio de Janeiro - RJ, 21863-010, Brasil",
+      "neighborhood": "BANGU",
+      "subNeighborhood": "",
+      "locality": "CATIRI",
+      "latitude": -22.85319795,
+      "longitude": -43.47059105,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
+    {
       "id": "3fbf100a-1f4f-4719-8ed9-bfb3d0b17111",
       "documentNumber": 80383,
       "date": "2026-12-28T16:00:00.000Z",
@@ -467,6 +521,21 @@
       "locality": "Comunidade DO MUQUICO",
       "latitude": -22.8505389,
       "longitude": -43.3800135,
+      "reason": "Disputa",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
+    {
+      "id": "9a56a8ae-10b2-4ab9-88c5-06a5bc8d196b",
+      "documentNumber": 80413,
+      "date": "2026-12-27T21:00:00.000Z",
+      "address": "Catiri - Bangu, Rio de Janeiro - RJ, 21863-010, Brasil",
+      "neighborhood": "BANGU",
+      "subNeighborhood": "",
+      "locality": "CATIRI",
+      "latitude": -22.85319795,
+      "longitude": -43.47059105,
       "reason": "Disputa",
       "policeAction": false,
       "agentPresence": false,
