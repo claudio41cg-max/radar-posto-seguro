@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T22:07:10.228Z",
+  "generatedAt": "2026-12-30T02:38:26.265Z",
   "source": {
     "name": "Instituto Fogo Cruzado",
     "url": "https://fogocruzado.org.br/",
@@ -10,8 +10,28 @@
     "state": "Rio de Janeiro",
     "retention": "Histórico acumulado desde a ativação"
   },
-  "count": 931,
+  "count": 936,
   "occurrences": [
+    {
+      "id": "1ae41487-e03b-4a61-a4c7-af8f11fe7d47",
+      "documentNumber": 80406,
+      "date": "2026-12-29T20:00:00.000Z",
+      "address": "Largo da Penha - Penha, Rio de Janeiro - RJ, Brasil",
+      "neighborhood": "PENHA",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.8450747,
+      "longitude": -43.2777553,
+      "reason": "Ação policial",
+      "policeAction": true,
+      "agentPresence": true,
+      "victims": [
+        {
+          "situation": "Dead",
+          "personType": "Civilian"
+        }
+      ]
+    },
     {
       "id": "6e1eeb02-7049-4088-8c76-5d5abb467af0",
       "documentNumber": 80400,
@@ -28,9 +48,44 @@
       "victims": []
     },
     {
+      "id": "c558b129-c8dd-4d8a-8dec-a83d69185f63",
+      "documentNumber": 80405,
+      "date": "2026-12-29T17:00:00.000Z",
+      "address": "Morro da Palmeira - Centro, Belford Roxo - RJ, 26112-190, Brasil",
+      "neighborhood": "CENTRO",
+      "subNeighborhood": "",
+      "locality": "MORRO DA PALMEIRA",
+      "latitude": -22.75569518,
+      "longitude": -43.40391706,
+      "reason": "Ação policial",
+      "policeAction": true,
+      "agentPresence": true,
+      "victims": [
+        {
+          "situation": "Wounded",
+          "personType": "Civilian"
+        }
+      ]
+    },
+    {
       "id": "4ff8bd7e-1815-4ef2-94ce-6ca55c0115cd",
       "documentNumber": 80399,
       "date": "2026-12-29T16:00:00.000Z",
+      "address": "Quitungo-Guaporé - Brás de Pina, Rio de Janeiro - RJ, 21215-510, Brasil",
+      "neighborhood": "BRAS DE PINA",
+      "subNeighborhood": "",
+      "locality": "QUITUNGO-GUAPORE",
+      "latitude": -22.835,
+      "longitude": -43.300278,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
+    {
+      "id": "6f89aac5-0de3-43d7-ba01-8d2e880e0896",
+      "documentNumber": 80401,
+      "date": "2026-12-29T15:00:00.000Z",
       "address": "Quitungo-Guaporé - Brás de Pina, Rio de Janeiro - RJ, 21215-510, Brasil",
       "neighborhood": "BRAS DE PINA",
       "subNeighborhood": "",
@@ -55,6 +110,36 @@
       "reason": "Não identificado",
       "policeAction": false,
       "agentPresence": false,
+      "victims": []
+    },
+    {
+      "id": "04d09823-b185-41da-b523-44dd5c81f6e3",
+      "documentNumber": 80404,
+      "date": "2026-12-29T13:00:00.000Z",
+      "address": "RJ-104, Comunidade do Brejal - Bom Retiro, São Gonçalo - RJ, 24722-322, Brasil",
+      "neighborhood": "BOM RETIRO",
+      "subNeighborhood": "",
+      "locality": "Comunidade DO BREJAL",
+      "latitude": -22.799406822290873,
+      "longitude": -42.95947525050964,
+      "reason": "Ação policial",
+      "policeAction": true,
+      "agentPresence": true,
+      "victims": []
+    },
+    {
+      "id": "8758cc37-49f2-4cb6-afe6-5d45f3931cb8",
+      "documentNumber": 80402,
+      "date": "2026-12-29T12:30:00.000Z",
+      "address": "Babilônia - Leme, Rio de Janeiro - RJ, 22010-060, Brasil",
+      "neighborhood": "LEME",
+      "subNeighborhood": "",
+      "locality": "BABILONIA",
+      "latitude": -22.95851046,
+      "longitude": -43.1704813,
+      "reason": "Ação policial",
+      "policeAction": true,
+      "agentPresence": true,
       "victims": []
     },
     {

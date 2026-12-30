@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T22:07:10.225Z",
+  "generatedAt": "2026-12-30T02:38:26.262Z",
   "source": {
     "name": "Instituto Fogo Cruzado",
     "url": "https://fogocruzado.org.br/",
@@ -10,9 +10,29 @@
     "coverage": "Municípios atendidos pelo Instituto Fogo Cruzado no estado",
     "days": 7
   },
-  "count": 66,
-  "lastUpdate": "2026-12-29T19:04:34-03:00",
+  "count": 63,
+  "lastUpdate": "2026-12-29T22:37:10-03:00",
   "occurrences": [
+    {
+      "id": "1ae41487-e03b-4a61-a4c7-af8f11fe7d47",
+      "documentNumber": 80406,
+      "date": "2026-12-29T20:00:00.000Z",
+      "address": "Largo da Penha - Penha, Rio de Janeiro - RJ, Brasil",
+      "neighborhood": "PENHA",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.8450747,
+      "longitude": -43.2777553,
+      "reason": "Ação policial",
+      "policeAction": true,
+      "agentPresence": true,
+      "victims": [
+        {
+          "situation": "Dead",
+          "personType": "Civilian"
+        }
+      ]
+    },
     {
       "id": "6e1eeb02-7049-4088-8c76-5d5abb467af0",
       "documentNumber": 80400,
@@ -29,9 +49,44 @@
       "victims": []
     },
     {
+      "id": "c558b129-c8dd-4d8a-8dec-a83d69185f63",
+      "documentNumber": 80405,
+      "date": "2026-12-29T17:00:00.000Z",
+      "address": "Morro da Palmeira - Centro, Belford Roxo - RJ, 26112-190, Brasil",
+      "neighborhood": "CENTRO",
+      "subNeighborhood": "",
+      "locality": "MORRO DA PALMEIRA",
+      "latitude": -22.75569518,
+      "longitude": -43.40391706,
+      "reason": "Ação policial",
+      "policeAction": true,
+      "agentPresence": true,
+      "victims": [
+        {
+          "situation": "Wounded",
+          "personType": "Civilian"
+        }
+      ]
+    },
+    {
       "id": "4ff8bd7e-1815-4ef2-94ce-6ca55c0115cd",
       "documentNumber": 80399,
       "date": "2026-12-29T16:00:00.000Z",
+      "address": "Quitungo-Guaporé - Brás de Pina, Rio de Janeiro - RJ, 21215-510, Brasil",
+      "neighborhood": "BRAS DE PINA",
+      "subNeighborhood": "",
+      "locality": "QUITUNGO-GUAPORE",
+      "latitude": -22.835,
+      "longitude": -43.300278,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
+    {
+      "id": "6f89aac5-0de3-43d7-ba01-8d2e880e0896",
+      "documentNumber": 80401,
+      "date": "2026-12-29T15:00:00.000Z",
       "address": "Quitungo-Guaporé - Brás de Pina, Rio de Janeiro - RJ, 21215-510, Brasil",
       "neighborhood": "BRAS DE PINA",
       "subNeighborhood": "",
@@ -56,6 +111,36 @@
       "reason": "Não identificado",
       "policeAction": false,
       "agentPresence": false,
+      "victims": []
+    },
+    {
+      "id": "04d09823-b185-41da-b523-44dd5c81f6e3",
+      "documentNumber": 80404,
+      "date": "2026-12-29T13:00:00.000Z",
+      "address": "RJ-104, Comunidade do Brejal - Bom Retiro, São Gonçalo - RJ, 24722-322, Brasil",
+      "neighborhood": "BOM RETIRO",
+      "subNeighborhood": "",
+      "locality": "Comunidade DO BREJAL",
+      "latitude": -22.799406822290873,
+      "longitude": -42.95947525050964,
+      "reason": "Ação policial",
+      "policeAction": true,
+      "agentPresence": true,
+      "victims": []
+    },
+    {
+      "id": "8758cc37-49f2-4cb6-afe6-5d45f3931cb8",
+      "documentNumber": 80402,
+      "date": "2026-12-29T12:30:00.000Z",
+      "address": "Babilônia - Leme, Rio de Janeiro - RJ, 22010-060, Brasil",
+      "neighborhood": "LEME",
+      "subNeighborhood": "",
+      "locality": "BABILONIA",
+      "latitude": -22.95851046,
+      "longitude": -43.1704813,
+      "reason": "Ação policial",
+      "policeAction": true,
+      "agentPresence": true,
       "victims": []
     },
     {
@@ -939,141 +1024,6 @@
       "longitude": -43.36437285916901,
       "reason": "Briga",
       "policeAction": false,
-      "agentPresence": true,
-      "victims": [
-        {
-          "situation": "Dead",
-          "personType": "Civilian"
-        }
-      ]
-    },
-    {
-      "id": "e5d87e1f-490f-43aa-a337-a23d40b5a26e",
-      "documentNumber": 80309,
-      "date": "2026-12-22T21:35:00.000Z",
-      "address": "Comunidade 5 Bocas (Complexo de Israel) - Brás de Pina, Rio de Janeiro - RJ, 21863-710, Brasil",
-      "neighborhood": "BRAS DE PINA",
-      "subNeighborhood": "",
-      "locality": "Comunidade 5 BOCAS (COMPLEXO DE ISRAEL)",
-      "latitude": -22.82247302,
-      "longitude": -43.28508894,
-      "reason": "Não identificado",
-      "policeAction": false,
-      "agentPresence": false,
-      "victims": []
-    },
-    {
-      "id": "12088d9a-49eb-437a-946c-de0a117f6e5e",
-      "documentNumber": 80311,
-      "date": "2026-12-22T20:20:00.000Z",
-      "address": "Gramacho, Duque de Caxias - RJ, Brasil",
-      "neighborhood": "GRAMACHO",
-      "subNeighborhood": "",
-      "locality": "",
-      "latitude": -22.7523096,
-      "longitude": -43.2739077,
-      "reason": "Não identificado",
-      "policeAction": false,
-      "agentPresence": false,
-      "victims": []
-    },
-    {
-      "id": "66b14719-f1a6-4c91-809c-527fc3f40f72",
-      "documentNumber": 80310,
-      "date": "2026-12-22T16:00:00.000Z",
-      "address": "Cabral, Nilópolis - RJ, Brasil",
-      "neighborhood": "CABRAL",
-      "subNeighborhood": "",
-      "locality": "",
-      "latitude": -22.8218951,
-      "longitude": -43.4181607,
-      "reason": "Ação policial",
-      "policeAction": true,
-      "agentPresence": true,
-      "victims": []
-    },
-    {
-      "id": "19b21ea5-1ce9-443b-8b96-cd26b793218f",
-      "documentNumber": 80306,
-      "date": "2026-12-22T12:00:00.000Z",
-      "address": "Estrada de Botafogo, Complexo da Pedreira - Costa Barros, Rio de Janeiro - RJ, Brasil",
-      "neighborhood": "COSTA BARROS",
-      "subNeighborhood": "",
-      "locality": "COMPLEXO DA PEDREIRA",
-      "latitude": -22.8213538,
-      "longitude": -43.366417,
-      "reason": "Ação policial",
-      "policeAction": true,
-      "agentPresence": true,
-      "victims": []
-    },
-    {
-      "id": "f1ecfc45-cf43-4299-a2dd-9b4603d1b0b4",
-      "documentNumber": 80303,
-      "date": "2026-12-22T06:00:00.000Z",
-      "address": "Babilonia, Leme, Rio de Janeiro - RJ, 22010-060, Brasil",
-      "neighborhood": "LEME",
-      "subNeighborhood": "",
-      "locality": "BABILONIA",
-      "latitude": -22.960443,
-      "longitude": -43.170702,
-      "reason": "Disputa",
-      "policeAction": false,
-      "agentPresence": false,
-      "victims": []
-    },
-    {
-      "id": "0fe061ea-8f71-4fbf-a6eb-29be1d75921c",
-      "documentNumber": 80300,
-      "date": "2026-12-22T05:26:00.000Z",
-      "address": "Morro da Primavera  - Cavalcanti, Rio de Janeiro - RJ, 21370-280, Brasil",
-      "neighborhood": "CAVALCANTI",
-      "subNeighborhood": "",
-      "locality": "MORRO DA PRIMAVERA",
-      "latitude": -22.86902669,
-      "longitude": -43.31696145,
-      "reason": "Ação policial",
-      "policeAction": true,
-      "agentPresence": true,
-      "victims": [
-        {
-          "situation": "Wounded",
-          "personType": "Civilian"
-        }
-      ]
-    },
-    {
-      "id": "eb8b566d-69a9-4220-a313-a26537d97fba",
-      "documentNumber": 80301,
-      "date": "2026-12-22T05:00:00.000Z",
-      "address": "Chapeu-Mangueira - Leme, Rio de Janeiro - RJ, 22010-020, Brasil",
-      "neighborhood": "LEME",
-      "subNeighborhood": "",
-      "locality": "CHAPEU-MANGUEIRA",
-      "latitude": -22.960483494633095,
-      "longitude": -43.16815060750853,
-      "reason": "Disputa",
-      "policeAction": false,
-      "agentPresence": false,
-      "victims": [
-        {
-          "situation": "Dead",
-          "personType": "Civilian"
-        }
-      ]
-    },
-    {
-      "id": "17f2164a-0217-4221-a441-69bbd9f859dc",
-      "documentNumber": 80304,
-      "date": "2026-12-22T03:00:00.000Z",
-      "address": "Comunidade Parque Dois Irmãos - Curicica, Rio de Janeiro - RJ, 22780-190, Brasil",
-      "neighborhood": "CURICICA",
-      "subNeighborhood": "",
-      "locality": "Comunidade PARQUE DOIS IRMAOS (CURICICA)",
-      "latitude": -22.95105015,
-      "longitude": -43.39378358,
-      "reason": "Ação policial",
-      "policeAction": true,
       "agentPresence": true,
       "victims": [
         {
