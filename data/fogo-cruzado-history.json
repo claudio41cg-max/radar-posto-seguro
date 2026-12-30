@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T09:56:24.927Z",
+  "generatedAt": "2026-12-30T17:34:18.532Z",
   "source": {
     "name": "Instituto Fogo Cruzado",
     "url": "https://fogocruzado.org.br/",
@@ -10,8 +10,38 @@
     "state": "Rio de Janeiro",
     "retention": "Histórico acumulado desde a ativação"
   },
-  "count": 937,
+  "count": 939,
   "occurrences": [
+    {
+      "id": "c8603587-8ff2-4a46-ab0d-1413dcb0144c",
+      "documentNumber": 80408,
+      "date": "2026-12-30T03:00:00.000Z",
+      "address": "Cidade Alta (Complexo de Israel) - Cordovil, Rio de Janeiro - RJ, 21010-640, Brasil",
+      "neighborhood": "CORDOVIL",
+      "subNeighborhood": "",
+      "locality": "CIDADE ALTA (COMPLEXO DE ISRAEL)",
+      "latitude": -22.82007088,
+      "longitude": -43.29432515,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
+    {
+      "id": "1e0f2f07-56b7-4eb8-8816-493a37f05183",
+      "documentNumber": 80409,
+      "date": "2026-12-30T03:00:00.000Z",
+      "address": "Rua João Telles de Meneses -Comunidade Tremembé - Freguesia (Ilha do Governador), Rio de Janeiro - RJ, 21911-325, Brasil",
+      "neighborhood": "FREGUESIA (ILHA)",
+      "subNeighborhood": "",
+      "locality": "Comunidade TREMEMBE",
+      "latitude": -22.7876813,
+      "longitude": -43.1806226,
+      "reason": "Disputa",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
     {
       "id": "1ae41487-e03b-4a61-a4c7-af8f11fe7d47",
       "documentNumber": 80406,
