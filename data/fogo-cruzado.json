@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T11:29:30.250Z",
+  "generatedAt": "2026-12-31T18:57:16.781Z",
   "source": {
     "name": "Instituto Fogo Cruzado",
     "url": "https://fogocruzado.org.br/",
@@ -10,9 +10,117 @@
     "coverage": "Municípios atendidos pelo Instituto Fogo Cruzado no estado",
     "days": 7
   },
-  "count": 70,
-  "lastUpdate": "2026-12-31T07:35:24-03:00",
+  "count": 79,
+  "lastUpdate": "2026-12-31T14:57:09-03:00",
   "occurrences": [
+    {
+      "id": "62f83822-bbba-476e-8d51-839b68f085d1",
+      "documentNumber": 80429,
+      "date": "2026-12-31T12:00:00.000Z",
+      "address": "Curicica, Rio de Janeiro - RJ, 22780-710, Brasil",
+      "neighborhood": "CURICICA",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.952078593216534,
+      "longitude": -43.38462974544325,
+      "reason": "Homicidio/Tentativa",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": [
+        {
+          "situation": "Dead",
+          "personType": "Civilian"
+        }
+      ]
+    },
+    {
+      "id": "afd46564-5426-404c-b9bb-1e243289e8ff",
+      "documentNumber": 80430,
+      "date": "2026-12-31T12:00:00.000Z",
+      "address": "Vila Fátima - Centro, Nova Iguaçu - RJ, 26250-140, Brasil",
+      "neighborhood": "CENTRO",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.769389992895416,
+      "longitude": -43.44764435237188,
+      "reason": "Tiros a esmo",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
+    {
+      "id": "ef762672-f5a1-4261-8ce4-80d747e22307",
+      "documentNumber": 80428,
+      "date": "2026-12-31T11:00:00.000Z",
+      "address": "Comunidade Fernão Cardim - Engenho de Dentro, Rio de Janeiro - RJ, 20771-020, Brasil",
+      "neighborhood": "ENGENHO DE DENTRO",
+      "subNeighborhood": "",
+      "locality": "Comunidade FERNAO CARDIM",
+      "latitude": -22.88555202,
+      "longitude": -43.28747901,
+      "reason": "Disputa",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
+    {
+      "id": "eef28b7f-159d-4930-8ca3-ab384e5d3b8f",
+      "documentNumber": 80422,
+      "date": "2026-12-31T08:05:00.000Z",
+      "address": "Comunidade Águia de Ouro - Inhaúma, Rio de Janeiro - RJ, 20765-630, Brasil",
+      "neighborhood": "INHAUMA",
+      "subNeighborhood": "",
+      "locality": "Comunidade AGUIA DE OURO",
+      "latitude": -22.8806036,
+      "longitude": -43.2818413,
+      "reason": "Disputa",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
+    {
+      "id": "1bd06833-f87a-4a63-9f82-5e5aba3fc8e1",
+      "documentNumber": 80427,
+      "date": "2026-12-31T08:00:00.000Z",
+      "address": " Furquim Mendes - Vigário Geral, Rio de Janeiro - RJ, 21241-340, Brasil",
+      "neighborhood": "VIGARIO GERAL",
+      "subNeighborhood": "",
+      "locality": "FURQUIM MENDES",
+      "latitude": -22.8057759,
+      "longitude": -43.3161736,
+      "reason": "Ação policial",
+      "policeAction": true,
+      "agentPresence": true,
+      "victims": [
+        {
+          "situation": "Wounded",
+          "personType": "Civilian"
+        },
+        {
+          "situation": "Wounded",
+          "personType": "Civilian"
+        },
+        {
+          "situation": "Dead",
+          "personType": "Civilian"
+        }
+      ]
+    },
+    {
+      "id": "6a5b1d3a-4caa-451d-b400-1d72b6b53384",
+      "documentNumber": 80426,
+      "date": "2026-12-31T06:00:00.000Z",
+      "address": "Comunidade Fernão Cardim - Engenho de Dentro, Rio de Janeiro - RJ, 20771-020, Brasil",
+      "neighborhood": "ENGENHO DE DENTRO",
+      "subNeighborhood": "",
+      "locality": "Comunidade FERNAO CARDIM",
+      "latitude": -22.88555202,
+      "longitude": -43.28747901,
+      "reason": "Disputa",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
     {
       "id": "0c3b5e0d-c8fa-4582-8eb1-64a92784aff9",
       "documentNumber": 80420,
@@ -23,6 +131,36 @@
       "locality": "Comunidade DO GUARDA (OU PARQUE UNIAO DE DEL CASTILHO)",
       "latitude": -22.8807534,
       "longitude": -43.2786469,
+      "reason": "Disputa",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
+    {
+      "id": "136fe780-e745-47a9-bf12-46158ae18e20",
+      "documentNumber": 80425,
+      "date": "2026-12-31T02:17:00.000Z",
+      "address": "Morro da Caixa D`Água (Complexo da Penha )- Penha, Rio de Janeiro - RJ, 21070-160, Brasil",
+      "neighborhood": "PENHA",
+      "subNeighborhood": "",
+      "locality": "MORRO DA CAIXA D'AGUA (COMPLEXO DA PENHA)",
+      "latitude": -22.8440326,
+      "longitude": -43.2894435,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
+    {
+      "id": "d913a069-b92c-4975-80af-97b479087193",
+      "documentNumber": 80424,
+      "date": "2026-12-31T00:00:00.000Z",
+      "address": " Cordovil, Rio de Janeiro - RJ, 21250-150, Brasil",
+      "neighborhood": "CORDOVIL",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.8242889,
+      "longitude": -43.2967758,
       "reason": "Não identificado",
       "policeAction": false,
       "agentPresence": false,
@@ -41,6 +179,21 @@
       "reason": "Não identificado",
       "policeAction": false,
       "agentPresence": false,
+      "victims": []
+    },
+    {
+      "id": "cd81ba69-f8f2-4f18-8878-edef5bc383ef",
+      "documentNumber": 80423,
+      "date": "2026-12-30T23:00:00.000Z",
+      "address": "Grajau, Rio de Janeiro - RJ, Brasil",
+      "neighborhood": "GRAJAU",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.9237145,
+      "longitude": -43.2584667,
+      "reason": "Tentativa/Roubo",
+      "policeAction": false,
+      "agentPresence": true,
       "victims": []
     },
     {
