@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T22:54:49.666Z",
+  "generatedAt": "2026-12-31T03:34:37.353Z",
   "source": {
     "name": "Instituto Fogo Cruzado",
     "url": "https://fogocruzado.org.br/",
@@ -10,8 +10,28 @@
     "state": "Rio de Janeiro",
     "retention": "Histórico acumulado desde a ativação"
   },
-  "count": 943,
+  "count": 946,
   "occurrences": [
+    {
+      "id": "021a39e9-f68a-4a8e-90dc-ea4c8be37fc5",
+      "documentNumber": 80418,
+      "date": "2026-12-30T20:00:00.000Z",
+      "address": " Rua Pereira de Figueiredo - Osvaldo Cruz, Rio de Janeiro - RJ, Brasil",
+      "neighborhood": "OSVALDO CRUZ",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.8753009,
+      "longitude": -43.3512881,
+      "reason": "Homicidio/Tentativa",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": [
+        {
+          "situation": "Dead",
+          "personType": "Civilian"
+        }
+      ]
+    },
     {
       "id": "5a9fb492-5d4d-44f7-8a78-4c18c67303c3",
       "documentNumber": 80415,
@@ -23,6 +43,21 @@
       "latitude": -22.88555202,
       "longitude": -43.28747901,
       "reason": "Disputa",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
+    {
+      "id": "c5e17cca-d880-4859-b38d-f88ae506775f",
+      "documentNumber": 80419,
+      "date": "2026-12-30T16:20:00.000Z",
+      "address": "Complexo do Salgueiro - Salgueiro, São Gonçalo - RJ, 24473-185, Brasil",
+      "neighborhood": "SALGUEIRO",
+      "subNeighborhood": "",
+      "locality": "COMPLEXO DO SALGUEIRO",
+      "latitude": -22.78466913,
+      "longitude": -43.02685063,
+      "reason": "Não identificado",
       "policeAction": false,
       "agentPresence": false,
       "victims": []
@@ -180,6 +215,26 @@
       "policeAction": false,
       "agentPresence": false,
       "victims": []
+    },
+    {
+      "id": "f2da1224-90ea-429f-9530-239a6774e8d1",
+      "documentNumber": 80417,
+      "date": "2026-12-29T15:00:00.000Z",
+      "address": "Engenho de Dentro, Rio de Janeiro - RJ, Brasil",
+      "neighborhood": "ENGENHO DE DENTRO",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.8939154,
+      "longitude": -43.2954699,
+      "reason": "Tentativa/Roubo",
+      "policeAction": false,
+      "agentPresence": true,
+      "victims": [
+        {
+          "situation": "Dead",
+          "personType": "Civilian"
+        }
+      ]
     },
     {
       "id": "7593a640-e5fe-41f0-bb37-1d2168ae8578",
