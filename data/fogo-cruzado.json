@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T03:34:37.351Z",
+  "generatedAt": "2026-12-31T11:29:30.250Z",
   "source": {
     "name": "Instituto Fogo Cruzado",
     "url": "https://fogocruzado.org.br/",
@@ -10,9 +10,39 @@
     "coverage": "Municípios atendidos pelo Instituto Fogo Cruzado no estado",
     "days": 7
   },
-  "count": 68,
-  "lastUpdate": "2026-12-30T23:31:27-03:00",
+  "count": 70,
+  "lastUpdate": "2026-12-31T07:35:24-03:00",
   "occurrences": [
+    {
+      "id": "0c3b5e0d-c8fa-4582-8eb1-64a92784aff9",
+      "documentNumber": 80420,
+      "date": "2026-12-31T05:00:00.000Z",
+      "address": "Comunidade do Guarda (Parque União) - Del Castilho, Rio de Janeiro - RJ, 20760-070, Brasil",
+      "neighborhood": "DEL CASTILHO",
+      "subNeighborhood": "",
+      "locality": "Comunidade DO GUARDA (OU PARQUE UNIAO DE DEL CASTILHO)",
+      "latitude": -22.8807534,
+      "longitude": -43.2786469,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
+    {
+      "id": "f05d26ba-6add-478a-b41c-cd65ca7f88af",
+      "documentNumber": 80421,
+      "date": "2026-12-30T23:00:00.000Z",
+      "address": "Cidade de Deus, Cidade de Deus - Rio de Janeiro - RJ, Brasil",
+      "neighborhood": "CIDADE DE DEUS",
+      "subNeighborhood": "",
+      "locality": "CIDADE DE DEUS",
+      "latitude": -22.9465337,
+      "longitude": -43.3697151,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
     {
       "id": "021a39e9-f68a-4a8e-90dc-ea4c8be37fc5",
       "documentNumber": 80418,
