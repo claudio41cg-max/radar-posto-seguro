@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T15:46:02.858Z",
+  "generatedAt": "2027-01-01T21:50:55.332Z",
   "source": {
     "name": "Instituto Fogo Cruzado",
     "url": "https://fogocruzado.org.br/",
@@ -10,9 +10,54 @@
     "coverage": "Municípios atendidos pelo Instituto Fogo Cruzado no estado",
     "days": 7
   },
-  "count": 77,
-  "lastUpdate": "2027-01-01T12:44:14-03:00",
+  "count": 86,
+  "lastUpdate": "2027-01-01T18:25:44-03:00",
   "occurrences": [
+    {
+      "id": "df3dcd0d-c059-4232-8831-175e0623399e",
+      "documentNumber": 80443,
+      "date": "2027-01-01T16:08:00.000Z",
+      "address": "Parada de Lucas, Rio de Janeiro - RJ, 21250-620, Brasil",
+      "neighborhood": "PARADA DE LUCAS",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.8171293,
+      "longitude": -43.3034706,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
+    {
+      "id": "596213c2-8bfb-4317-a74e-db5d625ff741",
+      "documentNumber": 80441,
+      "date": "2027-01-01T14:00:00.000Z",
+      "address": "Rua Canitar, Canitar - Complexo do Alemão, Rio de Janeiro - RJ, 20766-200, Brasil",
+      "neighborhood": "COMPLEXO DO ALEMAO",
+      "subNeighborhood": "",
+      "locality": "CANITAR (COMPLEXO DO ALEMAO)",
+      "latitude": -22.8600123,
+      "longitude": -43.2797492,
+      "reason": "Ação policial",
+      "policeAction": true,
+      "agentPresence": true,
+      "victims": []
+    },
+    {
+      "id": "db0cc11e-dfa3-425b-9cc2-77106bf1c6f9",
+      "documentNumber": 80442,
+      "date": "2027-01-01T10:40:00.000Z",
+      "address": "Comunidade Fernão Cardim - Engenho de Dentro, Rio de Janeiro - RJ, 20771-020, Brasil",
+      "neighborhood": "ENGENHO DE DENTRO",
+      "subNeighborhood": "",
+      "locality": "Comunidade FERNAO CARDIM",
+      "latitude": -22.88555202,
+      "longitude": -43.28747901,
+      "reason": "Disputa",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
     {
       "id": "7058fd83-aa54-4838-b80c-c88e02f9b208",
       "documentNumber": 80436,
@@ -27,6 +72,65 @@
       "policeAction": false,
       "agentPresence": false,
       "victims": []
+    },
+    {
+      "id": "e39acd27-900e-4b5c-8d3f-d3b353641d90",
+      "documentNumber": 80445,
+      "date": "2027-01-01T05:00:00.000Z",
+      "address": "Grajaú, Rio de Janeiro - RJ, 20561-118, Brasil",
+      "neighborhood": "GRAJAU",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.922844106167407,
+      "longitude": -43.26299875566382,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
+    {
+      "id": "3d72706b-a590-4d69-9e0a-574f06083f1c",
+      "documentNumber": 80439,
+      "date": "2027-01-01T04:00:00.000Z",
+      "address": "Rua Cap. Gouvêia, 350 - Pavuna, Rio de Janeiro - RJ, 21520-030, Brasil",
+      "neighborhood": "PAVUNA",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.811297409392175,
+      "longitude": -43.3646724269195,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": [
+        {
+          "situation": "Wounded",
+          "personType": "Civilian"
+        }
+      ]
+    },
+    {
+      "id": "808b707d-a1a5-4044-9be2-359a5027e1df",
+      "documentNumber": 80440,
+      "date": "2027-01-01T03:00:00.000Z",
+      "address": "Rua Paul Muller - Penha, Rio de Janeiro - RJ, 21070-550, Brasil",
+      "neighborhood": "PENHA",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.8462995,
+      "longitude": -43.2798028,
+      "reason": "Disputa",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": [
+        {
+          "situation": "Dead",
+          "personType": "Civilian"
+        },
+        {
+          "situation": "Dead",
+          "personType": "Civilian"
+        }
+      ]
     },
     {
       "id": "2200c73d-46a4-485a-b7d4-bc4de285b2ec",
@@ -44,6 +148,26 @@
       "victims": []
     },
     {
+      "id": "9d4f29f7-74fb-45f1-9856-d7c39c6a5b4f",
+      "documentNumber": 80447,
+      "date": "2027-01-01T00:05:00.000Z",
+      "address": "Curicica, Rio de Janeiro - RJ, 22780-680, Brasil",
+      "neighborhood": "CURICICA",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.95199955761837,
+      "longitude": -43.38535930603446,
+      "reason": "Tiros a esmo",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": [
+        {
+          "situation": "Wounded",
+          "personType": "Civilian"
+        }
+      ]
+    },
+    {
       "id": "8bd047c6-81e7-465b-b48e-c0324d6f891d",
       "documentNumber": 80434,
       "date": "2027-01-01T00:03:00.000Z",
@@ -57,6 +181,26 @@
       "policeAction": false,
       "agentPresence": false,
       "victims": []
+    },
+    {
+      "id": "a912139c-502e-4670-b5b9-a7fc8722fec4",
+      "documentNumber": 80444,
+      "date": "2027-01-01T00:00:00.000Z",
+      "address": "Estr. das Palmeiras - Mazomba, Itaguaí - RJ, Brasil",
+      "neighborhood": "MAZOMBA",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.834276891224377,
+      "longitude": -43.84591780229665,
+      "reason": "Homicidio/Tentativa",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": [
+        {
+          "situation": "Dead",
+          "personType": "Civilian"
+        }
+      ]
     },
     {
       "id": "559e41a0-31e0-4a34-a97f-e530727acb14",
@@ -74,6 +218,21 @@
       "victims": []
     },
     {
+      "id": "b6ce3838-1d93-422e-8f56-e33a9b7c66ba",
+      "documentNumber": 80446,
+      "date": "2026-12-31T22:00:00.000Z",
+      "address": "Primavera - Dos Eucaliptos, Japeri - RJ, 26445-133, Brasil",
+      "neighborhood": "DOS EUCALIPTOS",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.6712043,
+      "longitude": -43.6058736,
+      "reason": "Ação policial",
+      "policeAction": true,
+      "agentPresence": true,
+      "victims": []
+    },
+    {
       "id": "c8cbcfd9-4521-44e5-9770-3dfdb19cbe82",
       "documentNumber": 80431,
       "date": "2026-12-31T15:00:00.000Z",
@@ -83,7 +242,7 @@
       "locality": "Comunidade AGUIA DE OURO",
       "latitude": -22.88066040973263,
       "longitude": -43.28347470901689,
-      "reason": "Ação policial",
+      "reason": "Disputa",
       "policeAction": true,
       "agentPresence": true,
       "victims": [
@@ -309,7 +468,12 @@
       "reason": "Disputa",
       "policeAction": false,
       "agentPresence": false,
-      "victims": []
+      "victims": [
+        {
+          "situation": "Dead",
+          "personType": "Civilian"
+        }
+      ]
     },
     {
       "id": "cd81ba69-f8f2-4f18-8878-edef5bc383ef",
