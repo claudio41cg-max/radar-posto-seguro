@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T18:57:16.781Z",
+  "generatedAt": "2027-01-01T00:14:43.007Z",
   "source": {
     "name": "Instituto Fogo Cruzado",
     "url": "https://fogocruzado.org.br/",
@@ -10,19 +10,39 @@
     "coverage": "Municípios atendidos pelo Instituto Fogo Cruzado no estado",
     "days": 7
   },
-  "count": 79,
-  "lastUpdate": "2026-12-31T14:57:09-03:00",
+  "count": 73,
+  "lastUpdate": "2026-12-31T18:05:10-03:00",
   "occurrences": [
+    {
+      "id": "c8cbcfd9-4521-44e5-9770-3dfdb19cbe82",
+      "documentNumber": 80431,
+      "date": "2026-12-31T15:00:00.000Z",
+      "address": "Comunidade Águia de Ouro - Inhaúma, Rio de Janeiro - RJ, 20760-110, Brasil",
+      "neighborhood": "INHAUMA",
+      "subNeighborhood": "",
+      "locality": "Comunidade AGUIA DE OURO",
+      "latitude": -22.88066040973263,
+      "longitude": -43.28347470901689,
+      "reason": "Ação policial",
+      "policeAction": true,
+      "agentPresence": true,
+      "victims": [
+        {
+          "situation": "Dead",
+          "personType": "Civilian"
+        }
+      ]
+    },
     {
       "id": "62f83822-bbba-476e-8d51-839b68f085d1",
       "documentNumber": 80429,
       "date": "2026-12-31T12:00:00.000Z",
-      "address": "Curicica, Rio de Janeiro - RJ, 22780-710, Brasil",
-      "neighborhood": "CURICICA",
+      "address": "Colônia Juliano Moreira - Jacarepaguá, Rio de Janeiro - RJ, 22713-517, Brasil",
+      "neighborhood": "JACAREPAGUA",
       "subNeighborhood": "",
-      "locality": "",
-      "latitude": -22.952078593216534,
-      "longitude": -43.38462974544325,
+      "locality": "COLONIA JULIANO MOREIRA",
+      "latitude": -22.9337331,
+      "longitude": -43.3927774,
       "reason": "Homicidio/Tentativa",
       "policeAction": false,
       "agentPresence": false,
@@ -162,6 +182,21 @@
       "latitude": -22.8242889,
       "longitude": -43.2967758,
       "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
+    {
+      "id": "e864bd45-5c50-48df-b184-63ed7eb71978",
+      "documentNumber": 80432,
+      "date": "2026-12-31T00:00:00.000Z",
+      "address": "Morro do Machado - Santa Tereza, Belford Roxo - RJ, 26195-010, Brasil",
+      "neighborhood": "SANTA TEREZA",
+      "subNeighborhood": "",
+      "locality": "MORRO DO MACHADO",
+      "latitude": -22.752913,
+      "longitude": -43.3547544,
+      "reason": "Disputa",
       "policeAction": false,
       "agentPresence": false,
       "victims": []
@@ -1173,131 +1208,6 @@
       "policeAction": false,
       "agentPresence": false,
       "victims": []
-    },
-    {
-      "id": "4f74e9e5-9a9d-4b88-be25-60a984e167b4",
-      "documentNumber": 80338,
-      "date": "2026-12-24T21:10:00.000Z",
-      "address": "Comunidade Águia de Ouro - Inhaúma, Rio de Janeiro - RJ, 20765-523, Brasil",
-      "neighborhood": "INHAUMA",
-      "subNeighborhood": "",
-      "locality": "Comunidade AGUIA DE OURO",
-      "latitude": -22.87972706,
-      "longitude": -43.28136988,
-      "reason": "Disputa",
-      "policeAction": false,
-      "agentPresence": false,
-      "victims": []
-    },
-    {
-      "id": "ba2dbf77-2773-4b2e-9063-4e4937d6ae53",
-      "documentNumber": 80337,
-      "date": "2026-12-24T19:50:00.000Z",
-      "address": "Quitungo-Guaporé - Brás de Pina, Rio de Janeiro - RJ, 21215-510, Brasil",
-      "neighborhood": "BRAS DE PINA",
-      "subNeighborhood": "",
-      "locality": "QUITUNGO-GUAPORE",
-      "latitude": -22.835,
-      "longitude": -43.300278,
-      "reason": "Não identificado",
-      "policeAction": false,
-      "agentPresence": false,
-      "victims": []
-    },
-    {
-      "id": "8b6c7fbf-ad05-4e95-819f-d8687051025e",
-      "documentNumber": 80333,
-      "date": "2026-12-24T16:21:00.000Z",
-      "address": "Rua do Bonga, Comunidade Águia de Ouro - Inhaúma, Rio de Janeiro - RJ, 20760-460, Brasil",
-      "neighborhood": "INHAUMA",
-      "subNeighborhood": "",
-      "locality": "Comunidade AGUIA DE OURO",
-      "latitude": -22.8809382436465,
-      "longitude": -43.28263252434704,
-      "reason": "Disputa",
-      "policeAction": false,
-      "agentPresence": false,
-      "victims": []
-    },
-    {
-      "id": "a05ee49b-1997-4cf7-9357-1fb81d3d411a",
-      "documentNumber": 80329,
-      "date": "2026-12-24T10:00:00.000Z",
-      "address": "Comunidade Fernão Cardim - Engenho de Dentro, Rio de Janeiro - RJ, 20771-020, Brasil",
-      "neighborhood": "ENGENHO DE DENTRO",
-      "subNeighborhood": "",
-      "locality": "Comunidade FERNAO CARDIM",
-      "latitude": -22.88555202,
-      "longitude": -43.28747901,
-      "reason": "Disputa",
-      "policeAction": false,
-      "agentPresence": false,
-      "victims": []
-    },
-    {
-      "id": "f3310afb-19a9-4f76-87cc-17a406d07a73",
-      "documentNumber": 80332,
-      "date": "2026-12-24T10:00:00.000Z",
-      "address": "Comunidade Vila Sapê - Curicica, Rio de Janeiro - RJ, 22775-400, Brasil",
-      "neighborhood": "CURICICA",
-      "subNeighborhood": "",
-      "locality": "Comunidade VILA SAPE",
-      "latitude": -22.95053077148437,
-      "longitude": -43.375805247399114,
-      "reason": "Não identificado",
-      "policeAction": false,
-      "agentPresence": false,
-      "victims": []
-    },
-    {
-      "id": "40115ec0-c78b-42c8-977b-8c618801e8ee",
-      "documentNumber": 80327,
-      "date": "2026-12-24T08:00:00.000Z",
-      "address": "Comunidade do Guarda (Parque União) - Del Castilho, Rio de Janeiro - RJ, 20760-070, Brasil",
-      "neighborhood": "DEL CASTILHO",
-      "subNeighborhood": "",
-      "locality": "Comunidade DO GUARDA (OU PARQUE UNIAO DE DEL CASTILHO)",
-      "latitude": -22.8807534,
-      "longitude": -43.2786469,
-      "reason": "Disputa",
-      "policeAction": false,
-      "agentPresence": false,
-      "victims": []
-    },
-    {
-      "id": "9de050f2-e88e-45e2-8ce1-6ddf3997d1f9",
-      "documentNumber": 80326,
-      "date": "2026-12-24T05:00:00.000Z",
-      "address": "Morro do Juramento - Vicente de Carvalho, Rio de Janeiro - RJ, Brasil",
-      "neighborhood": "VICENTE DE CARVALHO",
-      "subNeighborhood": "",
-      "locality": "MORRO DO JURAMENTO (COMPLEXO DO JURAMENTO)",
-      "latitude": -22.8627778,
-      "longitude": -43.3152778,
-      "reason": "Não identificado",
-      "policeAction": false,
-      "agentPresence": false,
-      "victims": []
-    },
-    {
-      "id": "4e557367-7bd5-4a2c-a7d8-b83f0119550d",
-      "documentNumber": 80336,
-      "date": "2026-12-24T00:10:00.000Z",
-      "address": "R. Solimões, Loteamento da Maré - Inoã, Maricá - RJ, 24943-610, Brasil",
-      "neighborhood": "INOA",
-      "subNeighborhood": "",
-      "locality": "",
-      "latitude": -22.90442030326384,
-      "longitude": -42.92674264268722,
-      "reason": "Disputa",
-      "policeAction": false,
-      "agentPresence": false,
-      "victims": [
-        {
-          "situation": "Dead",
-          "personType": "Civilian"
-        }
-      ]
     }
   ]
 }

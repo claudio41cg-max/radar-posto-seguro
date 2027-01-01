@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T18:57:16.783Z",
+  "generatedAt": "2027-01-01T00:14:43.009Z",
   "source": {
     "name": "Instituto Fogo Cruzado",
     "url": "https://fogocruzado.org.br/",
@@ -10,18 +10,38 @@
     "state": "Rio de Janeiro",
     "retention": "Histórico acumulado desde a ativação"
   },
-  "count": 957,
+  "count": 959,
   "occurrences": [
+    {
+      "id": "c8cbcfd9-4521-44e5-9770-3dfdb19cbe82",
+      "documentNumber": 80431,
+      "date": "2026-12-31T15:00:00.000Z",
+      "address": "Comunidade Águia de Ouro - Inhaúma, Rio de Janeiro - RJ, 20760-110, Brasil",
+      "neighborhood": "INHAUMA",
+      "subNeighborhood": "",
+      "locality": "Comunidade AGUIA DE OURO",
+      "latitude": -22.88066040973263,
+      "longitude": -43.28347470901689,
+      "reason": "Ação policial",
+      "policeAction": true,
+      "agentPresence": true,
+      "victims": [
+        {
+          "situation": "Dead",
+          "personType": "Civilian"
+        }
+      ]
+    },
     {
       "id": "62f83822-bbba-476e-8d51-839b68f085d1",
       "documentNumber": 80429,
       "date": "2026-12-31T12:00:00.000Z",
-      "address": "Curicica, Rio de Janeiro - RJ, 22780-710, Brasil",
-      "neighborhood": "CURICICA",
+      "address": "Colônia Juliano Moreira - Jacarepaguá, Rio de Janeiro - RJ, 22713-517, Brasil",
+      "neighborhood": "JACAREPAGUA",
       "subNeighborhood": "",
-      "locality": "",
-      "latitude": -22.952078593216534,
-      "longitude": -43.38462974544325,
+      "locality": "COLONIA JULIANO MOREIRA",
+      "latitude": -22.9337331,
+      "longitude": -43.3927774,
       "reason": "Homicidio/Tentativa",
       "policeAction": false,
       "agentPresence": false,
@@ -161,6 +181,21 @@
       "latitude": -22.8242889,
       "longitude": -43.2967758,
       "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
+    {
+      "id": "e864bd45-5c50-48df-b184-63ed7eb71978",
+      "documentNumber": 80432,
+      "date": "2026-12-31T00:00:00.000Z",
+      "address": "Morro do Machado - Santa Tereza, Belford Roxo - RJ, 26195-010, Brasil",
+      "neighborhood": "SANTA TEREZA",
+      "subNeighborhood": "",
+      "locality": "MORRO DO MACHADO",
+      "latitude": -22.752913,
+      "longitude": -43.3547544,
+      "reason": "Disputa",
       "policeAction": false,
       "agentPresence": false,
       "victims": []
