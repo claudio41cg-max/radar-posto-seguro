@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T07:07:11.415Z",
+  "generatedAt": "2027-01-01T15:46:02.858Z",
   "source": {
     "name": "Instituto Fogo Cruzado",
     "url": "https://fogocruzado.org.br/",
@@ -10,9 +10,69 @@
     "coverage": "Municípios atendidos pelo Instituto Fogo Cruzado no estado",
     "days": 7
   },
-  "count": 73,
-  "lastUpdate": "2026-12-31T18:05:10-03:00",
+  "count": 77,
+  "lastUpdate": "2027-01-01T12:44:14-03:00",
   "occurrences": [
+    {
+      "id": "7058fd83-aa54-4838-b80c-c88e02f9b208",
+      "documentNumber": 80436,
+      "date": "2027-01-01T09:30:00.000Z",
+      "address": "Maracanã, Rio de Janeiro - RJ, Brasil",
+      "neighborhood": "MARACANA",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.9123598,
+      "longitude": -43.2265474,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
+    {
+      "id": "2200c73d-46a4-485a-b7d4-bc4de285b2ec",
+      "documentNumber": 80435,
+      "date": "2027-01-01T01:22:00.000Z",
+      "address": "Itaguaí, RJ, Brasil",
+      "neighborhood": "NI",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.8631923,
+      "longitude": -43.7779091,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
+    {
+      "id": "8bd047c6-81e7-465b-b48e-c0324d6f891d",
+      "documentNumber": 80434,
+      "date": "2027-01-01T00:03:00.000Z",
+      "address": "Parque Analândia, São João de Meriti - RJ, 25585-780, Brasil",
+      "neighborhood": "PARQUE ARARUAMA",
+      "subNeighborhood": "PARQUE ANALANDIA",
+      "locality": "",
+      "latitude": -22.79963628659185,
+      "longitude": -43.33556557301636,
+      "reason": "Tiros a esmo",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
+    {
+      "id": "559e41a0-31e0-4a34-a97f-e530727acb14",
+      "documentNumber": 80433,
+      "date": "2026-12-31T23:38:00.000Z",
+      "address": "Rua Doná Lídia - Pilares, Rio de Janeiro - RJ, 20750-120, Brasil",
+      "neighborhood": "PILARES",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.876395968628522,
+      "longitude": -43.29773299940567,
+      "reason": "Não identificado",
+      "policeAction": false,
+      "agentPresence": false,
+      "victims": []
+    },
     {
       "id": "c8cbcfd9-4521-44e5-9770-3dfdb19cbe82",
       "documentNumber": 80431,
@@ -217,21 +277,6 @@
       "victims": []
     },
     {
-      "id": "cd81ba69-f8f2-4f18-8878-edef5bc383ef",
-      "documentNumber": 80423,
-      "date": "2026-12-30T23:00:00.000Z",
-      "address": "Grajau, Rio de Janeiro - RJ, Brasil",
-      "neighborhood": "GRAJAU",
-      "subNeighborhood": "",
-      "locality": "",
-      "latitude": -22.9237145,
-      "longitude": -43.2584667,
-      "reason": "Tentativa/Roubo",
-      "policeAction": false,
-      "agentPresence": true,
-      "victims": []
-    },
-    {
       "id": "021a39e9-f68a-4a8e-90dc-ea4c8be37fc5",
       "documentNumber": 80418,
       "date": "2026-12-30T20:00:00.000Z",
@@ -264,6 +309,21 @@
       "reason": "Disputa",
       "policeAction": false,
       "agentPresence": false,
+      "victims": []
+    },
+    {
+      "id": "cd81ba69-f8f2-4f18-8878-edef5bc383ef",
+      "documentNumber": 80423,
+      "date": "2026-12-30T17:44:00.000Z",
+      "address": "Rua Visconde de Santa Isabel - Grajaú, Rio de Janeiro - RJ, Brasil",
+      "neighborhood": "GRAJAU",
+      "subNeighborhood": "",
+      "locality": "",
+      "latitude": -22.9182082,
+      "longitude": -43.2665723,
+      "reason": "Tentativa/Roubo",
+      "policeAction": false,
+      "agentPresence": true,
       "victims": []
     },
     {
